@@ -27,8 +27,11 @@ from collections import defaultdict
 import requests
 from run_health_watchdog import RunHealth
 
+# Script lives in scripts/; .env and all data dirs are repo-root-relative.
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 def _load_env():
-    for line in open(os.path.join(os.path.dirname(__file__), ".env")):
+    for line in open(os.path.join(REPO_ROOT, ".env")):
         line = line.strip()
         if line and not line.startswith("#") and "=" in line:
             k, v = line.split("=", 1)
@@ -40,12 +43,14 @@ SUPABASE_URL = os.environ["SUPABASE_URL"]
 SUPABASE_KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]
 assert "kcyzvdrtjjshcckosjeb" in SUPABASE_URL, f"WRONG PROJECT: {SUPABASE_URL}"
 
-HERE        = Path(__file__).parent
-OUTPUT_DIR  = HERE / "output"
+ROOT        = Path(REPO_ROOT)
+OUTPUT_DIR  = ROOT / "data"                       # analysis JSON
+REPORT_DIR  = ROOT / "reports"                    # generated prose reports
+CP_DIR      = ROOT / "data" / "checkpoints"       # resumable run state
 OUT_FILE    = OUTPUT_DIR / "spike_peg_venue.json"
-REPORT_FILE = OUTPUT_DIR / "spike_peg_venue_report.md"
-CHECKPOINT  = OUTPUT_DIR / "spike_peg_venue_checkpoint.json"
-DB_PATH     = HERE / "reading" / "reading.sqlite"
+REPORT_FILE = REPORT_DIR / "spike_peg_venue_report.md"
+CHECKPOINT  = CP_DIR / "spike_peg_venue_checkpoint.json"
+DB_PATH     = ROOT / "reading" / "reading.sqlite"
 
 HEADERS = {"apikey": SUPABASE_KEY, "Authorization": f"Bearer {SUPABASE_KEY}"}
 BATCH   = 200
@@ -387,7 +392,7 @@ def write_report_and_verdict(peg_hits, nutloaf_hits, cache):
 
     # ── Venue hits table ──────────────────────────────────────────────────────
     vh_rows = "\n".join(
-        f"| {h.get('create_timestamp','')[:10] or '—'} | {h['thread_id']} | "
+        f"| {(h.get('create_timestamp') or '')[:10] or '—'} | {h['thread_id']} | "
         f"`{(h.get('title_cached') or '')[:60]}` | "
         f"{h.get('matched_venue','')} | {h.get('author','')} | `{h.get('snippet','')[:80]}` |"
         for h in venue_hits[:100]
@@ -409,7 +414,7 @@ def write_report_and_verdict(peg_hits, nutloaf_hits, cache):
         nl_titles[tid] = title
 
     nl_rows = "\n".join(
-        f"| {h.get('create_timestamp','')[:10] or '—'} | {h['thread_id']} | "
+        f"| {(h.get('create_timestamp') or '')[:10] or '—'} | {h['thread_id']} | "
         f"`{(nl_titles.get(h['thread_id']) or '')[:60]}` | {h.get('author','')} |"
         for h in nutloaf_hits[:100]
     )
@@ -465,7 +470,7 @@ def write_report_and_verdict(peg_hits, nutloaf_hits, cache):
 ## NUTLOAF MINI-PULL — folk-vocab candidate
 
 **`nutloaf` / `nut loaf` spread: {len(nutloaf_hits):,} hits across {nutloaf_threads:,} distinct threads**
-Earliest: {nutloaf_hits[0].get('create_timestamp','')[:10] if nutloaf_hits else '—'}
+Earliest: {((nutloaf_hits[0].get('create_timestamp') or '')[:10] or '—') if nutloaf_hits else '—'}
 
 | Date | Thread | Title | Author |
 |---|---|---|---|
@@ -531,7 +536,9 @@ def load_reading_queue(venue_hits):
 def main():
     print("Peg — lesbian-venue probe", flush=True)
     print(f"Project: {SUPABASE_URL}", flush=True)
-    OUTPUT_DIR.mkdir(exist_ok=True)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
+    CP_DIR.mkdir(parents=True, exist_ok=True)
 
     cp           = load_checkpoint()
     peg_hits     = cp.get("peg_hits", [])

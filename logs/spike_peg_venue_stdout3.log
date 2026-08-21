@@ -1,0 +1,19 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Peg — lesbian-venue probe
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+Stream already complete — rebuilding from checkpoint.
+
+Backfilling titles for 14 threads…
+Report → /Users/jcohen217@cable.comcast.com/dl-archive/reports/spike_peg_venue_report.md
+
+============================================================
+VERDICT: SUPPORTED
+Peg appears in 31 hits across 19 lesbian-venue threads (republican (13), let's be X thread (13), gop (2), michfest (1), log cabin (1), dinah (1)). Hypothesis supported. Hits loaded for reading.
+  peg body hits total:   467
+  venue-matched:         31
+  nutloaf hits:          195 across 133 threads
+============================================================
+Loaded peg_venue: 31 record_ids.
+
+Done.
