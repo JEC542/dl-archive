@@ -1,0 +1,143 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Costume grammar + detector nets (Jobs 2 & 3)
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+Streaming from record_id 0 (0 rows done)
+  50,000 rows | gloss=24 rollcalls=1161 positional=267
+[heartbeat] 15:08:07 rows=56500 rpm=56051 retries=0 eta~61min
+  100,000 rows | gloss=41 rollcalls=1673 positional=493
+[heartbeat] 15:09:07 rows=115000 rpm=57192 retries=0 eta~59min
+  150,000 rows | gloss=58 rollcalls=2262 positional=787
+[heartbeat] 15:10:07 rows=173500 rpm=57581 retries=0 eta~58min
+  200,000 rows | gloss=79 rollcalls=2875 positional=1108
+[heartbeat] 15:11:07 rows=231000 rpm=57485 retries=0 eta~57min
+  250,000 rows | gloss=95 rollcalls=3441 positional=1361
+[heartbeat] 15:12:08 rows=287000 rpm=57147 retries=0 eta~56min
+  300,000 rows | gloss=105 rollcalls=3927 positional=1600
+[heartbeat] 15:13:08 rows=341500 rpm=56750 retries=0 eta~56min
+  350,000 rows | gloss=119 rollcalls=4542 positional=1899
+[heartbeat] 15:14:08 rows=396500 rpm=56056 retries=0 eta~55min
+  400,000 rows | gloss=134 rollcalls=5092 positional=2225
+  450,000 rows | gloss=148 rollcalls=5478 positional=2563
+[heartbeat] 15:15:08 rows=454500 rpm=56010 retries=0 eta~54min
+  500,000 rows | gloss=161 rollcalls=5866 positional=2872
+[heartbeat] 15:16:08 rows=512500 rpm=56080 retries=0 eta~53min
+  550,000 rows | gloss=181 rollcalls=6302 positional=3194
+[heartbeat] 15:17:09 rows=572000 rpm=56903 retries=0 eta~51min
+  600,000 rows | gloss=190 rollcalls=6646 positional=3510
+[heartbeat] 15:18:09 rows=633000 rpm=58092 retries=0 eta~49min
+  650,000 rows | gloss=205 rollcalls=7072 positional=3846
+[heartbeat] 15:19:09 rows=693500 rpm=59156 retries=0 eta~47min
+  700,000 rows | gloss=216 rollcalls=7474 positional=4196
+  750,000 rows | gloss=229 rollcalls=7890 positional=4580
+[heartbeat] 15:20:10 rows=752000 rpm=59131 retries=0 eta~46min
+  800,000 rows | gloss=241 rollcalls=8213 positional=4868
+[heartbeat] 15:21:10 rows=813500 rpm=59871 retries=0 eta~45min
+  850,000 rows | gloss=253 rollcalls=8671 positional=5150
+[heartbeat] 15:22:10 rows=871500 rpm=59569 retries=0 eta~44min
+  900,000 rows | gloss=268 rollcalls=9071 positional=5446
+[heartbeat] 15:23:11 rows=927000 rpm=58502 retries=0 eta~44min
+  950,000 rows | gloss=279 rollcalls=9477 positional=5730
+[heartbeat] 15:24:11 rows=982500 rpm=57568 retries=0 eta~44min
+  1,000,000 rows | gloss=293 rollcalls=9913 positional=5962
+[heartbeat] 15:25:11 rows=1042000 rpm=57716 retries=0 eta~43min
+  1,050,000 rows | gloss=315 rollcalls=10281 positional=6233
+  1,100,000 rows | gloss=329 rollcalls=10709 positional=6525
+[heartbeat] 15:26:11 rows=1101500 rpm=57373 retries=0 eta~42min
+  1,150,000 rows | gloss=341 rollcalls=11190 positional=6807
+[heartbeat] 15:27:11 rows=1162000 rpm=57871 retries=0 eta~40min
+  1,200,000 rows | gloss=352 rollcalls=11654 positional=7079
+[heartbeat] 15:28:11 rows=1218500 rpm=58202 retries=0 eta~39min
+  1,250,000 rows | gloss=363 rollcalls=12079 positional=7314
+[heartbeat] 15:29:12 rows=1274000 rpm=58146 retries=0 eta~38min
+  1,300,000 rows | gloss=373 rollcalls=12438 positional=7568
+[heartbeat] 15:30:12 rows=1327000 rpm=56843 retries=0 eta~38min
+  1,350,000 rows | gloss=387 rollcalls=12904 positional=7903
+[heartbeat] 15:31:12 rows=1382500 rpm=56014 retries=0 eta~38min
+  1,400,000 rows | gloss=395 rollcalls=13246 positional=8168
+[heartbeat] 15:32:12 rows=1442500 rpm=55902 retries=0 eta~37min
+  1,450,000 rows | gloss=408 rollcalls=13710 positional=8446
+  1,500,000 rows | gloss=426 rollcalls=14083 positional=8665
+[heartbeat] 15:33:13 rows=1503000 rpm=56676 retries=0 eta~35min
+  1,550,000 rows | gloss=431 rollcalls=14466 positional=8892
+[heartbeat] 15:34:13 rows=1562500 rpm=57434 retries=0 eta~34min
+  1,600,000 rows | gloss=442 rollcalls=14874 positional=9151
+[heartbeat] 15:35:13 rows=1619500 rpm=58174 retries=0 eta~32min
+  1,650,000 rows | gloss=460 rollcalls=15287 positional=9415
+[heartbeat] 15:36:13 rows=1678500 rpm=58897 retries=0 eta~31min
+  1,700,000 rows | gloss=472 rollcalls=15685 positional=9665
+[heartbeat] 15:37:14 rows=1739500 rpm=59061 retries=0 eta~30min
+  1,750,000 rows | gloss=483 rollcalls=16019 positional=9947
+[heartbeat] 15:38:14 rows=1798000 rpm=58706 retries=0 eta~29min
+  1,800,000 rows | gloss=502 rollcalls=16356 positional=10183
+  1,850,000 rows | gloss=512 rollcalls=16792 positional=10445
+[heartbeat] 15:39:14 rows=1857500 rpm=58742 retries=0 eta~28min
+  1,900,000 rows | gloss=519 rollcalls=17212 positional=10695
+[heartbeat] 15:40:15 rows=1917500 rpm=59312 retries=0 eta~27min
+  1,950,000 rows | gloss=532 rollcalls=17609 positional=10984
+[heartbeat] 15:41:15 rows=1975500 rpm=59018 retries=0 eta~26min
+  2,000,000 rows | gloss=543 rollcalls=18004 positional=11209
+[heartbeat] 15:42:15 rows=2032000 rpm=58223 retries=0 eta~25min
+  2,050,000 rows | gloss=556 rollcalls=18423 positional=11485
+[heartbeat] 15:43:16 rows=2088000 rpm=57668 retries=0 eta~24min
+  2,100,000 rows | gloss=565 rollcalls=18839 positional=11740
+[heartbeat] 15:44:16 rows=2143500 rpm=56841 retries=0 eta~24min
+  2,150,000 rows | gloss=572 rollcalls=19243 positional=12021
+  2,200,000 rows | gloss=582 rollcalls=19617 positional=12282
+[heartbeat] 15:45:16 rows=2201000 rpm=56367 retries=0 eta~23min
+  2,250,000 rows | gloss=592 rollcalls=20047 positional=12553
+[heartbeat] 15:46:17 rows=2259000 rpm=56439 retries=0 eta~22min
+  2,300,000 rows | gloss=606 rollcalls=20533 positional=12839
+[heartbeat] 15:47:17 rows=2319000 rpm=57193 retries=0 eta~21min
+  2,350,000 rows | gloss=618 rollcalls=20842 positional=13101
+[heartbeat] 15:48:17 rows=2377000 rpm=57565 retries=0 eta~20min
+  2,400,000 rows | gloss=628 rollcalls=21175 positional=13349
+[heartbeat] 15:49:17 rows=2434000 rpm=57891 retries=0 eta~18min
+  2,450,000 rows | gloss=637 rollcalls=21596 positional=13588
+[heartbeat] 15:50:18 rows=2490000 rpm=57551 retries=0 eta~18min
+  2,500,000 rows | gloss=642 rollcalls=21913 positional=13873
+[heartbeat] 15:51:18 rows=2547000 rpm=57370 retries=0 eta~17min
+  2,550,000 rows | gloss=651 rollcalls=22299 positional=14160
+  2,600,000 rows | gloss=656 rollcalls=22640 positional=14459
+[heartbeat] 15:52:18 rows=2607000 rpm=57382 retries=0 eta~16min
+  2,650,000 rows | gloss=667 rollcalls=23065 positional=14698
+[heartbeat] 15:53:18 rows=2662500 rpm=56937 retries=0 eta~15min
+  2,700,000 rows | gloss=676 rollcalls=23505 positional=14964
+[heartbeat] 15:54:18 rows=2718000 rpm=56653 retries=0 eta~14min
+  2,750,000 rows | gloss=689 rollcalls=23888 positional=15211
+[heartbeat] 15:55:19 rows=2769000 rpm=55548 retries=0 eta~13min
+  2,800,000 rows | gloss=699 rollcalls=24262 positional=15520
+[heartbeat] 15:56:19 rows=2825500 rpm=55453 retries=0 eta~12min
+  2,850,000 rows | gloss=701 rollcalls=24664 positional=15784
+[heartbeat] 15:57:19 rows=2885500 rpm=55439 retries=0 eta~11min
+  2,900,000 rows | gloss=714 rollcalls=24994 positional=15959
+[heartbeat] 15:58:19 rows=2938000 rpm=54769 retries=0 eta~10min
+  2,950,000 rows | gloss=721 rollcalls=25395 positional=16242
+[heartbeat] 15:59:20 rows=2988500 rpm=53848 retries=0 eta~9min
+  3,000,000 rows | gloss=738 rollcalls=25714 positional=16517
+[heartbeat] 16:00:20 rows=3041500 rpm=54362 retries=0 eta~8min
+  3,050,000 rows | gloss=760 rollcalls=26139 positional=16777
+[heartbeat] 16:01:20 rows=3092500 rpm=53108 retries=0 eta~8min
+  3,100,000 rows | gloss=770 rollcalls=26532 positional=17063
+[heartbeat] 16:02:21 rows=3133500 rpm=49337 retries=0 eta~7min
+  3,150,000 rows | gloss=779 rollcalls=26918 positional=17300
+[heartbeat] 16:03:21 rows=3186000 rpm=49307 retries=0 eta~6min
+  3,200,000 rows | gloss=788 rollcalls=27284 positional=17511
+[heartbeat] 16:04:21 rows=3237000 rpm=49417 retries=0 eta~5min
+  3,250,000 rows | gloss=799 rollcalls=27658 positional=17709
+[heartbeat] 16:05:22 rows=3275500 rpm=46480 retries=0 eta~5min
+  3,300,000 rows | gloss=809 rollcalls=28146 positional=17886
+[heartbeat] 16:06:22 rows=3320000 rpm=45310 retries=0 eta~4min
+  3,350,000 rows | gloss=819 rollcalls=28649 positional=18094
+[heartbeat] 16:07:22 rows=3377500 rpm=48559 retries=0 eta~3min
+  3,400,000 rows | gloss=827 rollcalls=29160 positional=18330
+[heartbeat] 16:08:23 rows=3429000 rpm=48346 retries=0 eta~1min
+  3,450,000 rows | gloss=838 rollcalls=29562 positional=18548
+[heartbeat] 16:09:23 rows=3483000 rpm=48884 retries=0 eta~0min
+Stream complete: 3,485,711 rows
+Job 3a → /Users/jcohen217@cable.comcast.com/dl-archive/data/rollcall_membership.tsv (45,677 names)
+Job 3b → /Users/jcohen217@cable.comcast.com/dl-archive/data/positional_callback_personas.tsv (15,204 personas)
+Job 2 → /Users/jcohen217@cable.comcast.com/dl-archive/data/costume_repertoire_seed.tsv (16,665 names)
+Report → /Users/jcohen217@cable.comcast.com/dl-archive/reports/costume_grammar_pull.md
+
+Done. Awaiting human review.
