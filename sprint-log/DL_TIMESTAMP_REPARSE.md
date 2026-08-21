@@ -1,4 +1,31 @@
 # DataLounge Archive — Timestamp & Reply-Position Reparse
+
+> ## ⚠️ CORRECTED 2026-08-21 — read this before any figure below
+>
+> This sprint log is the contemporaneous narrative record. Two of its central claims
+> did not survive audit. The original numbers are left in place as what was believed
+> at the time; these are the corrections. Source: `reports/timestamp_provenance_audit.md`.
+>
+> **1. The timezone was wrong.** This reparse stamped every parsed clock as
+> `America/New_York`. DL renders its post clock in **UTC**. Every full-clock row it
+> wrote is therefore **4h late in EDT, 5h late in EST**. Measured against `wayback_ts`:
+> 2.8% of sampled post-2021 rows carry a `create_timestamp` later than the Wayback
+> capture that contains them, which is impossible. Source bug fixed in
+> `phase3_reparse.py`; the stored data is **not yet corrected** (migration gated).
+>
+> **2. Null coverage is nowhere near complete.** The figures below ("95.0% dated",
+> "Remaining null: ~71 rows / 0.002%", "essentially the full corpus") are wrong against
+> the live table. Exact windowed count, reconciling to the corpus exactly:
+> **786,972 of 3,485,711 rows (22.58%) have no `create_timestamp`** — four orders of
+> magnitude more than claimed. The nulls are clustered, not scattered:
+> `record_id >= 36,000,000` is ~100% null. `record_id 36675479`, quoted below as
+> successfully written, is null in the live table.
+>
+> **3. The date-only vs full-clock split is NOT about post age.** It tracks
+> **Archive.org capture date**, cutover **July 2021** (June 100% midnight → July 44.4%
+> → August 0%). An old post captured after the cutover carries a real clock 79% of the
+> time. Read every "pre-2021 / post-2021" below as *capture* era, not *post* era.
+
 ## Sprint DL Phase 3
 
 **Completed:** August 2026
@@ -22,7 +49,9 @@
 
 - Pre-reparse dated: 963,296 / 3,454,812 = **27.9%**
 - Post-reparse dated: (963,296 + 2,358,922) / 3,454,812 = **95.0%**
+  — **CORRECTED: 2,698,739 / 3,485,711 = 77.42% dated.** See banner.
 - Remaining null: ~71 rows / 3,454,812 = **0.002%**
+  — **CORRECTED: 786,972 rows / 3,485,711 = 22.58% null.** See banner.
 
 *(Exact counts from `count=exact` queries unavailable — Supabase statement timeout on full-table scans at this corpus size. All figures from checkpoint counters, cross-checked against direct row samples.)*
 
@@ -78,13 +107,18 @@ These rows have the timestamp in the live Wayback HTML but it was never written 
 
 **Total still-null: 71 rows out of 3,454,812 (0.002%)**
 
+> **CORRECTED 2026-08-21: 786,972 of 3,485,711 (22.58%).** The two categories
+> below do not account for the true null population, which is clustered in high
+> `record_id` bands (36,000,000+ is ~100% null).
+
 ---
 
 ## reply_position Column
 
 New column added via `ALTER TABLE dl_raw_posts ADD COLUMN IF NOT EXISTS reply_position int`.
 
-- **3,454,459 rows populated** — essentially the full corpus minus the 57 HTML-truncated rows where the `<td class="count">` was also beyond the cutoff
+- **3,454,459 rows populated** — ~~essentially the full corpus~~ **(CORRECTED: see banner —
+  786,972 rows have no `create_timestamp`)** minus the 57 HTML-truncated rows where the `<td class="count">` was also beyond the cutoff
 - Format: `<td class="count">reply N</td>` → integer N
 - No renumbering applied; values reflect what the markup literally contains
 - DL reply numbering: OP is typically reply 1, subsequent replies numbered sequentially per thread

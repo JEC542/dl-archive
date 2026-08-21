@@ -111,7 +111,9 @@ def main():
 
     # ── 5-row sample: recently updated posts (high record_ids) ────────────────
     print("Fetching sample rows...", file=sys.stderr)
-    # Sample: 5 high-record_id posts with timestamps (should be post-2021 freshly parsed)
+    # Sample: 5 high-record_id posts with timestamps (freshly parsed rows — these are
+    # post-July-2021-CAPTURE rows, not necessarily recent posts; see
+    # reports/timestamp_provenance_audit.md)
     sample_rows = fetch_many({
         "select": "record_id,create_timestamp,reply_position,raw_html",
         "create_timestamp": "not.is.null",

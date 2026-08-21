@@ -300,6 +300,93 @@ minute without it.
 
 ---
 
+## DISPLAY CONTRACT
+
+Governing principle: **store truth once, as UTC.** ET is a render-time lens, computed
+from true UTC when needed, never stored. The original bug was a display zone frozen
+into stored data; do not repeat it.
+
+**(A) Store UTC, render EST — one house zone.** Every post renders in
+`America/New_York` regardless of where the poster was. Do not localise per poster: a
+post made 9 AM Pacific renders as **12 noon EST**, and that is correct. Always show
+canonical **UTC alongside** the EST conversion, so the transform can be checked:
+
+```
+2023-09-29 18:22 UTC (2:22 PM EDT)
+```
+
+A real-clock post late in UTC may legitimately render on the previous calendar day in
+EST (02:00 UTC = the prior evening EST). That is correct for a real clock.
+
+**(B) Never dress a date-only artefact as a real time.** A stored `00:00` is ambiguous:
+a genuine midnight post, or a crawl artefact where only the date survived. Hence the
+precision flag.
+
+| `timestamp_precision` | Render as |
+|---|---|
+| `clock` | UTC + EST per rule (A) |
+| `day_only` | date only, marked: `2001-09-11 (date only — clock time not preserved in the data)` — no fake HH:MM, and **never** let an EST conversion shift it to the previous calendar day |
+| `null` | say plainly the post has no recorded timestamp |
+
+---
+
+## MIGRATION SPEC (corrected — gated, not applied)
+
+Job 0 was run and **failed the gate as briefed**, twice over. Both corrections below are
+measured, not argued.
+
+### 1. The transform direction is inverted in the brief
+
+The brief specifies `naive.replace(tzinfo=ET).astimezone(UTC)` — localise the stored
+clock as ET, convert to UTC. That **adds** ~4–5h. But the stored value is already 4–5h
+**late**; adding more doubles the error. Gate result on the 10 worst rows:
+
+| transform | rows landing at/before capture |
+|---|---|
+| brief's (`replace(ET).astimezone(UTC)`) | **0 / 10** — pushes gaps from +4h to **+9.9h** |
+| correct (`astimezone(ET).replace(tzinfo=UTC)`) | **10 / 10** — lands 2.4–58.3 min before capture |
+
+The correct transform recovers the originally-rendered wall clock and relabels it UTC,
+which is what "re-reading the span as UTC" means. Confirmed against `raw_html`:
+
+| record_id | rendered span | corrected | capture |
+|---|---|---|---|
+| 35000547 | `November 19, 2024 3:46 AM` | 2024-11-19 03:46 UTC | 2024-11-19 03:52 UTC |
+| 35000542 | `November 19, 2024 3:43 AM` | 2024-11-19 03:43 UTC | 2024-11-19 03:52 UTC |
+
+`zoneinfo` computes the DST offset per date; nothing is hardcoded.
+
+### 2. The migration must NOT touch date-only rows
+
+The brief's Job 1 populates every non-null row. That would corrupt the date-only
+population, which was written by a *different* writer (`phase1b_scrape.py`, stamped
+`timezone.utc` at midnight) and is **already correct as a UTC date**. Shifting those by
+the ET offset moves every one to 19:00/20:00 on the **previous calendar day** — the 9/11
+thread included.
+
+Measured over a 9,919-row sample spanning the full `record_id` space:
+
+| bucket | share | correct treatment |
+|---|---|---|
+| post-cutover capture, real clock | 48.4% | shift by −ET offset → `clock` |
+| **pre-cutover capture, midnight** | **36.0% (~1,254,560 rows)** | **do not shift** → `day_only` |
+| null `create_timestamp` | 14.7% | leave null, exclude from `dl_dateable` |
+| July-2021 transition capture | 0.8% | midnight-vs-clock tiebreak per row |
+| post-cutover capture, midnight | 0.1% | shift — rendered 19:00/20:00, **not** `day_only` |
+
+So regime must be decided by **`wayback_ts` against the July-2021 cutover**, not by
+midnight-ness alone: a post-cutover row *can* legitimately store as midnight UTC when
+the rendered clock was 19:00/20:00, and treating that as `day_only` would be wrong.
+
+### 3. Blocked on credentials
+
+`.env` holds only `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`. PostgREST cannot run
+DDL, so `alter table … add column`, the `dl_dateable` view, and the
+`timestamp_precision` column all need either the Supabase SQL editor or a direct
+Postgres connection string that this repo does not have.
+
+---
+
 ## Recommended follow-ups (not started — your call)
 
 1. **Correct the zone.** For rows written by Writer B, subtract the ET offset that was

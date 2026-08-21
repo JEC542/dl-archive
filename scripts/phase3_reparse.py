@@ -11,6 +11,12 @@ create_timestamp is already set), completing the reply_position column.
 Safe to re-run: checkpoints by max processed record_id in output/reparse_checkpoint.json.
 Never overwrites a non-null create_timestamp with null.
 Never touches body, subject, author, or raw_html.
+
+NOTE (2026-08-21): per reports/timestamp_provenance_audit.md this script now stamps
+the parsed clock as UTC rather than Eastern. The brief's create_timestamp_utc column
+split is NOT yet wired in here — that column does not exist on dl_raw_posts, and
+adding it needs DDL this script's PostgREST credentials cannot execute. Until it
+exists, corrected values are written to create_timestamp as before.
 """
 
 import json
@@ -47,8 +53,12 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 FETCH_BATCH   = 1000   # rows fetched per page (raw_html is large; keep modest)
 UPSERT_BATCH  = 250    # rows per Supabase upsert call
 
-# Eastern Time — DL's timezone
-ET = ZoneInfo("America/New_York")
+# DL renders its post clock in UTC, not Eastern. The original code asserted
+# ZoneInfo("America/New_York") here and stamped every parsed clock with it, which
+# put 2.36M rows 4h late in EDT / 5h late in EST. Measured against wayback_ts (true
+# UTC capture time): see reports/timestamp_provenance_audit.md, Q3b/Q4.
+# Store truth once, as UTC. ET is a render-time lens, never a stored value.
+POST_CLOCK_TZ = ZoneInfo("UTC")
 
 HEADERS = {
     "apikey":        SUPABASE_KEY,
@@ -76,8 +86,11 @@ CNT_RE = re.compile(
 )
 
 # Date formats DL uses in the rendered span.
-# "September 26, 2023 1:51 AM"   ← most common post-2021
-# "June 23, 2009 5:49 AM"        ← pre-2021 (already dated in DB, but we'll parse if seen)
+# "September 26, 2023 1:51 AM"   ← the format DL rendered after the July-2021
+#                                  template change; note this tracks CAPTURE date,
+#                                  not post age — an old post crawled after the
+#                                  cutover renders this way too.
+# "June 23, 2009 5:49 AM"        ← pre-cutover captures (already dated in DB)
 DATE_FORMATS = [
     "%B %d, %Y %I:%M %p",   # September 26, 2023 1:51 AM
     "%B %-d, %Y %I:%M %p",  # September 6, 2023 1:51 AM (no zero-pad — same fmt on Linux)
@@ -85,14 +98,17 @@ DATE_FORMATS = [
 
 def parse_timestamp(text: str):
     """
-    Parse 'Month D, YYYY H:MM AM/PM' → ISO 8601 string in ET.
+    Parse 'Month D, YYYY H:MM AM/PM' → ISO 8601 string in UTC.
+
+    The rendered clock IS UTC (audit Q4), so it is stamped as UTC directly —
+    no zone conversion happens here and none should ever be added.
     Returns None if unparseable.
     """
     text = text.strip()
     for fmt in DATE_FORMATS:
         try:
             dt = datetime.strptime(text, fmt)
-            dt = dt.replace(tzinfo=ET)
+            dt = dt.replace(tzinfo=POST_CLOCK_TZ)
             return dt.isoformat()
         except ValueError:
             continue
