@@ -1,0 +1,357 @@
+"I LIKE BLUE" — origin and drift
+Source: i_like_blue reading queue (spike_blue_pull.json), matched_term == "i_like_blue" only.
+182 dated hits of this term, 2011-03-25 → 2026-07-27.
+Timestamps for 205 hits recovered from raw_html (create_timestamp column was NULL).
+
+============================================================================
+SECTION 1 — ORIGIN: earliest 20 hits (2011-03-25 → 2016-08-30)
+Note: all 12 of the term's 2015 hits fall inside this range and appear here.
+============================================================================
+
+2011-03-25  [R87]  thread 10281755  (record 10287950)  Maria Burton
+  thread title: THE EXCLUSIVE ELIZABETH TAYLOR MEMORIAL CONDOLENCE AND MEMORY THREAD - VIPS ONLY, PLEASE
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2012-01-09  [R2]  thread 11190334  (record 11190750)  Anonymous
+  thread title: Frank Gumm, Judy Garland's Father Made Sexual Advances Towards Male Ushers And They Had To Flee The State
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2012-02-24  [R39]  thread 11331040  (record 11332248)  Mrs. Johnstone
+  thread title: Did Marilyn Monroe really say all those philosophical quotes?
+
+I like blue.
+
+-Marilyn Monroe
+
+----------------------------------------------------------------------------
+
+2013-08-31  [R38]  thread 9886465  (record 13117556)  Anonymous
+  thread title: Barbara Mandrell''s Son Goes Public About Being An Alcoholic!
+
+Does he like blue? I like blue.
+
+----------------------------------------------------------------------------
+
+2014-10-04  [R243]  thread 14424021  (record 14457332)  Anonymous
+  thread title: What Is The Funniest Post On DL That You Have Ever Read?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-14  [R12]  thread 15470868  (record 15471025)  Anonymous
+  thread title: Best picture of Judy Garland and family... Evah!
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-20  [R3]  thread 15488874  (record 15489065)  Anonymous
+  thread title: When I was five, i used the GREEN crayon to draw myself.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-23  [R29]  thread 15494746  (record 15497066)  Anonymous
+  thread title: June 22,1969 -The day JUDY died.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-23  [R3]  thread 15497084  (record 15497142)  anonymous
+  thread title: New Fad---Colouring Books For Adults
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-07-20  [R13]  thread 15593963  (record 15595154)  Anonymous
+  thread title: Tim & Tyne Daly
+
+[quote] Tyne loves Norway. It's shaped like a spoon.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-07-25  [R39]  thread 15557125  (record 15618146)  David
+  thread title: Liza Minnelli's recording career
+
+I like blues.
+
+----------------------------------------------------------------------------
+
+2015-07-25  [R40]  thread 15557125  (record 15618149)  David
+  thread title: Liza Minnelli's recording career
+
+I like blue.  It doesn't repeat over and over again.
+
+----------------------------------------------------------------------------
+
+2015-07-31  [R24]  thread 15639302  (record 15641445)  Anonymous
+  thread title: If Datalounge had its own furtune cookies
+
+I like blue - Joey Luft
+
+----------------------------------------------------------------------------
+
+2015-09-15  [R32]  thread 15823279  (record 15823821)  Anonymous
+  thread title: Why did Caroline and John John wear blue to their father's funeral?
+
+I like blue!
+
+----------------------------------------------------------------------------
+
+2015-10-06  [R5]  thread 15904805  (record 15904988)  Anonymous  [NOISE-FLAG]
+  thread title: Columbo. It still holds up. I adore it.
+
+[quote] He had a much younger wife named, Shera. Apparently they fought all the time and he admitted that they didn't have much in common but that they both like the color blue.
+
+OOOOOHHHH! I like blue!
+
+----------------------------------------------------------------------------
+
+2015-11-09  [R377]  thread 15804938  (record 16038350)  Anonymous
+  thread title: I'm in lust with my cousin, part two
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2015-12-07  [R9]  thread 16154213  (record 16154780)  Anonymous
+  thread title: Lowe's vs. Home Depot
+
+I prefer Lowe's because, like Joey Luft, I like blue.
+
+----------------------------------------------------------------------------
+
+2016-08-03  [R5]  thread 17372960  (record 17373151)  Anonymous
+  thread title: Maria Carey gave her kids Fetal Alcohol Syndrome
+
+Me too!  Me too! And I like blue!
+
+----------------------------------------------------------------------------
+
+2016-08-03  [R10]  thread 17372960  (record 17373212)  Anonymous  [NOISE-FLAG]
+  thread title: Maria Carey gave her kids Fetal Alcohol Syndrome
+
+r5 I like blue too! I still have no idea what color my mommy is.
+
+----------------------------------------------------------------------------
+
+2016-08-30  [R18]  thread 17513333  (record 17515086)  Anonymous  [NOISE-FLAG]
+  thread title: Aspergers in the work place
+
+[quote] In other shocking news, the sky is blue.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+============================================================================
+SECTION 2 — 2020 (13 hits, all of that year)
+============================================================================
+
+2020-02-10  [R125]  thread 25500868  (record 25517833)  Anonymous
+  thread title: Jordan Peterson GOES PUBLIC as Drug Addict
+
+I like blue lobster.
+
+----------------------------------------------------------------------------
+
+2020-04-05  [R32]  thread 15927084  (record 25872816)  Anonymous
+  thread title: JERRY BROWN SIGNS BILL THAT COULD LET ILLEGAL ALIENS VOTE
+
+R29, but who are you? What are the credentials for “your mind”?  I mean that seriously.   You have this notion, but why should I care?
+
+Trump does this all the time, and people need to ask him, “what is your evidence?”.  He should be told to his face, “provide evidence, or we’ll ignore you, because you are known to be a cereal liar.”  R29, I don’t know you, but you’ve made a strong statement, what’s your evidence?  Without evidence, your statement is as useful as saying “I like blue.”  It’s just an opinion.
+
+----------------------------------------------------------------------------
+
+2020-07-04  [R12]  thread 25945302  (record 26444771)  And you?
+  thread title: I want to be underwhelmed, quarantine edition
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-07-22  [R150]  thread 24347469  (record 26575969)  Anonymous
+  thread title: What are your family secrets?
+
+When she got looped on boozed and pills, Mama made my sisters and me perform "You Gotta Have a Gimmick" from Gypsy, and would beat us if we got the words or choreography wrong.
+
+Also, I like blue.
+
+----------------------------------------------------------------------------
+
+2020-09-15  [R53]  thread 26377461  (record 26964848)  Anonymous
+  thread title: Could Liza Minnelli be a lesbian?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-09-16  [R267]  thread 26958066  (record 26966473)  Anonymous
+  thread title: What are some good Data Lounge Categories for Jeopardy?
+
+Blue, Alex.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-10-17  [R1]  thread 27178119  (record 27178124)  Anonymous
+  thread title: Lorna Luft: I Was Molested
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-10-17  [R10]  thread 27178119  (record 27178183)  Anonymous
+  thread title: Lorna Luft: I Was Molested
+
+[quote] I like blue.
+
+[quote] I like the shapes that aren't circles.
+
+Joey, get away from the computer or I'll bedazzle your ass!
+
+----------------------------------------------------------------------------
+
+2020-11-16  [R44]  thread 27389815  (record 27391878)  Anonymous
+  thread title: Datalounge-isms that make you chuckle
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2020-11-17  [R66]  thread 27389815  (record 27392872)  Anonymous
+  thread title: Datalounge-isms that make you chuckle
+
+Mine have been mentioned, but I’ll give my reasons.
+
+You FAT WHORE!! cracks me up every time. I think that someone fat and a whore is hilarious.
+
+Present hole gets me too. The absurdity of it usually has me in stitches.
+
+I like blue, signed by Joey Luft. It’s so out of left field usually and I picture this cute, but dumb as a stump guy sitting there thinking he’s adding something to the conversation and everyone does a Bea Arthur double-take.
+
+One that hasn’t been mentioned, the SJW who is “got her eye on you” for something innocuous that could be interpreted another way.
+
+----------------------------------------------------------------------------
+
+2020-11-17  [R82]  thread 27389815  (record 27395183)  Anonymous
+  thread title: Datalounge-isms that make you chuckle
+
+[quote] As a couple of posters say above, when these jokes come out of the blue
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-11-20  [R16]  thread 27420332  (record 27420557)  Anonymous  [NOISE-FLAG]
+  thread title: DataLounge in The Olden Days
+
+[quote] the sky was so blue
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-12-29  [R25]  thread 27609497  (record 27669739)  Anonymous
+  thread title: I love Dr Rick from the Progressive ads, trying to save us from becoming our parents
+
+I like blue hair.
+
+----------------------------------------------------------------------------
+
+============================================================================
+SECTION 3 — 2024-25 (10 sampled evenly across the period)
+============================================================================
+
+2024-01-29  [R9]  thread 33941502  (record 33941588)  Anonymous  [GARLAND-XREF]
+  thread title: Tired of Vivian Vance - Retire Reference
+
+[quote]Can she take the unfunny Liza speech impediment trolls with her?
+
+And the "I like blue" troll/s?
+
+And the "but I've never been to me" troll/s?
+
+----------------------------------------------------------------------------
+
+2024-03-14  [R60]  thread 34112148  (record 34120319)  Anonymous
+  thread title: I don't think the other members of the What's My Line panel liked Dorothy Kilgallen, Part 3
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-05-23  [R114]  thread 34348049  (record 34366834)  Anonymous
+  thread title: Post a random fact that you enjoy, that people may not know
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-07-01  [R23]  thread 34499416  (record 34500222)  Anonymous
+  thread title: DL phrases that always make you laugh
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2024-10-23  [R67]  thread 34866127  (record 34906685)  Anonymous
+  thread title: I'll be protesting outside of 45's rally at Madison Square Garden.
+
+I Like Blue
+
+With Kamala's face peeking out of the "e" and waving
+
+----------------------------------------------------------------------------
+
+2024-12-08  [R3]  thread 35058517  (record 35058533)  Anonymous
+  thread title: "Me and My Shadows: A Family Memoir"
+
+I like blue eye shadow.
+
+----------------------------------------------------------------------------
+
+2025-01-04  [R55]  thread 35143976  (record 35145920)  Anonymous
+  thread title: Datalounge turns 30 this year!
+
+[quote] She was a FAS baby
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-03-09  [R82]  thread 35352828  (record 35358050)  Anonymous
+  thread title: Ione Skye says she dated Anthony Kiedis when she was 16 and he was 24
+
+R80 I like blue
+
+----------------------------------------------------------------------------
+
+2025-06-08  [R46]  thread 35607373  (record 35609406)  Anonymous
+  thread title: Who are the most obsessive and/or disturbing posters?
+
+I agree about Vivian Vance, but "I like blue" will always be evergreen with me.
+
+----------------------------------------------------------------------------
+
+2025-07-30  [R14]  thread 35757601  (record 35758483)  Anonymous
+  thread title: For Crissakes, do NOT answer the question!
+
+I like blue.
+
+----------------------------------------------------------------------------
+

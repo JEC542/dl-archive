@@ -1,0 +1,177 @@
+CONNOR JESSUP — thread map
+171 threads (title match: 14, body-mention only: 157)
+'ment' = posts in that thread whose body matches 'jessup'. Chronological by first post.
+
+first      last       thread_id   posts  ment  T  title
+--------------------------------------------------------------------------------------------------------------
+?          ?          15782434        1     0  Y  The Jessup boy with the lisp is holding Heather and Trudy hostage in that old abandoned building!
+?          ?          18250971      572     1  .  #TheMaleFappening Comtinues
+?          ?          19197669       65     1  .  What are the rules for entire threads to be deleted?
+?          ?          21360188      143     1  .  Tab Hunter, Anthony Perkins Forbidden Love Drama in the Works From J.J. Abrams, Zachary Quinto
+?          ?          22493226      601     1  .  Predictions for 2019
+?          ?          24558644      258     2  .  Celebrities You Are 100% Certain Visit DataLounge
+?          ?          26510954      494     1  .  Who is somebody you would love to see naked?
+?          ?          26843128      114     1  .  Let’s guess if they are top or bottom
+?          ?          27625141       83     1  .  Celebrities who had crazy upbringings
+?          ?          30555032      477     2  .  Name a celebrity who you think is living paycheck to paycheck
+?          ?          33191311      188     2  .  Nailed It!: People the Datalounge Was Totally Right About
+?          ?          35034985       73     1  .  Who do you think would be on the gay and lesbian Mount Rushmore?
+?          ?          35210025      107     1  .  TV Shows with Gay Male Characters: The Revenge
+?          ?          35375309      171     1  .  Random celebrities with a fiercely devoted fandom on Datalounge but not the wider gay culture
+?          ?          35606016      175     1  .  Yet more marvelous Midwestern shenanigans
+?          ?          35857649      260     1  .  Charlie Hunnam IS Ed Gein in season 3 of Ryan Murphy’s “Monster”
+?          ?          35959227      463     1  .  new twink on the rise in Hollywood part 10
+?          ?          36448978      248     1  .  The Odyssey has a new trailer
+?          ?          36561398       14     1  .  Should I Move to China? 🤔
+2014-08-23 2014-10-09 14303366       79     1  .  Does The Bronx really exist?
+2015-11-24 2016-05-06 16096871      601     1  .  Who will come out in 2016?
+2016-01-19 2018-08-12 16339133      195     2  .  20yo Nick Robinson
+2016-02-28 2016-03-23 16533048      601     1  .  The Herbert Ross Troll, Part Eleven
+2016-03-30 2016-04-07 16683674      601     1  .  Why were the Labiancas killed?
+2016-06-03 2017-10-19 17022193      601     3  .  Timothée Chalamet Appreciation Thread
+2016-08-26 2017-02-27 17493267      321     1  .  Is Barry Jenkins' MOONLIGHT this year's Brokeback Mountain?
+2016-10-21 2016-10-31 17780699       78     2  .  Vote the hottest Twink!
+2017-04-16 2020-09-05 18722686      449     1  .  Connor from Corbin Fisher wants the world to know he's slept with Hugh Jackman
+2017-04-26 2018-03-05 18771553      413     1  .  If You Could Fuck One Man...Any Man...
+2017-08-01 2017-08-28 19367920      601     1  .  Call Me By Your Name has a Trailer (Part 9)
+2017-08-26 2017-10-04 19517874      602     2  .  Call Me By Your Name Has a 10 Part Thread, But Still Has No Dong
+2017-10-19 2017-11-29 19853226      601     1  .  Timothée Chalamet thread part 2
+2017-10-29 2017-10-30 19916545      605     1  .  Anthony Rapp Pulls the Trigger on the Kevin Spacey Rumors
+2017-12-13 2020-10-16 20190830       46     3  .  Why Didn’t DL Inform Me About Booboo Stewart?
+2018-12-28 2021-10-15 22792343      335     3  .  Ross Lynch and Gavin Leatherwood
+2019-01-16 2019-03-16 22936612      601     3  .  Julian Morris, Part 4
+2019-02-14 2019-05-10 23155543      601     3  .  Who Will Come Out in 2019? Part 3
+2019-03-10 2019-06-07 23343558      601     3  Y  Connor Jessup (Part 6)
+2019-06-07 2020-09-08 24059009      568     1  .  Celebs who out themselves with their IG habits Part 2
+2019-06-20 2020-09-19 24167583      558     2  .  Canadian gossip
+2019-08-06 2019-08-20 24428744       90     1  .  Lee Pace - As Gay White Male I've Always Felt SAFE
+2019-09-16 2020-03-14 24663776      438     1  .  "Family" 1976-1980
+2019-09-29 2020-01-04 24740804      601     1  .  Who is the biggest pass-around bottom in Hollywood?
+2020-01-08 2021-10-23 25306411      340     6  .  'Locke & Key' on Netflix
+2020-04-20 2020-04-25 25971142       65     1  .  Battlestar Galactica (2003) Marathon on SyFy
+2020-04-21 2021-01-14 25979434      208     1  .  I'm conducting a survey on behalf of Datalounge Plus; DL's NEW Streaming Service!!
+2020-04-22 2020-11-17 25986848      110     1  .  Colton Haynes names his cat after Timothy Chalamet.
+2020-05-10 2020-10-18 26115305      416     2  .  Closet Cases who successfully "fooled the world"
+2020-05-11 2020-08-11 26120636      385     1  .  Ben Platt and Noah Galvin are Dating?
+2020-05-11 2020-09-13 26123494      245     1  .  Julian Morris part 8
+2020-05-20 2020-06-09 26179267      386     1  .  13 Reasons Why: The Final Season
+2020-06-12 2021-04-07 26302252       37     1  .  Brandon Flynn tells us his coming out story
+2020-06-20 2020-06-24 26348796      276     1  Y  Connor Jessup & Miles Heizer (Part 19)
+2020-06-23 2020-06-30 26368410      142     1  .  Celebrities Who Have Never Had Scandal or Bad Press
+2020-06-24 2020-06-30 26377244      269     0  Y  Connor Jessup & Miles Heizer (Part 20)
+2020-06-24 2020-07-08 26377272      210     1  Y  Connor Jessup & Miles Heizer #20: Trapped in the Closet Edition
+2020-06-28 2020-08-01 26402197       70     1  .  Celebrity male anal hygiene
+2020-06-29 2020-07-22 26412838      200     3  .  Ben Aldridge Comes Out
+2020-07-04 2020-08-06 26445736      308     1  .  Canada's Drag Race
+2020-07-04 2021-03-17 26440392      197     1  .  Males Celebs Who’ve Definitely Fucked
+2020-07-05 2020-07-14 26455991      298     1  .  Bauer Barbecue 2
+2020-07-14 2020-07-28 26510188      220     0  Y  Connor Jessup & Miles Heizer (Part 22)
+2020-07-21 2020-07-26 26567044      178     1  .  Ben Whishaw.
+2020-08-04 2020-12-01 26660298       30     1  .  Viggo Mortensen To Play Gay Rice Queen In New Film
+2020-08-16 2020-08-18 26749794      610     1  .  Democratic National Convention - August 17-20, 2020
+2020-08-21 2020-09-16 26786494      313     2  .  Here is the first look at Netflix's Boys In the Band for us to hate
+2020-08-28 2020-09-16 26837179      414     1  .  Hot Jewish men
+2020-09-09 2020-09-14 26920503      118     1  .  Alec Baldwin Gives Birth to His 5th Child With Hilaria .
+2020-09-15 2020-09-18 26962992       61     1  .  Blue Lives Matter
+2020-10-13 2020-10-20 27146790       67     0  Y  Miles Heizer & Connor Jessup (Part 27)
+2020-10-15 2021-04-21 27157591       40     1  .  Gay celebrity dick sizes
+2020-10-22 2020-11-22 27208547      165     1  .  Stars whose death will DELIGHT you. I’m talking about “squealing with joy” glee.
+2020-11-07 2020-11-23 27318044      168     0  Y  Connor Jessup & Miles Heizer (part 28)
+2020-11-30 2021-01-12 27485708       37     0  Y  Miles Heizer & Connor Jessup (Part 29)
+2020-12-30 2021-01-17 27672473       96     1  .  Canadian Gossip - Part 2
+2021-01-21 2021-02-23 27797630      331     1  .  (no subject)
+2021-02-03 2022-01-19 27875107       71     1  .  Weirdest gay couple ever
+2021-02-07 2021-02-18 27903539       44     1  .  Who Will Come Out in 2021? Part 2
+2021-02-11 2021-02-22 27934247      149     1  .  "Celebrities" You Can't Stand
+2021-03-28 2021-03-29 28224076       39     0  Y  Connor Jessup & Miles Heizer (part 34)
+2021-04-14 2021-04-20 28327812       95     2  .  Is there a celebrity you crush on even though they are known to be a horrible human??
+2021-04-29 2021-07-20 28428824       84     1  .  Which gay celebs are rumored to be great on bed?
+2021-05-04 2021-05-08 28465923      505     1  .  Chasten Buttigieg reveals he's gained 20 lbs during the pandemic
+2021-05-17 2021-09-16 28541581      523     1  .  Who Will Come Out in 2021? Part 3
+2021-05-28 2021-06-06 28607693      122     1  .  (no subject)
+2021-06-03 2021-06-18 28650007      522     1  .  Constance Ford - Great Actress
+2021-06-11 2021-07-21 28696590       92     2  .  Which Gay Actor(s) Do You Think Comes Across as Straight?
+2021-06-19 2021-07-04 28752744      366     1  .  Lucas Hedges and Tommy Dorfman out and about in NYC
+2021-06-28 2021-07-13 28810639      242     1  .  Zachary Quinto and Brandon Flynn a thing?
+2021-07-07 2021-10-13 28862374      212     2  .  Canadian Gossip - Part 3
+2021-07-19 2021-07-21 28948529       72     1  .  Nashville Predators prospect Luke Prokop says he is gay, hopes living 'authentic life' helps NHL career
+2021-07-31 2021-10-13 29029117      147     2  .  Sebastian Croft
+2021-08-09 2021-08-23 29093525      601     2  .  Family (1976-80) Appreciation Thread
+2021-08-29 2021-12-04 29235746      578     2  .  Men you're ashamed to find fuckable
+2021-08-31 2021-10-24 29251943       53     2  .  The new Tom Ripley series on Showtime promises to dramatise all the books.
+2021-09-08 2021-09-19 29302961      161     1  .  Benedict Cumberbatch discusses straight actors playing gay roles
+2021-09-08 2021-09-17 29301893      149     1  .  New role for Matt Bomer
+2021-09-11 2021-09-17 29327447       37     0  Y  Connor Jessup & Miles Heizer (part 42)
+2021-10-02 2021-10-12 29439750      155     3  .  Remaking straight films as gay films
+2021-10-06 2021-11-30 29464658      376     1  .  Froy: “A lot of you have been asking me about my skincare routine…”
+2021-10-11 2021-11-30 29493205      246     0  Y  Connor Jessup part 2
+2021-10-13 2021-10-13 29501925       86     1  .  Guys with "small dick energy"
+2021-10-14 2021-10-16 29508556      101     1  .  Actors unexpectedly exiting television series
+2021-10-17 2021-11-27 29526505       53     1  .  Drag Race Canada season 2 - because we simply do not have enough Drag Race
+2021-11-24 2022-01-04 29767703      238     2  .  "Breeding" questions
+2021-12-03 2022-12-08 29823411      325     3  .  “Cobra Kai” star Tanner Buchanan — Is he family?
+2021-12-06 2022-01-18 29842518      358     1  .  Who will come out in 2022?
+2021-12-30 2022-01-18 29986488      114     1  .  Having Trouble Getting Hard during Sex
+2022-01-02 2022-02-01 30002782      295     3  .  Shawn Mendes Says He’s Having ‘A Hard Time’ On Social Media After Camila Cabello Split
+2022-01-03 2022-05-13 30012737      201     1  .  Nick Topel part 3 🔥
+2022-01-27 2022-02-03 30164784       71     1  .  Classic DL Threads
+2022-01-31 2022-03-19 30194828      214     1  .  All that we send into the lives of others
+2022-02-02 2022-05-08 30205080      461     1  .  Sebastian Croft (part two)
+2022-03-12 2022-06-08 30432901      518     1  .  Who will come out in 2022? Part 2
+2022-03-28 2023-01-24 30533175       68     1  .  Good-looking people with imperfect noses?
+2022-04-22 2022-07-01 30683148      188     3  Y  Connor Jessup part 5
+2022-05-08 2022-06-24 30792736      224     1  .  Sebastian Croft (part three)
+2022-05-16 2022-06-15 30838633      189     2  .  (no subject)
+2022-05-20 2022-06-25 30865153       76     2  .  Miles Heizer Part 2
+2022-05-24 2022-06-20 30894095      231     1  .  Heartstopper part 3
+2022-05-31 2022-07-16 30941585      293     2  .  Sebastian Croft 6
+2022-06-01 2022-06-28 30951814      117     1  .  Red White and Royal Blue gets movie adaptation from Amazon with Nicholas Galitzine
+2022-06-05 2022-07-16 30980537      203     2  .  (no subject)
+2022-06-15 2022-07-02 31037833      603     4  .  Kit Connor
+2022-06-15 2022-06-19 31040138      202     2  .  Sebastian Croft (part 8)
+2022-06-19 2022-06-25 31063590      188     1  .  Sebastian Croft (part nine)
+2022-06-20 2022-07-05 31067601      206     1  .  Froy es Amor 💋
+2022-06-24 2022-07-04 31092567      309     1  .  (no subject)
+2022-06-25 2022-06-30 31095257      252     2  .  Bash
+2022-06-30 2022-07-04 31128544      218     1  .  (no subject)
+2022-07-04 2022-07-06 31156572      180     8  .  Sebastian Croft
+2022-07-06 2022-07-10 31175443       36     1  .  Heartstopper 2
+2022-07-06 2022-07-11 31175507      263     1  .  Sebastian "Bash" Croft
+2022-07-10 2022-07-11 31199684       50     3  .  Kit Connor Part 2
+2022-07-11 2022-07-19 31208142      307     2  .  (no subject)
+2022-07-14 2022-07-22 31226866      206     1  .  Joe Locke
+2022-07-25 2022-08-12 31298021      259     4  .  The Chronicles of Bash
+2022-07-27 2022-08-07 31315164      346     1  .  Shawn Mendes cancels AGAIN - whole tour is off!!!
+2022-08-11 2023-05-22 31391554      242     3  .  Miles Heizer Part 3
+2022-08-12 2022-08-22 31394051      236     1  .  Sebastian Croft
+2022-08-15 2024-03-06 31417401      297     1  .  Eight Is Enough 1977 To 1981
+2022-08-20 2022-12-09 31451545      237     1  .  Guessing celeb cock sizes!
+2022-08-28 2023-01-25 31507121      153     2  .  EMERGENCY — Is Joshua Bassett alright???
+2022-10-29 2022-10-29 31908888      136     1  .  Sebastian Croft
+2022-11-02 2022-12-06 31929408      461     5  .  ‘Heartstopper’ star Kit Connor says he has been forced to come out as bisexual
+2022-11-05 2022-12-11 31951356      601     1  .  Heartstopper
+2022-11-13 2022-11-29 31957613      275     2  .  What scandals/drama do you predict certain celebrities will have in the future?
+2022-11-28 2023-03-19 32087740      421     1  .  UGLY Celebrities Who Think They're Hot
+2022-11-30 2022-12-05 32095686      601     1  .  Heartstopper
+2023-02-11 2024-01-26 32434768       69     1  .  What was Sada Thompson/Kate Lawrence's biggest challenge?
+2023-02-13 2023-03-12 32444648      331     1  .  Shitty Actors Who Should Have Just Done Gay Porn
+2023-02-19 2023-03-04 32478273      189     1  .  Which gay stars seem like they'd be good in bed?
+2023-03-16 2023-03-20 32628242      208     1  .  Conservative Pundit Can't Define ‘Woke’ During Interview About Her Book On Wokeness
+2023-03-27 2023-05-26 32692393      215     1  .  Examples of ugly people with high self-esteem
+2023-04-20 2023-05-10 32820995       87     1  .  Celebrity Rumors You Believe
+2023-04-25 2024-04-05 32839781      119     1  .  Daniel Craig lusts after Drew Starkey in upcoming film, “Queer”
+2023-06-16 2023-12-05 33065403      120     1  .  Mary Steenburgen
+2023-06-30 2023-06-30 33145538       56     1  .  Heartstopper
+2023-07-03 2023-07-03 33158241      155     1  .  Heartstopper
+2023-08-06 2023-08-07 33300552      139     1  .  Heartstopper
+2023-09-04 2023-09-05 33411238      120     1  .  Heartstopper
+2023-12-01 2023-12-01 33721116      139     1  .  Heartstopper
+2024-05-12 2024-05-29 34328833      565     1  .  Dateline Port Charles: Wedding of the Year
+2024-07-09 2024-07-11 34528104       52     1  .  Celebrity gaps in your knowledge.
+2024-08-07 2024-09-05 34643079      122     1  .  Is there a Tercel  that goes from Pine Valley to Llanview?
+2024-08-27 2024-09-08 34723295      282     1  .  30 Rock (2006-2013)
+2024-10-26 2024-11-02 34915548       32     1  Y  Connor Jessup & Sebastian Croft: are they fucking?
+2024-11-12 2024-11-18 34975827       51     1  .  Glen Powell and Cooper koch starring together in a gay erotic thriller/drama  would be dream casting
+2025-01-01 2025-01-01 35133799       32     1  .  Cultures which embrace male nudity
+2025-01-07 2025-01-07 35156049        1     1  .  The official Luigi miniseries casting thread
+2025-01-26 2025-02-24 35221338      603     1  .  new twink on the rise in Hollywood pt 3

@@ -1,0 +1,135 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Spike Author Pull — Naughty Nicole / Peg / Dionne Warwick
+  Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+  Coverage: 41,417 threads, years 2003–2026
+  Streaming from record_id 0 (0 rows done)
+  50,000 rows | nn_author:0 peg_author:0 peg_body:0 dionne_author:0
+[heartbeat] 11:35:30 rows=50000 rpm=inf retries=0 eta~0min
+  100,000 rows | nn_author:0 peg_author:0 peg_body:0 dionne_author:0
+[heartbeat] 11:37:19 rows=100000 rpm=27621 retries=0 eta~123min
+  150,000 rows | nn_author:0 peg_author:0 peg_body:0 dionne_author:0
+[heartbeat] 11:39:04 rows=150000 rpm=28117 retries=0 eta~119min
+  200,000 rows | nn_author:0 peg_author:0 peg_body:0 dionne_author:0
+[heartbeat] 11:40:51 rows=200000 rpm=28333 retries=0 eta~116min
+  250,000 rows | nn_author:0 peg_author:0 peg_body:0 dionne_author:0
+[heartbeat] 11:42:36 rows=250000 rpm=28237 retries=0 eta~115min
+  300,000 rows | nn_author:0 peg_author:0 peg_body:1 dionne_author:0
+[heartbeat] 11:44:21 rows=300000 rpm=28446 retries=0 eta~112min
+  350,000 rows | nn_author:0 peg_author:0 peg_body:1 dionne_author:0
+[heartbeat] 11:46:12 rows=350000 rpm=27791 retries=0 eta~113min
+  400,000 rows | nn_author:0 peg_author:0 peg_body:2 dionne_author:0
+[heartbeat] 11:47:59 rows=400000 rpm=27619 retries=0 eta~112min
+  450,000 rows | nn_author:0 peg_author:0 peg_body:2 dionne_author:0
+[heartbeat] 11:49:41 rows=450000 rpm=28657 retries=0 eta~106min
+  500,000 rows | nn_author:0 peg_author:0 peg_body:3 dionne_author:0
+[heartbeat] 11:51:27 rows=500000 rpm=28851 retries=0 eta~104min
+  550,000 rows | nn_author:0 peg_author:0 peg_body:3 dionne_author:0
+[heartbeat] 11:53:09 rows=550000 rpm=28950 retries=0 eta~102min
+  600,000 rows | nn_author:0 peg_author:0 peg_body:3 dionne_author:0
+[heartbeat] 11:54:51 rows=600000 rpm=29435 retries=0 eta~99min
+  650,000 rows | nn_author:0 peg_author:0 peg_body:3 dionne_author:0
+[heartbeat] 11:56:30 rows=650000 rpm=29749 retries=0 eta~96min
+  700,000 rows | nn_author:0 peg_author:0 peg_body:3 dionne_author:0
+[heartbeat] 11:58:11 rows=700000 rpm=29888 retries=0 eta~94min
+  750,000 rows | nn_author:0 peg_author:0 peg_body:4 dionne_author:0
+[heartbeat] 11:59:53 rows=750000 rpm=29583 retries=0 eta~93min
+  800,000 rows | nn_author:489 peg_author:0 peg_body:4 dionne_author:0
+[heartbeat] 12:02:09 rows=800000 rpm=25241 retries=0 eta~107min
+  850,000 rows | nn_author:601 peg_author:0 peg_body:5 dionne_author:0
+[heartbeat] 12:03:55 rows=850000 rpm=24837 retries=0 eta~107min
+  900,000 rows | nn_author:601 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:05:37 rows=900000 rpm=28819 retries=0 eta~90min
+  950,000 rows | nn_author:601 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:07:24 rows=950000 rpm=28609 retries=0 eta~89min
+  1,000,000 rows | nn_author:885 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:09:03 rows=1000000 rpm=29164 retries=0 eta~86min
+  1,050,000 rows | nn_author:903 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:10:49 rows=1050000 rpm=29271 retries=0 eta~84min
+  1,100,000 rows | nn_author:936 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:12:30 rows=1100000 rpm=28917 retries=0 eta~83min
+  1,150,000 rows | nn_author:980 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:14:09 rows=1150000 rpm=29991 retries=0 eta~78min
+  1,200,000 rows | nn_author:980 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:15:56 rows=1200000 rpm=29200 retries=0 eta~79min
+  1,250,000 rows | nn_author:980 peg_author:0 peg_body:6 dionne_author:0
+[heartbeat] 12:17:47 rows=1250000 rpm=27572 retries=0 eta~82min
+  1,300,000 rows | nn_author:980 peg_author:0 peg_body:7 dionne_author:0
+[heartbeat] 12:19:32 rows=1300000 rpm=27740 retries=0 eta~79min
+  1,350,000 rows | nn_author:980 peg_author:0 peg_body:8 dionne_author:0
+[heartbeat] 12:21:23 rows=1350000 rpm=27769 retries=0 eta~77min
+  1,400,000 rows | nn_author:980 peg_author:0 peg_body:8 dionne_author:0
+[heartbeat] 12:23:05 rows=1400000 rpm=28247 retries=0 eta~74min
+  1,450,000 rows | nn_author:980 peg_author:0 peg_body:9 dionne_author:0
+[heartbeat] 12:24:46 rows=1450000 rpm=29627 retries=0 eta~69min
+  1,500,000 rows | nn_author:980 peg_author:0 peg_body:9 dionne_author:0
+[heartbeat] 12:26:29 rows=1500000 rpm=29366 retries=0 eta~68min
+  1,550,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:28:09 rows=1550000 rpm=29448 retries=0 eta~66min
+  1,600,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:29:50 rows=1600000 rpm=29761 retries=0 eta~64min
+  1,650,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:31:36 rows=1650000 rpm=29062 retries=0 eta~64min
+  1,700,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:33:20 rows=1700000 rpm=28601 retries=0 eta~63min
+  1,750,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:34:58 rows=1750000 rpm=29613 retries=0 eta~59min
+  1,800,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:36:40 rows=1800000 rpm=30001 retries=0 eta~57min
+  1,850,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:38:24 rows=1850000 rpm=29229 retries=0 eta~56min
+  1,900,000 rows | nn_author:980 peg_author:0 peg_body:10 dionne_author:0
+[heartbeat] 12:40:08 rows=1900000 rpm=28873 retries=0 eta~55min
+  1,950,000 rows | nn_author:980 peg_author:0 peg_body:11 dionne_author:0
+[heartbeat] 12:41:52 rows=1950000 rpm=28814 retries=0 eta~54min
+  2,000,000 rows | nn_author:980 peg_author:0 peg_body:11 dionne_author:0
+[heartbeat] 12:43:35 rows=2000000 rpm=28982 retries=0 eta~52min
+  2,050,000 rows | nn_author:980 peg_author:0 peg_body:11 dionne_author:0
+[heartbeat] 12:45:17 rows=2050000 rpm=29209 retries=0 eta~50min
+  2,100,000 rows | nn_author:980 peg_author:0 peg_body:11 dionne_author:0
+[heartbeat] 12:47:10 rows=2100000 rpm=27943 retries=0 eta~50min
+  2,150,000 rows | nn_author:980 peg_author:0 peg_body:11 dionne_author:0
+[heartbeat] 12:48:51 rows=2150000 rpm=28041 retries=0 eta~48min
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Read timed out. (read timeout=60), waiting 15s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.31764520&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 30s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.31764520&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 60s...
+  2,200,000 rows | nn_author:980 peg_author:0 peg_body:11 dionne_author:0
+[heartbeat] 13:22:23 rows=2200000 rpm=inf retries=3 eta~0min
+  2,250,000 rows | nn_author:980 peg_author:0 peg_body:11 dionne_author:0
+[heartbeat] 13:24:31 rows=2250000 rpm=23439 retries=3 eta~53min
+  2,300,000 rows | nn_author:980 peg_author:0 peg_body:12 dionne_author:0
+[heartbeat] 13:26:11 rows=2300000 rpm=26269 retries=3 eta~46min
+  2,350,000 rows | nn_author:980 peg_author:0 peg_body:12 dionne_author:0
+[heartbeat] 13:27:59 rows=2350000 rpm=28826 retries=3 eta~40min
+  2,400,000 rows | nn_author:980 peg_author:0 peg_body:12 dionne_author:0
+[heartbeat] 13:29:52 rows=2400000 rpm=27129 retries=3 eta~41min
+  2,450,000 rows | nn_author:980 peg_author:0 peg_body:13 dionne_author:0
+[heartbeat] 13:31:46 rows=2450000 rpm=26440 retries=3 eta~40min
+  2,500,000 rows | nn_author:980 peg_author:0 peg_body:13 dionne_author:0
+[heartbeat] 13:33:35 rows=2500000 rpm=26993 retries=3 eta~37min
+  2,550,000 rows | nn_author:980 peg_author:0 peg_body:13 dionne_author:0
+[heartbeat] 13:35:30 rows=2550000 rpm=26763 retries=3 eta~35min
+  2,600,000 rows | nn_author:980 peg_author:0 peg_body:13 dionne_author:0
+[heartbeat] 13:37:24 rows=2600000 rpm=26124 retries=3 eta~34min
+  2,650,000 rows | nn_author:980 peg_author:0 peg_body:13 dionne_author:0
+[heartbeat] 13:39:19 rows=2650000 rpm=26204 retries=3 eta~32min
+  2,700,000 rows | nn_author:980 peg_author:0 peg_body:13 dionne_author:0
+[heartbeat] 13:41:16 rows=2700000 rpm=25889 retries=3 eta~31min
+  2,750,000 rows | nn_author:980 peg_author:0 peg_body:13 dionne_author:0
+[heartbeat] 13:43:20 rows=2750000 rpm=24892 retries=3 eta~30min
+  2,800,000 rows | nn_author:980 peg_author:0 peg_body:15 dionne_author:0
+[heartbeat] 13:45:16 rows=2800000 rpm=25012 retries=3 eta~28min
+  2,850,000 rows | nn_author:980 peg_author:0 peg_body:16 dionne_author:0
+[heartbeat] 13:47:11 rows=2850000 rpm=25940 retries=3 eta~25min
+  2,900,000 rows | nn_author:980 peg_author:0 peg_body:16 dionne_author:0
+[heartbeat] 13:49:08 rows=2900000 rpm=25892 retries=3 eta~23min
+  2,950,000 rows | nn_author:980 peg_author:0 peg_body:17 dionne_author:0
+[heartbeat] 13:51:02 rows=2950000 rpm=26044 retries=3 eta~21min
+  3,000,000 rows | nn_author:980 peg_author:0 peg_body:17 dionne_author:0
+[heartbeat] 13:53:02 rows=3000000 rpm=25622 retries=3 eta~20min
+  3,050,000 rows | nn_author:980 peg_author:0 peg_body:17 dionne_author:0
+[heartbeat] 13:54:58 rows=3050000 rpm=25436 retries=3 eta~18min
+  3,100,000 rows | nn_author:980 peg_author:0 peg_body:17 dionne_author:0
+[heartbeat] 13:56:55 rows=3100000 rpm=25781 retries=3 eta~16min
+  3,150,000 rows | nn_author:980 peg_author:0 peg_body:18 dionne_author:0
+[heartbeat] 13:58:54 rows=3150000 rpm=25333 retries=3 eta~14min

@@ -1,0 +1,115 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Pass 4b — phrase emergence discovery (corrected)
+  Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+  Phase A: streaming from record_id 0 (0 rows already done)
+  50,000 rows | 47076 rows/min | SQLite: 82MB
+  100,000 rows | 46503 rows/min | SQLite: 164MB
+  150,000 rows | 45711 rows/min | SQLite: 244MB
+  200,000 rows | 45014 rows/min | SQLite: 321MB
+  250,000 rows | 43920 rows/min | SQLite: 402MB
+  300,000 rows | 42688 rows/min | SQLite: 484MB
+  350,000 rows | 41632 rows/min | SQLite: 573MB
+  400,000 rows | 40920 rows/min | SQLite: 649MB
+  450,000 rows | 40257 rows/min | SQLite: 725MB
+  500,000 rows | 39959 rows/min | SQLite: 792MB
+  550,000 rows | 39677 rows/min | SQLite: 864MB
+  600,000 rows | 39360 rows/min | SQLite: 940MB
+  650,000 rows | 38895 rows/min | SQLite: 1024MB
+  700,000 rows | 38485 rows/min | SQLite: 1096MB
+  750,000 rows | 38147 rows/min | SQLite: 1163MB
+  800,000 rows | 37812 rows/min | SQLite: 1240MB
+  850,000 rows | 37381 rows/min | SQLite: 1315MB
+  900,000 rows | 37129 rows/min | SQLite: 1391MB
+  950,000 rows | 36818 rows/min | SQLite: 1465MB
+  1,000,000 rows | 36555 rows/min | SQLite: 1537MB
+  1,050,000 rows | 36250 rows/min | SQLite: 1611MB
+  1,100,000 rows | 35884 rows/min | SQLite: 1684MB
+  1,150,000 rows | 35501 rows/min | SQLite: 1761MB
+  1,200,000 rows | 35333 rows/min | SQLite: 1833MB
+  1,250,000 rows | 35181 rows/min | SQLite: 1906MB
+  1,300,000 rows | 34991 rows/min | SQLite: 1982MB
+  1,350,000 rows | 34843 rows/min | SQLite: 2054MB
+  1,400,000 rows | 34605 rows/min | SQLite: 2128MB
+  1,450,000 rows | 34434 rows/min | SQLite: 2202MB
+  1,500,000 rows | 34271 rows/min | SQLite: 2276MB
+  1,550,000 rows | 34147 rows/min | SQLite: 2352MB
+  1,600,000 rows | 34061 rows/min | SQLite: 2425MB
+  1,650,000 rows | 33890 rows/min | SQLite: 2498MB
+  1,700,000 rows | 33744 rows/min | SQLite: 2571MB
+  1,750,000 rows | 33629 rows/min | SQLite: 2644MB
+  1,800,000 rows | 33529 rows/min | SQLite: 2716MB
+  1,850,000 rows | 33401 rows/min | SQLite: 2788MB
+  1,900,000 rows | 33286 rows/min | SQLite: 2860MB
+  1,950,000 rows | 33187 rows/min | SQLite: 2930MB
+  2,000,000 rows | 33128 rows/min | SQLite: 3002MB
+  2,050,000 rows | 33115 rows/min | SQLite: 3069MB
+  2,100,000 rows | 33027 rows/min | SQLite: 3142MB
+  2,150,000 rows | 32916 rows/min | SQLite: 3214MB
+  2,200,000 rows | 32834 rows/min | SQLite: 3286MB
+  2,250,000 rows | 32760 rows/min | SQLite: 3354MB
+  2,300,000 rows | 32714 rows/min | SQLite: 3421MB
+  2,350,000 rows | 32645 rows/min | SQLite: 3487MB
+  2,400,000 rows | 32584 rows/min | SQLite: 3553MB
+  2,450,000 rows | 32555 rows/min | SQLite: 3619MB
+  2,500,000 rows | 32545 rows/min | SQLite: 3685MB
+  2,550,000 rows | 32520 rows/min | SQLite: 3750MB
+  2,600,000 rows | 32424 rows/min | SQLite: 3819MB
+  2,650,000 rows | 32329 rows/min | SQLite: 3886MB
+  2,700,000 rows | 32173 rows/min | SQLite: 3953MB
+  2,750,000 rows | 32054 rows/min | SQLite: 4019MB
+  2,800,000 rows | 31897 rows/min | SQLite: 4089MB
+  2,850,000 rows | 31768 rows/min | SQLite: 4159MB
+  2,900,000 rows | 31660 rows/min | SQLite: 4230MB
+  2,950,000 rows | 31543 rows/min | SQLite: 4299MB
+  3,000,000 rows | 31389 rows/min | SQLite: 4370MB
+
+  Phase A complete: 3,007,060 rows.
+
+  Phase B: aggregating spread in SQLite...
+  Total distinct threads: 41,417
+  Computing candidates (this may take a few minutes)...
+  Candidates with >= 8 distinct threads: 875,704
+
+  Phase C: enriching top 300 with trajectory + first_ts...
+    enriched 50/300
+    enriched 100/300
+    enriched 150/300
+    enriched 200/300
+    enriched 250/300
+    enriched 300/300
+
+  Phase D: fetching sample record_ids (300 candidates)...
+    50/300 done
+    100/300 done
+    150/300 done
+    200/300 done
+    250/300 done
+    300/300 done
+
+Saved top 300 candidates → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_pass4b_phrases.json
+Report written → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_pass4b_report.md
+
+Top 20 by score:
+  #  1  score=15235.5  idf=0.999  spread=15,247  'must'
+  #  2  score=15235.5  idf=0.999  spread=15,254  'person'
+  #  3  score=15235.4  idf=0.997  spread=15,284  'at least'
+  #  4  score=15235.3  idf=1.004  spread=15,169  'believe'
+  #  5  score=15234.0  idf=1.014  spread=15,026  'once'
+  #  6  score=15233.9  idf=0.986  spread=15,458  'mean'
+  #  7  score=15233.7  idf=1.015  spread=15,004  'point'
+  #  8  score=15233.4  idf=0.984  spread=15,488  'doing'
+  #  9  score=15233.2  idf=1.017  spread=14,977  'looking'
+  # 10  score=15232.8  idf=1.019  spread=14,951  'went'
+  # 11  score=15232.6  idf=1.019  spread=14,944  'remember'
+  # 12  score=15232.6  idf=1.020  spread=14,941  'isn't'
+  # 13  score=15230.9  idf=0.976  spread=15,609  'having'
+  # 14  score=15230.9  idf=0.976  spread=15,610  'everyone'
+  # 15  score=15229.8  idf=1.028  spread=14,822  'part'
+  # 16  score=15229.4  idf=0.972  spread=15,670  'give'
+  # 17  score=15227.9  idf=0.969  spread=15,719  'kind'
+  # 18  score=15226.3  idf=1.035  spread=14,711  'without'
+  # 19  score=15226.2  idf=1.035  spread=14,707  'world'
+  # 20  score=15221.4  idf=0.958  spread=15,895  'seems'
+
+Pass 4b complete. STOP — awaiting human review of top 50 in report.

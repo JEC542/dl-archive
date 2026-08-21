@@ -1,0 +1,36 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Spike Author Pull — Naughty Nicole / Peg / Dionne Warwick
+  Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+  Coverage: 41,417 threads, years 2003–2026
+  Streaming from record_id 35,528,608 (3,150,000 rows done)
+  3,200,000 rows | nn_author:980 peg_author:0 peg_body:18 dionne_author:0
+[heartbeat] 15:22:05 rows=3200000 rpm=inf retries=0 eta~0min
+  3,250,000 rows | nn_author:980 peg_author:0 peg_body:18 dionne_author:0
+[heartbeat] 15:24:06 rows=3250000 rpm=24675 retries=0 eta~10min
+  3,300,000 rows | nn_author:980 peg_author:0 peg_body:18 dionne_author:0
+[heartbeat] 15:26:06 rows=3300000 rpm=24840 retries=0 eta~8min
+  3,350,000 rows | nn_author:980 peg_author:0 peg_body:18 dionne_author:0
+[heartbeat] 15:28:04 rows=3350000 rpm=25244 retries=0 eta~6min
+  3,400,000 rows | nn_author:980 peg_author:0 peg_body:19 dionne_author:0
+[heartbeat] 15:30:05 rows=3400000 rpm=25115 retries=0 eta~4min
+  3,450,000 rows | nn_author:980 peg_author:0 peg_body:20 dionne_author:0
+[heartbeat] 15:32:15 rows=3450000 rpm=23932 retries=0 eta~2min
+
+  Stream complete: 3,485,711 rows.
+Results → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_author_pull.json
+Report → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_author_pull_report.md
+
+=== SUMMARY ===
+  nn_exact                   spread=    3  count=  980
+  nn_contains                spread=    3  count=  980
+  peg_author_exact           spread=    0  count=    0
+  peg_author_prefix          spread=    0  count=    0
+  peg_author_token           spread=    0  count=    0
+  peg_body_context           spread=   20  count=   24
+  dionne_author              spread=    0  count=    0
+
+  Peg author union:   0 threads
+  Peg overlap (both): 0 threads
+
+Done. Awaiting human review.

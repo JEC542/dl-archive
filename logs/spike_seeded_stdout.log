@@ -1,0 +1,186 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Spike Seeded Pass — full corpus body + author sweep
+  Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+  Coverage: 41,417 threads, 21 years (2003–2026)
+  Streaming from record_id 0 (0 rows done)
+  50,000 rows | 54551/min | eldergay:0 muriel:2 helen_lawson:10
+  100,000 rows | 56059/min | eldergay:43 muriel:8 helen_lawson:23
+  150,000 rows | 57091/min | eldergay:48 muriel:8 helen_lawson:25
+  200,000 rows | 57484/min | eldergay:54 muriel:11 helen_lawson:30
+  Fetch error: ("Connection broken: ConnectionResetError(54, 'Connection reset by peer')", ConnectionResetError(54, 'Connection reset by peer')), waiting 15s...
+  Fetch error: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')), waiting 15s...
+  250,000 rows | 10696/min | eldergay:74 muriel:19 helen_lawson:32
+  Fetch error: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')), waiting 15s...
+  Fetch error: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')), waiting 30s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Read timed out. (read timeout=60), waiting 15s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Read timed out. (read timeout=60), waiting 15s...
+  Fetch error: ("Connection broken: ConnectionResetError(54, 'Connection reset by peer')", ConnectionResetError(54, 'Connection reset by peer')), waiting 15s...
+  Fetch error: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')), waiting 30s...
+  300,000 rows | 625/min | eldergay:99 muriel:26 helen_lawson:37
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Read timed out. (read timeout=60), waiting 15s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Read timed out. (read timeout=60), waiting 15s...
+  350,000 rows | 557/min | eldergay:122 muriel:34 helen_lawson:49
+  400,000 rows | 630/min | eldergay:133 muriel:41 helen_lawson:57
+  450,000 rows | 708/min | eldergay:150 muriel:52 helen_lawson:63
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Spike Seeded Pass — full corpus body + author sweep
+  Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+  Coverage: 41,417 threads, 21 years (2003–2026)
+  Streaming from record_id 18,659,936 (450,000 rows done)
+  500,000 rows | 678233/min | eldergay:174 muriel:60 helen_lawson:70
+  550,000 rows | 352092/min | eldergay:198 muriel:77 helen_lawson:74
+  600,000 rows | 253364/min | eldergay:231 muriel:87 helen_lawson:78
+  650,000 rows | 203744/min | eldergay:259 muriel:104 helen_lawson:80
+  700,000 rows | 174091/min | eldergay:278 muriel:113 helen_lawson:83
+  750,000 rows | 154747/min | eldergay:293 muriel:127 helen_lawson:86
+  800,000 rows | 141458/min | eldergay:315 muriel:140 helen_lawson:87
+  850,000 rows | 131326/min | eldergay:348 muriel:161 helen_lawson:89
+  900,000 rows | 123711/min | eldergay:385 muriel:181 helen_lawson:95
+  950,000 rows | 116489/min | eldergay:416 muriel:202 helen_lawson:98
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Spike Seeded Pass — full corpus body + author sweep
+  Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+  Coverage: 41,417 threads, 21 years (2003–2026)
+  Streaming from record_id 25,834,007 (950,000 rows done)
+  1,000,000 rows | eldergay:440 muriel:233 helen_lawson:106
+[RunHealth] rows=1,000,000  rpm=601418  retries=0  stall=0s  eta=4min
+  1,050,000 rows | eldergay:465 muriel:262 helen_lawson:109
+[RunHealth] rows=1,050,000  rpm=318526  retries=0  stall=0s  eta=8min
+  1,100,000 rows | eldergay:479 muriel:288 helen_lawson:120
+[RunHealth] rows=1,100,000  rpm=222786  retries=0  stall=0s  eta=11min
+  1,150,000 rows | eldergay:513 muriel:323 helen_lawson:128
+[RunHealth] rows=1,150,000  rpm=175809  retries=0  stall=0s  eta=13min
+  1,200,000 rows | eldergay:545 muriel:359 helen_lawson:138
+[RunHealth] rows=1,200,000  rpm=147193  retries=0  stall=0s  eta=15min
+  1,250,000 rows | eldergay:567 muriel:388 helen_lawson:147
+[RunHealth] rows=1,250,000  rpm=126801  retries=0  stall=0s  eta=17min
+  1,300,000 rows | eldergay:599 muriel:413 helen_lawson:153
+[RunHealth] rows=1,300,000  rpm=112251  retries=0  stall=0s  eta=19min
+  1,350,000 rows | eldergay:631 muriel:442 helen_lawson:161
+[RunHealth] rows=1,350,000  rpm=101761  retries=0  stall=0s  eta=21min
+  1,400,000 rows | eldergay:661 muriel:482 helen_lawson:167
+[RunHealth] rows=1,400,000  rpm=94195  retries=0  stall=0s  eta=22min
+  1,450,000 rows | eldergay:700 muriel:510 helen_lawson:174
+[RunHealth] rows=1,450,000  rpm=87800  retries=0  stall=0s  eta=23min
+  1,500,000 rows | eldergay:735 muriel:533 helen_lawson:178
+[RunHealth] rows=1,500,000  rpm=82465  retries=0  stall=0s  eta=24min
+  1,550,000 rows | eldergay:780 muriel:563 helen_lawson:184
+[RunHealth] rows=1,550,000  rpm=77991  retries=0  stall=0s  eta=24min
+  1,600,000 rows | eldergay:807 muriel:599 helen_lawson:190
+[RunHealth] rows=1,600,000  rpm=74119  retries=0  stall=0s  eta=25min
+  1,650,000 rows | eldergay:830 muriel:622 helen_lawson:192
+[RunHealth] rows=1,650,000  rpm=70882  retries=0  stall=0s  eta=25min
+  1,700,000 rows | eldergay:860 muriel:648 helen_lawson:196
+[RunHealth] rows=1,700,000  rpm=68126  retries=0  stall=0s  eta=26min
+  1,750,000 rows | eldergay:893 muriel:673 helen_lawson:200
+[RunHealth] rows=1,750,000  rpm=65805  retries=0  stall=0s  eta=26min
+  1,800,000 rows | eldergay:929 muriel:690 helen_lawson:207
+[RunHealth] rows=1,800,000  rpm=63940  retries=0  stall=0s  eta=26min
+  1,850,000 rows | eldergay:960 muriel:715 helen_lawson:212
+[RunHealth] rows=1,850,000  rpm=62160  retries=0  stall=0s  eta=26min
+  1,900,000 rows | eldergay:995 muriel:739 helen_lawson:220
+[RunHealth] rows=1,900,000  rpm=60556  retries=0  stall=0s  eta=26min
+  1,950,000 rows | eldergay:1035 muriel:755 helen_lawson:223
+[RunHealth] rows=1,950,000  rpm=58899  retries=0  stall=0s  eta=25min
+  2,000,000 rows | eldergay:1080 muriel:768 helen_lawson:230
+[RunHealth] rows=2,000,000  rpm=57428  retries=0  stall=0s  eta=25min
+  2,050,000 rows | eldergay:1119 muriel:793 helen_lawson:240
+[RunHealth] rows=2,050,000  rpm=56149  retries=0  stall=0s  eta=25min
+  2,100,000 rows | eldergay:1153 muriel:809 helen_lawson:243
+[RunHealth] rows=2,100,000  rpm=54926  retries=0  stall=0s  eta=25min
+  2,150,000 rows | eldergay:1203 muriel:829 helen_lawson:249
+[RunHealth] rows=2,150,000  rpm=53931  retries=0  stall=0s  eta=24min
+  2,200,000 rows | eldergay:1225 muriel:858 helen_lawson:261
+[RunHealth] rows=2,200,000  rpm=53015  retries=0  stall=0s  eta=24min
+  2,250,000 rows | eldergay:1258 muriel:888 helen_lawson:264
+[RunHealth] rows=2,250,000  rpm=52193  retries=0  stall=0s  eta=23min
+  2,300,000 rows | eldergay:1289 muriel:912 helen_lawson:270
+[RunHealth] rows=2,300,000  rpm=51440  retries=0  stall=0s  eta=22min
+  2,350,000 rows | eldergay:1319 muriel:940 helen_lawson:276
+[RunHealth] rows=2,350,000  rpm=50714  retries=0  stall=0s  eta=22min
+  2,400,000 rows | eldergay:1344 muriel:967 helen_lawson:280
+[RunHealth] rows=2,400,000  rpm=50037  retries=0  stall=0s  eta=21min
+  2,450,000 rows | eldergay:1361 muriel:998 helen_lawson:283
+[RunHealth] rows=2,450,000  rpm=49389  retries=0  stall=0s  eta=20min
+  2,500,000 rows | eldergay:1382 muriel:1027 helen_lawson:287
+[RunHealth] rows=2,500,000  rpm=48694  retries=0  stall=0s  eta=20min
+  2,550,000 rows | eldergay:1406 muriel:1056 helen_lawson:292
+[RunHealth] rows=2,550,000  rpm=48058  retries=0  stall=0s  eta=19min
+  2,600,000 rows | eldergay:1429 muriel:1085 helen_lawson:299
+[RunHealth] rows=2,600,000  rpm=47467  retries=0  stall=0s  eta=18min
+  2,650,000 rows | eldergay:1467 muriel:1102 helen_lawson:309
+[RunHealth] rows=2,650,000  rpm=46902  retries=0  stall=0s  eta=17min
+  2,700,000 rows | eldergay:1496 muriel:1130 helen_lawson:313
+[RunHealth] rows=2,700,000  rpm=46382  retries=0  stall=0s  eta=16min
+  2,750,000 rows | eldergay:1523 muriel:1156 helen_lawson:315
+[RunHealth] rows=2,750,000  rpm=45846  retries=0  stall=0s  eta=15min
+  2,800,000 rows | eldergay:1551 muriel:1183 helen_lawson:323
+[RunHealth] rows=2,800,000  rpm=45404  retries=0  stall=0s  eta=14min
+  2,850,000 rows | eldergay:1574 muriel:1205 helen_lawson:329
+[RunHealth] rows=2,850,000  rpm=45016  retries=0  stall=0s  eta=13min
+  2,900,000 rows | eldergay:1596 muriel:1225 helen_lawson:338
+[RunHealth] rows=2,900,000  rpm=44675  retries=0  stall=0s  eta=12min
+  2,950,000 rows | eldergay:1624 muriel:1244 helen_lawson:344
+[RunHealth] rows=2,950,000  rpm=44337  retries=0  stall=0s  eta=11min
+  3,000,000 rows | eldergay:1648 muriel:1277 helen_lawson:360
+[RunHealth] rows=3,000,000  rpm=43935  retries=0  stall=0s  eta=10min
+  3,050,000 rows | eldergay:1665 muriel:1296 helen_lawson:368
+[RunHealth] rows=3,050,000  rpm=43421  retries=0  stall=0s  eta=9min
+  3,100,000 rows | eldergay:1691 muriel:1314 helen_lawson:371
+[RunHealth] rows=3,100,000  rpm=43097  retries=0  stall=0s  eta=8min
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Read timed out. (read timeout=60), waiting 15s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.35522534&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 30s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.35522534&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 60s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.35522534&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 120s...
+  3,150,000 rows | eldergay:1712 muriel:1329 helen_lawson:381
+[RunHealth] rows=3,150,000  rpm=40135  retries=4  stall=0s  eta=7min
+  3,200,000 rows | eldergay:1740 muriel:1349 helen_lawson:391
+[RunHealth] rows=3,200,000  rpm=39784  retries=4  stall=0s  eta=6min
+  3,250,000 rows | eldergay:1764 muriel:1372 helen_lawson:396
+[RunHealth] rows=3,250,000  rpm=39497  retries=4  stall=0s  eta=5min
+  3,300,000 rows | eldergay:1793 muriel:1389 helen_lawson:402
+[RunHealth] rows=3,300,000  rpm=39267  retries=4  stall=0s  eta=4min
+  3,350,000 rows | eldergay:1823 muriel:1405 helen_lawson:409
+[RunHealth] rows=3,350,000  rpm=39042  retries=4  stall=0s  eta=3min
+  3,400,000 rows | eldergay:1842 muriel:1420 helen_lawson:417
+[RunHealth] rows=3,400,000  rpm=38803  retries=4  stall=0s  eta=1min
+  3,450,000 rows | eldergay:1884 muriel:1492 helen_lawson:431
+[RunHealth] rows=3,450,000  rpm=38519  retries=4  stall=0s  eta=0min
+
+  Stream complete: 3,485,711 rows.
+Results → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_seeded.json
+Report → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_seeded_report.md
+
+=== BODY SEEDS — FINAL SPREAD ===
+  eldergay                        spread= 1,914  count= 2,861  first=2011-11-04
+  mary_exclamation                spread= 2,165  count= 2,858  first=2007-11-09
+  muriel                          spread= 1,568  count= 2,921  first=2007-03-02
+  peg_term                        spread= 1,744  count= 2,923  first=2007-09-13
+  helen_lawson                    spread=   440  count=   621  first=2008-03-04
+  neely                           spread=   139  count=   323  first=2009-03-22
+  judy_garland_constellation      spread= 1,371  count= 2,340  first=2007-05-28
+  liza                            spread= 5,654  count=14,503  first=2001-09-11
+  dr_lulu_fong                    spread=     0  count=     0  first=
+  simon_halls                     spread=    69  count=   117  first=2011-02-06
+  naughty_nicole                  spread=     0  count=     0  first=
+  voice_of_the_night              spread=    23  count=    28  first=2010-04-09
+  ann_margret                     spread=   192  count=   353  first=2008-04-03
+  poo_shoes                       spread=   180  count=   414  first=2015-01-13
+  ruth_madoff_frame               spread=   793  count=   936  first=2007-05-14
+  ruth_madoff_frame_ext           spread=     3  count=     3  first=2022-10-14
+  valley_of_the_dolls             spread=   210  count=   289  first=2011-03-23
+  freeper                         spread=   445  count=   735  first=2001-09-11
+  dionne_warwick                  spread=   251  count=   396  first=2009-03-22
+  posting_as                      spread=    99  count=   122  first=2009-08-06
+
+=== AUTHOR TEMPLATES — DISTINCT FILLS ===
+  troll_suffix                    fills=  13  top3: '2015 Poll', '2012 Poll', '2013 Poll'
+  mrs_prefix                      fills=   2  top3: 'Patrick Campbell', 'Stephen Fry'
+  dr_prefix                       fills=   1  top3: 'Lulu Fong'
+  miss_prefix                     fills=   5  top3: 'Stomach Pump', 'Manners', 'Warwick'
+  brought_to_you_by               fills=   4  top3: 'a gay man who shakes his head everyday at your foolishness', ": Maricio and Farrah's nooners", ': the pissed off paps'
+
+Done. Awaiting human review.

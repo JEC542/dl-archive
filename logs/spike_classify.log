@@ -1,0 +1,311 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+WARNING: No ANTHROPIC_API_KEY — falling back to OpenAI gpt-4o
+Spike Classification — Claude over bounded candidates
+  Model: gpt-4o (fallback)
+  Total candidates (after dedup): 150
+  [1/150] 'Peg' [pass3_body (nyt)]
+    → none / None [high] — discussion of characters named Peggy
+  [2/150] 'Eldergay' [pass3_body (nyt)]
+    → catchphrase / None [high] — term for older gay men
+  [3/150] 'Mary!' [pass3_body (nyt)]
+    → catchphrase / None [high] — Mary! exclamation
+  [4/150] 'Muriel' [pass3_body (nyt)]
+    → persona / shared_character [high] — Muriel as DL's forum moderator persona
+  [5/150] 'Freeper' [pass3_body (nyt)]
+    → none / None [high] — political discussion term
+  [6/150] 'Helen Lawson' [pass3_body (nyt)]
+    → persona / shared_character [high] — Helen Lawson shared character
+  [7/150] 'Just Curious' [pass3_body (pass1_handle)]
+    → catchphrase / None [medium] — curiosity catchphrase
+  [8/150] 'OP' [pass1_handle]
+    → none / None [high] — OP as original poster
+  [9/150] 'Dr Lulu Fong' [pass1_handle]
+    → none / None [high] — discussion of Dr Lulu Fong
+  [10/150] 'Liza Minnelli' [pass3_body (nyt)]
+    → none / None [high] — Liza Minnelli discussion
+  [11/150] 'Ann-Margret' [pass3_body (nyt)]
+    → none / None [high] — Ann-Margret discussion
+  [12/150] 'Simon Halls Squirrel' [pass1_handle]
+    → none / None [low] — not a recognized DL cultural object
+  [13/150] 'Tony Woodard' [pass1_handle]
+    → none / None [high] — discussion of Tony Woodard
+  [14/150] 'Poo Shoes' [pass3_body (nyt)]
+    → persona / shared_character [high] — Poo Shoes character
+  [15/150] 'Simon Halls' [pass3_body (nyt)]
+    → none / None [high] — discussion of Simon Halls
+  [16/150] 'anonymous' [pass1_handle]
+    → none / None [high] — discussion of actors' second careers
+  [17/150] 'Dionne Warwick' [pass3_body (nyt)]
+    → none / None [high] — discussion of Dionne Warwick
+  [18/150] 'Momma' [pass1_handle]
+    → persona / shared_character [high] — Momma character
+  [19/150] '2015 Poll Troll' [pass1_handle]
+    → persona / recurring_handle [high] — poll analysis persona
+  [20/150] 'Ruth Madoff: Living on $1.9 M in Connecticut' [pass1_handle]
+    → none / None [high] — discussion of Ruth Madoff's lifestyle
+  [21/150] 'Ayyyyyyden Fonzarelli-Dudegash' [pass1_handle]
+    → persona / recurring_handle [high] — Ayyyyyyden Fonzarelli-Dudegash recurring handle
+  [22/150] 'The Voice of the Night' [pass1_handle]
+    → persona / recurring_handle [high] — The Voice of the Night recurring handle
+  [23/150] 'Naughty Nicole' [pass1_handle]
+    → persona / recurring_handle [medium] — Naughty Nicole recurring handle
+  [24/150] 'Mgwana Kikbuti (formerly known as Kirk Cameron)' [pass1_handle]
+    → none / None [medium] — discussion of Kirk Cameron
+  [25/150] 'The' [pass2_template (prefix)]
+    → none / None [high] — common English word
+  [26/150] 'I' [pass2_template (prefix)]
+    → none / None [high] — common personal pronoun
+  [27/150] 'Not' [pass2_template (prefix)]
+    → catchphrase / None [high] — sarcastic negation catchphrase
+  [28/150] 'Dr' [pass2_template (prefix)]
+    → none / None [high] — common abbreviation
+  [29/150] 'A' [pass2_template (prefix)]
+    → none / None [high] — general discussion
+  [30/150] 'Troll' [pass2_template (suffix)]
+    → catchphrase / None [medium] — poll discussion catchphrase
+  [31/150] 'me' [pass2_template (suffix)]
+    → none / None [high] — general discussion
+  [32/150] 'Mrs' [pass2_template (prefix)]
+    → none / None [high] — common English term
+  [33/150] 'No' [pass2_template (prefix)]
+    → none / None [high] — common phrase
+  [34/150] 'it' [pass2_template (suffix)]
+    → none / None [high] — common English usage
+  [35/150] 'Just' [pass2_template (prefix)]
+    → none / None [high] — common English word
+  [36/150] 'And' [pass2_template (prefix)]
+    → none / None [high] — common English word
+  [37/150] 'Yes' [pass2_template (prefix)]
+    → none / None [high] — common English usage
+  [38/150] 'bitches' [pass2_template (suffix)]
+    → catchphrase / None [medium] — common DL catchphrase
+  [39/150] 'I'm' [pass2_template (prefix)]
+    → catchphrase / None [medium] — I'm catchphrase
+  [40/150] 'Brought' [pass2_template (prefix)]
+    → catchphrase / None [high] — Brought to you by
+  [41/150] 'Brought to' [pass2_template (prefix)]
+    → catchphrase / None [high] — Brought to catchphrase
+  [42/150] 'Brought to you' [pass2_template (prefix)]
+    → catchphrase / None [high] — Brought to you
+  [43/150] 'up' [pass2_template (suffix)]
+    → none / None [high] — common English usage
+  [44/150] 'thread' [pass2_template (suffix)]
+    → none / None [high] — general discussion thread
+  [45/150] 'Miss' [pass2_template (prefix)]
+    → none / None [high] — common English usage
+  [46/150] 'Mr' [pass2_template (prefix)]
+    → none / None [high] — common usage
+  [47/150] 'Tom' [pass2_template (prefix)]
+    → none / None [high] — common name usage
+  [48/150] 'Curious' [pass2_template (prefix)]
+    → none / None [high] — common inquiry
+  [49/150] 'So' [pass2_template (prefix)]
+    → none / None [high] — common word or phrase
+  [50/150] 'What' [pass2_template (prefix)]
+    → none / None [high] — common phrase
+  [51/150] 'they won the' [pass4_emergent]
+    → catchphrase / None [medium] — they won the
+  [52/150] 'in our office' [pass4_emergent]
+    → catchphrase / None [high] — office culture anecdotes
+  [53/150] 'us during' [pass4_emergent]
+    → none / None [high] — common phrase
+  [54/150] 'signing of' [pass4_emergent]
+    → none / None [high] — common phrase
+  [55/150] 'for week' [pass4_emergent]
+    → catchphrase / None [medium] — duration expression
+  [56/150] 'as result' [pass4_emergent]
+    → none / None [high] — common phrase
+  [57/150] 'for few' [pass4_emergent]
+    → none / None [high] — common phrase
+  [58/150] 'there was man' [pass4_emergent]
+    → none / None [high] — common phrase
+  [59/150] 'this happened but' [pass4_emergent]
+    → catchphrase / None [high] — skeptical acknowledgment phrase
+  [60/150] 'happened again' [pass4_emergent]
+    → catchphrase / None [medium] — repeated event catchphrase
+  [61/150] 'once year' [pass4_emergent]
+    → none / None [high] — common phrase
+  [62/150] 'for couple' [pass4_emergent]
+    → none / None [high] — common phrase
+  [63/150] 'on table' [pass4_emergent]
+    → none / None [high] — discussion of unusual behavior
+  [64/150] 'in corner' [pass4_emergent]
+    → catchphrase / None [medium] — sulking in corner catchphrase
+  [65/150] 'thought was the only' [pass4_emergent]
+    → catchphrase / None [high] — thought I was the only
+  [66/150] 'said think' [pass4_emergent]
+    → none / None [high] — common phrase
+  [67/150] 'of the windows' [pass4_emergent]
+    → none / None [high] — common phrase
+  [68/150] 'for few days' [pass4_emergent]
+    → none / None [high] — common phrase
+  [69/150] 'my friend that' [pass4_emergent]
+    → none / None [high] — common phrase
+  [70/150] 'so some of the' [pass4_emergent]
+    → none / None [high] — common phrase
+  [71/150] 'thing have ever' [pass4_emergent]
+    → catchphrase / None [high] — thing have ever
+  [72/150] 'window just' [pass4_emergent]
+    → none / None [high] — common phrase
+  [73/150] 'what saw' [pass4_emergent]
+    → none / None [high] — common phrase
+  [74/150] 'but couple' [pass4_emergent]
+    → none / None [high] — common phrase
+  [75/150] 'but couple of' [pass4_emergent]
+    → none / None [high] — common phrase
+  [76/150] 'sorrow and' [pass4_emergent]
+    → none / None [high] — common phrase
+  [77/150] 'after dinner and' [pass4_emergent]
+    → none / None [high] — common phrase
+  [78/150] 'did search' [pass4_emergent]
+    → catchphrase / None [high] — DL search issues catchphrase
+  [79/150] 'main floor' [pass4_emergent]
+    → none / None [high] — common phrase
+  [80/150] 'the main floor' [pass4_emergent]
+    → none / None [high] — common architectural term
+  [81/150] 'to raise their' [pass4_emergent]
+    → none / None [high] — common phrase
+  [82/150] 'rest until' [pass4_emergent]
+    → catchphrase / None [medium] — persistent determination phrase
+  [83/150] 'the house for the' [pass4_emergent]
+    → none / None [high] — common phrase
+  [84/150] 'there was woman' [pass4_emergent]
+    → none / None [high] — common phrase
+  [85/150] 'noticed that there' [pass4_emergent]
+    → none / None [high] — common phrase
+  [86/150] 'though know' [pass4_emergent]
+    → none / None [high] — common phrase
+  [87/150] 'even though know' [pass4_emergent]
+    → none / None [high] — common phrase
+  [88/150] 'charge her' [pass4_emergent]
+    → none / None [high] — common phrase
+  [89/150] 'doors open' [pass4_emergent]
+    → none / None [high] — common phrase
+  [90/150] 'right don't know' [pass4_emergent]
+    → none / None [high] — common phrase
+  [91/150] 'and flight' [pass4_emergent]
+    → none / None [high] — common phrase
+  [92/150] 'said think the' [pass4_emergent]
+    → none / None [high] — common phrase
+  [93/150] 'in box' [pass4_emergent]
+    → none / None [high] — common phrase
+  [94/150] 'to everyone for' [pass4_emergent]
+    → none / None [high] — common expression of gratitude
+  [95/150] 'to dallas' [pass4_emergent]
+    → none / None [high] — general discussion
+  [96/150] 'of move' [pass4_emergent]
+    → none / None [high] — common phrase
+  [97/150] 'in good way' [pass4_emergent]
+    → catchphrase / None [high] — not in a good way catchphrase
+  [98/150] 'bump for more' [pass4_emergent]
+    → catchphrase / None [high] — bump for more
+  [99/150] 'friends and loved' [pass4_emergent]
+    → none / None [high] — common phrase
+  [100/150] 'friends and loved ones' [pass4_emergent]
+    → none / None [high] — common phrase
+  [101/150] 'him wanted' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [102/150] '10 000 people' [pass4_emergent]
+    → none / None [high] — discussion of large numbers
+  [103/150] 'was right next' [pass4_emergent]
+    → none / None [high] — common phrase
+  [104/150] 'was right next to' [pass4_emergent]
+    → none / None [high] — common phrase
+  [105/150] 'as joke' [pass4_emergent]
+    → catchphrase / None [high] — use of 'as a joke'
+  [106/150] 'sneaking around' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [107/150] 'at table' [pass4_emergent]
+    → catchphrase / None [medium] — "at table" catchphrase
+  [108/150] 'in the area and' [pass4_emergent]
+    → none / None [high] — common phrase
+  [109/150] 'who swears' [pass4_emergent]
+    → none / None [high] — discussion of people swearing
+  [110/150] 'person to work' [pass4_emergent]
+    → none / None [high] — discussion of work relationships
+  [111/150] 'was one time' [pass4_emergent]
+    → catchphrase / None [medium] — "was one time" catchphrase
+  [112/150] 'beyond comprehension' [pass4_emergent]
+    → catchphrase / None [high] — beyond comprehension catchphrase
+  [113/150] 'early the next morning' [pass4_emergent]
+    → none / None [high] — common phrase
+  [114/150] 'was shortly' [pass4_emergent]
+    → none / None [high] — common phrase
+  [115/150] 'with bag' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [116/150] 'is bit' [pass4_emergent]
+    → none / None [high] — common phrase
+  [117/150] 'is bit of' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [118/150] 'has this thread' [pass4_emergent]
+    → catchphrase / None [high] — thread status inquiry
+  [119/150] 'heh heh' [pass4_emergent]
+    → catchphrase / None [medium] — Heh heh catchphrase
+  [120/150] 'other hand my' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [121/150] 'the other hand my' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [122/150] 'for breakfast and' [pass4_emergent]
+    → none / None [high] — common phrase
+  [123/150] 'put into place' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [124/150] 'even worse if' [pass4_emergent]
+    → catchphrase / None [medium] — common phrase usage
+  [125/150] 'be joke' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [126/150] 'and god forbid' [pass4_emergent]
+    → catchphrase / None [high] — common expression of concern
+  [127/150] 'comes naturally' [pass4_emergent]
+    → none / None [high] — common phrase
+  [128/150] 'set on the' [pass4_emergent]
+    → none / None [high] — common phrase
+  [129/150] 'of their house' [pass4_emergent]
+    → none / None [high] — common English phrase
+  [130/150] 'around for an' [pass4_emergent]
+    → none / None [high] — common phrase
+  [131/150] 'with picture' [pass4_emergent]
+    → catchphrase / None [medium] — with picture catchphrase
+  [132/150] 'get grip' [pass4_emergent]
+    → catchphrase / None [high] — common admonishment
+  [133/150] 'get grip on' [pass4_emergent]
+    → catchphrase / None [high] — get a grip on
+  [134/150] 'about years' [pass4_emergent]
+    → none / None [high] — common English phrase
+  [135/150] 'about years ago' [pass4_emergent]
+    → catchphrase / None [medium] — approximate time reference
+  [136/150] 'wandering around the' [pass4_emergent]
+    → none / None [high] — common phrase
+  [137/150] 'we thought it' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [138/150] 'we thought it was' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [139/150] 'with man' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [140/150] 'when went' [pass4_emergent]
+    → none / None [high] — common phrase
+  [141/150] 'once in while' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [142/150] 'when was young' [pass4_emergent]
+    → catchphrase / None [medium] — nostalgic reflection
+  [143/150] 'when went to' [pass4_emergent]
+    → none / None [high] — common phrase
+  [144/150] 'asked my friend' [pass4_emergent]
+    → none / None [high] — common phrase
+  [145/150] 'walked up and' [pass4_emergent]
+    → none / None [high] — common phrase usage
+  [146/150] 'back in the 70's' [pass4_emergent]
+    → none / None [high] — discussion of past events
+  [147/150] 'had couple' [pass4_emergent]
+    → none / None [high] — common phrase
+  [148/150] 'had couple of' [pass4_emergent]
+    → none / None [high] — common phrase
+  [149/150] 'yes know' [pass4_emergent]
+    → none / None [high] — common phrase
+  [150/150] 'shattered and' [pass4_emergent]
+    → none / None [high] — common usage of 'shattered'
+
+Classification complete: 150 candidates
+  Object types: {'none': 107, 'catchphrase': 35, 'persona': 8}
+  Persona kinds: {'shared_character': 4, 'recurring_handle': 4}
+Saved → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_classify.json

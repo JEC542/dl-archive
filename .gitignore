@@ -2,3 +2,13 @@ __pycache__/
 *.pyc
 .env
 /tmp/
+.DS_Store
+
+# Your global gitignore (~/.config/git/ignore) has *.log — this repo WANTS its run logs,
+# so re-include them. Repo-level .gitignore takes precedence over core.excludesFile.
+!*.log
+
+# 4.6 GB rebuildable scratch DB — NEVER commit
+output/spike_pass4b_scratch.db
+output/spike_pass4b_scratch.db-shm
+output/spike_pass4b_scratch.db-wal

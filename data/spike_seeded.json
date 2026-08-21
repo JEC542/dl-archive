@@ -1,0 +1,1041 @@
+{
+  "body_seeds": {
+    "eldergay": {
+      "label": "eldergay",
+      "class": "folk-vocab",
+      "note": "folk-vocab; coined DL term for older gay men; expect wide spread, low concentration",
+      "terms": [
+        "eldergay"
+      ],
+      "regex": null,
+      "spread": 1914,
+      "count": 2861,
+      "first_ts": "2011-11-04T15:36:00+00:00",
+      "last_ts": "2025-04-01T02:08:00+00:00",
+      "year_counts": {
+        "2011": 6,
+        "2012": 82,
+        "2015": 77,
+        "2013": 11,
+        "2020": 247,
+        "2017": 119,
+        "2016": 33,
+        "2018": 77,
+        "2019": 127,
+        "2021": 509,
+        "2022": 394,
+        "2023": 257,
+        "2024": 235,
+        "2025": 31
+      },
+      "sample_ids": [
+        10999829,
+        11027919,
+        11047895,
+        11056404,
+        11076068
+      ]
+    },
+    "mary_exclamation": {
+      "label": "mary_exclamation",
+      "class": "folk-vocab",
+      "note": "DL exclamation; lowercase match on 'mary!' \u2014 expect very high spread",
+      "terms": [
+        "mary!"
+      ],
+      "regex": null,
+      "spread": 2165,
+      "count": 2858,
+      "first_ts": "2007-11-09T00:00:00+00:00",
+      "last_ts": "2025-09-06T18:52:00+00:00",
+      "year_counts": {
+        "2007": 1,
+        "2008": 5,
+        "2009": 8,
+        "2010": 24,
+        "2011": 39,
+        "2012": 38,
+        "2013": 21,
+        "2020": 234,
+        "2014": 30,
+        "2015": 167,
+        "2016": 62,
+        "2017": 105,
+        "2018": 89,
+        "2019": 132,
+        "2021": 415,
+        "2022": 275,
+        "2023": 274,
+        "2024": 294,
+        "2025": 36
+      },
+      "sample_ids": [
+        5645218,
+        5947485,
+        6456366,
+        6609477,
+        6620314
+      ]
+    },
+    "muriel": {
+      "label": "muriel",
+      "class": "folk-vocab+persona",
+      "note": "Appears in both folk-vocab and persona lists; DL's fictional moderator",
+      "terms": [
+        "muriel"
+      ],
+      "regex": null,
+      "spread": 1568,
+      "count": 2921,
+      "first_ts": "2007-03-02T01:31:00+00:00",
+      "last_ts": "2025-03-05T01:34:00+00:00",
+      "year_counts": {
+        "2007": 1,
+        "2011": 2,
+        "2012": 5,
+        "2013": 1,
+        "2014": 4,
+        "2015": 26,
+        "2016": 20,
+        "2017": 38,
+        "2018": 42,
+        "2019": 116,
+        "2020": 306,
+        "2021": 464,
+        "2022": 247,
+        "2023": 307,
+        "2024": 270,
+        "2025": 30
+      },
+      "sample_ids": [
+        4565896,
+        10270511,
+        10660486,
+        11216850,
+        11348030
+      ]
+    },
+    "peg_term": {
+      "label": "peg_term",
+      "class": "folk-vocab?",
+      "note": "Low-confidence; common word \u2014 spread and context will reveal whether it's the DL Republican-lesbian character or noise",
+      "terms": [
+        "peg"
+      ],
+      "regex": null,
+      "spread": 1744,
+      "count": 2923,
+      "first_ts": "2007-09-13T00:00:00+00:00",
+      "last_ts": "2025-03-08T06:49:00+00:00",
+      "year_counts": {
+        "2007": 4,
+        "2008": 12,
+        "2009": 10,
+        "2010": 10,
+        "2011": 18,
+        "2012": 22,
+        "2013": 27,
+        "2014": 34,
+        "2015": 145,
+        "2016": 85,
+        "2017": 96,
+        "2018": 86,
+        "2019": 111,
+        "2020": 241,
+        "2021": 369,
+        "2022": 249,
+        "2023": 345,
+        "2024": 296,
+        "2025": 22
+      },
+      "sample_ids": [
+        5414701,
+        5415486,
+        5611859,
+        5643881,
+        6221956
+      ]
+    },
+    "helen_lawson": {
+      "label": "helen_lawson",
+      "class": "persona",
+      "note": "Valley of the Dolls character; confirmed shared_character in Pass 3",
+      "terms": [
+        "helen lawson"
+      ],
+      "regex": null,
+      "spread": 440,
+      "count": 621,
+      "first_ts": "2008-03-04T00:00:00+00:00",
+      "last_ts": "2025-02-09T05:39:00+00:00",
+      "year_counts": {
+        "2008": 3,
+        "2010": 6,
+        "2011": 5,
+        "2012": 12,
+        "2013": 3,
+        "2014": 9,
+        "2015": 30,
+        "2016": 12,
+        "2017": 25,
+        "2018": 8,
+        "2019": 16,
+        "2020": 63,
+        "2021": 67,
+        "2022": 39,
+        "2023": 46,
+        "2024": 75,
+        "2025": 3
+      },
+      "sample_ids": [
+        6133827,
+        6622019,
+        7288213,
+        8773964,
+        8889657
+      ]
+    },
+    "neely": {
+      "label": "neely",
+      "class": "persona",
+      "note": "Neely O'Hara \u2014 Valley of the Dolls character",
+      "terms": [
+        "neely",
+        "neely o'hara"
+      ],
+      "regex": null,
+      "spread": 139,
+      "count": 323,
+      "first_ts": "2009-03-22T00:00:00+00:00",
+      "last_ts": "2025-02-09T20:07:00+00:00",
+      "year_counts": {
+        "2009": 1,
+        "2010": 4,
+        "2011": 5,
+        "2012": 3,
+        "2014": 2,
+        "2015": 10,
+        "2016": 7,
+        "2017": 7,
+        "2018": 6,
+        "2019": 6,
+        "2020": 12,
+        "2021": 14,
+        "2022": 12,
+        "2023": 93,
+        "2024": 20,
+        "2025": 2
+      },
+      "sample_ids": [
+        7678913,
+        9503621,
+        9774191,
+        9777385,
+        9804210
+      ]
+    },
+    "judy_garland_constellation": {
+      "label": "judy_garland_constellation",
+      "class": "persona",
+      "note": "Judy Garland / Momma persona cluster",
+      "terms": [
+        "judy garland",
+        "momma"
+      ],
+      "regex": null,
+      "spread": 1371,
+      "count": 2340,
+      "first_ts": "2007-05-28T00:00:00+00:00",
+      "last_ts": "2025-03-12T03:23:00+00:00",
+      "year_counts": {
+        "2007": 3,
+        "2008": 8,
+        "2009": 15,
+        "2010": 28,
+        "2011": 21,
+        "2012": 49,
+        "2013": 47,
+        "2014": 29,
+        "2015": 160,
+        "2016": 46,
+        "2017": 145,
+        "2019": 142,
+        "2018": 45,
+        "2020": 131,
+        "2021": 273,
+        "2022": 159,
+        "2023": 144,
+        "2024": 261,
+        "2025": 37
+      },
+      "sample_ids": [
+        4972426,
+        5727005,
+        5827728,
+        5861198,
+        6499642
+      ]
+    },
+    "liza": {
+      "label": "liza",
+      "class": "persona",
+      "note": "Liza Minnelli \u2014 DL obsession and voiced persona",
+      "terms": [
+        "liza",
+        "liza minnelli"
+      ],
+      "regex": null,
+      "spread": 5654,
+      "count": 14503,
+      "first_ts": "2001-09-11T00:00:00+00:00",
+      "last_ts": "2025-11-15T21:57:00+00:00",
+      "year_counts": {
+        "2001": 1,
+        "2006": 1,
+        "2007": 15,
+        "2008": 39,
+        "2009": 61,
+        "2010": 132,
+        "2011": 122,
+        "2012": 250,
+        "2021": 1919,
+        "2013": 236,
+        "2014": 215,
+        "2015": 684,
+        "2020": 1200,
+        "2016": 289,
+        "2017": 678,
+        "2018": 579,
+        "2019": 538,
+        "2022": 1304,
+        "2023": 1057,
+        "2024": 1314,
+        "2025": 189
+      },
+      "sample_ids": [
+        29413,
+        4000343,
+        4909867,
+        5424087,
+        5580719
+      ]
+    },
+    "dr_lulu_fong": {
+      "label": "dr_lulu_fong",
+      "class": "persona",
+      "note": "Dr Lulu Fong \u2014 recurring handle, 10 threads",
+      "terms": [
+        "dr lulu fong",
+        "lulu fong"
+      ],
+      "regex": null,
+      "spread": 0,
+      "count": 0,
+      "first_ts": null,
+      "last_ts": null,
+      "year_counts": {},
+      "sample_ids": []
+    },
+    "simon_halls": {
+      "label": "simon_halls",
+      "class": "persona",
+      "note": "Simon Halls Squirrel \u2014 recurring handle",
+      "terms": [
+        "simon halls squirrel",
+        "simon halls"
+      ],
+      "regex": null,
+      "spread": 69,
+      "count": 117,
+      "first_ts": "2011-02-06T00:00:00+00:00",
+      "last_ts": "2025-03-07T03:11:00+00:00",
+      "year_counts": {
+        "2011": 3,
+        "2012": 1,
+        "2013": 3,
+        "2014": 6,
+        "2015": 21,
+        "2016": 3,
+        "2017": 31,
+        "2018": 3,
+        "2019": 3,
+        "2021": 6,
+        "2022": 4,
+        "2023": 7,
+        "2024": 8,
+        "2025": 1
+      },
+      "sample_ids": [
+        10137803,
+        10387226,
+        10410312,
+        11494182,
+        12815370
+      ]
+    },
+    "naughty_nicole": {
+      "label": "naughty_nicole",
+      "class": "persona",
+      "note": "Naughty Nicole \u2014 recurring handle",
+      "terms": [
+        "naughty nicole"
+      ],
+      "regex": null,
+      "spread": 0,
+      "count": 0,
+      "first_ts": null,
+      "last_ts": null,
+      "year_counts": {},
+      "sample_ids": []
+    },
+    "voice_of_the_night": {
+      "label": "voice_of_the_night",
+      "class": "persona",
+      "note": "The Voice of the Night \u2014 recurring handle",
+      "terms": [
+        "the voice of the night",
+        "voice of the night"
+      ],
+      "regex": null,
+      "spread": 23,
+      "count": 28,
+      "first_ts": "2010-04-09T00:00:00+00:00",
+      "last_ts": "2024-02-28T10:14:00+00:00",
+      "year_counts": {
+        "2010": 2,
+        "2015": 1,
+        "2016": 1,
+        "2019": 1,
+        "2020": 4,
+        "2021": 3,
+        "2023": 1,
+        "2024": 1
+      },
+      "sample_ids": [
+        5613522,
+        9117133,
+        9746140,
+        14786614,
+        16991124
+      ]
+    },
+    "ann_margret": {
+      "label": "ann_margret",
+      "class": "persona",
+      "note": "Recurring DL obsession; confirmed 8 threads in 50k sample",
+      "terms": [
+        "ann-margret",
+        "ann margret"
+      ],
+      "regex": null,
+      "spread": 192,
+      "count": 353,
+      "first_ts": "2008-04-03T00:00:00+00:00",
+      "last_ts": "2025-03-01T08:32:00+00:00",
+      "year_counts": {
+        "2008": 4,
+        "2009": 2,
+        "2010": 3,
+        "2011": 5,
+        "2012": 3,
+        "2013": 4,
+        "2014": 3,
+        "2015": 10,
+        "2016": 24,
+        "2017": 3,
+        "2018": 5,
+        "2019": 1,
+        "2020": 24,
+        "2021": 44,
+        "2022": 38,
+        "2023": 50,
+        "2024": 22,
+        "2025": 2
+      },
+      "sample_ids": [
+        6277124,
+        6500515,
+        6514630,
+        7030484,
+        7678891
+      ]
+    },
+    "poo_shoes": {
+      "label": "poo_shoes",
+      "class": "saga",
+      "note": "Poo Shoes \u2014 confirmed shared_character; tight 2016 cluster in 50k sample",
+      "terms": [
+        "poo shoes"
+      ],
+      "regex": null,
+      "spread": 180,
+      "count": 414,
+      "first_ts": "2015-01-13T09:07:00+00:00",
+      "last_ts": "2025-01-31T07:05:00+00:00",
+      "year_counts": {
+        "2015": 7,
+        "2016": 174,
+        "2017": 34,
+        "2018": 12,
+        "2019": 15,
+        "2020": 20,
+        "2021": 15,
+        "2022": 16,
+        "2023": 29,
+        "2024": 10,
+        "2025": 2
+      },
+      "sample_ids": [
+        14819235,
+        15376616,
+        15503243,
+        15588962,
+        15653483
+      ]
+    },
+    "ruth_madoff_frame": {
+      "label": "ruth_madoff_frame",
+      "class": "saga",
+      "note": "Ruth Madoff snowclone frame; 'living on $X in Y' \u2014 match frame tokens; also tested separately for frame extension (see ruth_madoff_frame_ext)",
+      "terms": [
+        "ruth madoff",
+        "living on",
+        "$1.9"
+      ],
+      "regex": null,
+      "spread": 793,
+      "count": 936,
+      "first_ts": "2007-05-14T00:00:00+00:00",
+      "last_ts": "2025-11-22T12:36:00+00:00",
+      "year_counts": {
+        "2007": 2,
+        "2008": 5,
+        "2009": 2,
+        "2010": 2,
+        "2011": 7,
+        "2012": 11,
+        "2013": 13,
+        "2014": 3,
+        "2015": 46,
+        "2016": 15,
+        "2017": 18,
+        "2018": 33,
+        "2019": 30,
+        "2020": 87,
+        "2021": 136,
+        "2022": 89,
+        "2023": 93,
+        "2024": 77,
+        "2025": 18
+      },
+      "sample_ids": [
+        4922401,
+        5782129,
+        5919241,
+        5944035,
+        5945056
+      ]
+    },
+    "ruth_madoff_frame_ext": {
+      "label": "ruth_madoff_frame_ext",
+      "class": "saga",
+      "note": "Snowclone frame extension: 'living on $X in [place]' applied to OTHER targets",
+      "terms": [],
+      "regex": "living on \\$[\\d,\\.]+\\s+(million\\s+)?in\\s+[a-z]",
+      "spread": 3,
+      "count": 3,
+      "first_ts": "2022-10-14T16:49:00+00:00",
+      "last_ts": "2022-10-14T16:49:00+00:00",
+      "year_counts": {
+        "2022": 1
+      },
+      "sample_ids": [
+        28833465,
+        31817166,
+        36560885
+      ]
+    },
+    "valley_of_the_dolls": {
+      "label": "valley_of_the_dolls",
+      "class": "saga",
+      "note": "Source text for the Dolls constellation",
+      "terms": [
+        "valley of the dolls"
+      ],
+      "regex": null,
+      "spread": 210,
+      "count": 289,
+      "first_ts": "2011-03-23T02:24:00+00:00",
+      "last_ts": "2025-02-28T07:12:00+00:00",
+      "year_counts": {
+        "2011": 4,
+        "2012": 2,
+        "2013": 2,
+        "2014": 2,
+        "2015": 21,
+        "2016": 11,
+        "2017": 16,
+        "2019": 4,
+        "2018": 8,
+        "2020": 15,
+        "2021": 43,
+        "2022": 18,
+        "2023": 20,
+        "2024": 16,
+        "2025": 6
+      },
+      "sample_ids": [
+        9289985,
+        10278936,
+        10289221,
+        10707114,
+        10708106
+      ]
+    },
+    "freeper": {
+      "label": "freeper",
+      "class": "folk-vocab",
+      "note": "Confirmed catchphrase; community label",
+      "terms": [
+        "freeper"
+      ],
+      "regex": null,
+      "spread": 445,
+      "count": 735,
+      "first_ts": "2001-09-11T00:00:00+00:00",
+      "last_ts": "2024-10-25T02:36:00+00:00",
+      "year_counts": {
+        "2001": 1,
+        "2008": 7,
+        "2009": 21,
+        "2010": 18,
+        "2011": 21,
+        "2012": 42,
+        "2013": 28,
+        "2014": 35,
+        "2015": 252,
+        "2016": 36,
+        "2017": 11,
+        "2018": 11,
+        "2019": 15,
+        "2020": 42,
+        "2021": 62,
+        "2022": 14,
+        "2023": 13,
+        "2024": 20
+      },
+      "sample_ids": [
+        29346,
+        6266328,
+        6498626,
+        6500276,
+        6508922
+      ]
+    },
+    "dionne_warwick": {
+      "label": "dionne_warwick",
+      "class": "persona",
+      "note": "Recurring DL voiced-persona obsession",
+      "terms": [
+        "dionne warwick"
+      ],
+      "regex": null,
+      "spread": 251,
+      "count": 396,
+      "first_ts": "2009-03-22T00:00:00+00:00",
+      "last_ts": "2025-02-09T01:51:00+00:00",
+      "year_counts": {
+        "2009": 4,
+        "2010": 2,
+        "2012": 8,
+        "2013": 2,
+        "2014": 8,
+        "2015": 32,
+        "2016": 7,
+        "2017": 11,
+        "2018": 3,
+        "2019": 9,
+        "2020": 42,
+        "2021": 57,
+        "2022": 34,
+        "2023": 49,
+        "2024": 26,
+        "2025": 2
+      },
+      "sample_ids": [
+        7678927,
+        8077508,
+        8078197,
+        8080080,
+        8849176
+      ]
+    },
+    "posting_as": {
+      "label": "posting_as",
+      "class": "folk-vocab",
+      "note": "Meta-acknowledgment of persona performance",
+      "terms": [
+        "posting as"
+      ],
+      "regex": null,
+      "spread": 99,
+      "count": 122,
+      "first_ts": "2009-08-06T00:00:00+00:00",
+      "last_ts": "2024-11-14T23:19:00+00:00",
+      "year_counts": {
+        "2009": 3,
+        "2010": 1,
+        "2012": 3,
+        "2013": 3,
+        "2014": 2,
+        "2015": 8,
+        "2016": 5,
+        "2017": 5,
+        "2018": 3,
+        "2019": 7,
+        "2020": 6,
+        "2021": 11,
+        "2022": 16,
+        "2023": 14,
+        "2024": 8
+      },
+      "sample_ids": [
+        8175619,
+        8388963,
+        8389107,
+        9019851,
+        11410003
+      ]
+    }
+  },
+  "author_templates": {
+    "troll_suffix": {
+      "label": "troll_suffix",
+      "pattern": "troll",
+      "match": "suffix",
+      "note": "Handles ending in 'troll' \u2014 e.g. '2015 Poll Troll', 'Drama Troll'",
+      "fills": [
+        {
+          "fill": "2015 Poll",
+          "spread": 4,
+          "count": 158,
+          "sample_ids": [
+            15525119,
+            15525187,
+            15525207,
+            15525244,
+            15527856
+          ]
+        },
+        {
+          "fill": "2012 Poll",
+          "spread": 2,
+          "count": 61,
+          "sample_ids": [
+            11573016,
+            11573061,
+            11573084,
+            11573198,
+            11573525
+          ]
+        },
+        {
+          "fill": "2013 Poll",
+          "spread": 1,
+          "count": 50,
+          "sample_ids": [
+            12416451,
+            12416460,
+            12416466,
+            12416477,
+            12416482
+          ]
+        },
+        {
+          "fill": "Brenton Thwaites",
+          "spread": 1,
+          "count": 187,
+          "sample_ids": [
+            14633692,
+            14633702,
+            14633708,
+            14633714,
+            14633724
+          ]
+        },
+        {
+          "fill": "Disaster",
+          "spread": 1,
+          "count": 3,
+          "sample_ids": [
+            15588629,
+            15588686,
+            15588831
+          ]
+        },
+        {
+          "fill": "Analyze His Ass",
+          "spread": 1,
+          "count": 2,
+          "sample_ids": [
+            15623677,
+            15625076
+          ]
+        },
+        {
+          "fill": "The Nick Baga",
+          "spread": 1,
+          "count": 16,
+          "sample_ids": [
+            15656748,
+            15656885,
+            15658197,
+            15658247,
+            15659062
+          ]
+        },
+        {
+          "fill": "Back to school teacher",
+          "spread": 1,
+          "count": 6,
+          "sample_ids": [
+            15683593,
+            15700157,
+            15700179,
+            15700395,
+            15700508
+          ]
+        },
+        {
+          "fill": "2018 Poll",
+          "spread": 1,
+          "count": 39,
+          "sample_ids": [
+            21841638,
+            21841723,
+            21841928,
+            21842022,
+            21842030
+          ]
+        },
+        {
+          "fill": "Justin Trudeau Concern",
+          "spread": 1,
+          "count": 271,
+          "sample_ids": [
+            22682366,
+            22682371,
+            22682382,
+            22682394,
+            22928266
+          ]
+        },
+        {
+          "fill": "Inside Sources",
+          "spread": 1,
+          "count": 216,
+          "sample_ids": [
+            26164188,
+            26164342,
+            26164353,
+            26164359,
+            26165735
+          ]
+        },
+        {
+          "fill": "Pennsylsconsin Yard Sign",
+          "spread": 1,
+          "count": 85,
+          "sample_ids": [
+            27005812,
+            27007122,
+            27007334,
+            27008910,
+            27009028
+          ]
+        },
+        {
+          "fill": "TIB",
+          "spread": 1,
+          "count": 433,
+          "sample_ids": [
+            27366764,
+            27366779,
+            27366787,
+            27366838,
+            27366841
+          ]
+        }
+      ]
+    },
+    "mrs_prefix": {
+      "label": "mrs_prefix",
+      "pattern": "mrs ",
+      "match": "prefix",
+      "note": "Handles beginning 'Mrs ' \u2014 honorific pose",
+      "fills": [
+        {
+          "fill": "Patrick Campbell",
+          "spread": 1,
+          "count": 2,
+          "sample_ids": [
+            15521809,
+            15522465
+          ]
+        },
+        {
+          "fill": "Stephen Fry",
+          "spread": 1,
+          "count": 105,
+          "sample_ids": [
+            16241528,
+            16241550,
+            16241589,
+            16241709,
+            16242051
+          ]
+        }
+      ]
+    },
+    "dr_prefix": {
+      "label": "dr_prefix",
+      "pattern": "dr ",
+      "match": "prefix",
+      "note": "Handles beginning 'Dr ' \u2014 honorific, Dr Lulu Fong dominant",
+      "fills": [
+        {
+          "fill": "Lulu Fong",
+          "spread": 10,
+          "count": 289,
+          "sample_ids": [
+            15597235,
+            15597304,
+            15597493,
+            15597536,
+            15597547
+          ]
+        }
+      ]
+    },
+    "miss_prefix": {
+      "label": "miss_prefix",
+      "pattern": "miss ",
+      "match": "prefix",
+      "note": "Handles beginning 'Miss '",
+      "fills": [
+        {
+          "fill": "Stomach Pump",
+          "spread": 2,
+          "count": 49,
+          "sample_ids": [
+            11135745,
+            11135771,
+            11135781,
+            11135789,
+            11135797
+          ]
+        },
+        {
+          "fill": "Manners",
+          "spread": 1,
+          "count": 1,
+          "sample_ids": [
+            15562811
+          ]
+        },
+        {
+          "fill": "Warwick",
+          "spread": 1,
+          "count": 19,
+          "sample_ids": [
+            20212109,
+            20212295,
+            20212304,
+            20212405,
+            20212955
+          ]
+        },
+        {
+          "fill": "Julia Meade",
+          "spread": 1,
+          "count": 383,
+          "sample_ids": [
+            20257482,
+            20257492,
+            20257830,
+            20257871,
+            20259247
+          ]
+        },
+        {
+          "fill": "Gale",
+          "spread": 1,
+          "count": 17,
+          "sample_ids": [
+            28452671,
+            28452692,
+            28452795,
+            28454470,
+            28454623
+          ]
+        }
+      ]
+    },
+    "brought_to_you_by": {
+      "label": "brought_to_you_by",
+      "pattern": "brought to you by",
+      "match": "substring",
+      "note": "Handles containing 'brought to you by' \u2014 DL sponsor parody",
+      "fills": [
+        {
+          "fill": "a gay man who shakes his head everyday at your foolishness",
+          "spread": 1,
+          "count": 43,
+          "sample_ids": [
+            15505171,
+            15505179,
+            15505302,
+            15505323,
+            15505333
+          ]
+        },
+        {
+          "fill": ": Maricio and Farrah's nooners",
+          "spread": 1,
+          "count": 601,
+          "sample_ids": [
+            23337727,
+            23337755,
+            23347971,
+            23348425,
+            23348445
+          ]
+        },
+        {
+          "fill": ": the pissed off paps",
+          "spread": 1,
+          "count": 603,
+          "sample_ids": [
+            23370617,
+            23370674,
+            23371310,
+            23371338,
+            23371513
+          ]
+        },
+        {
+          "fill": "Juvederm",
+          "spread": 1,
+          "count": 352,
+          "sample_ids": [
+            27393543,
+            27396017,
+            27396573,
+            27397168,
+            27397449
+          ]
+        }
+      ]
+    }
+  }
+}

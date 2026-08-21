@@ -1,0 +1,21 @@
+{
+  "total_unique_thread_ids": 43398,
+  "threads_with_any_200": 42471,
+  "threads_with_no_200_at_all": 927,
+  "earliest_snapshot": "20150603124858",
+  "latest_snapshot": "20260731012421",
+  "year_distribution_of_earliest_snapshot": {
+    "2015": 3790,
+    "2016": 141,
+    "2017": 1025,
+    "2018": 123,
+    "2019": 632,
+    "2020": 3828,
+    "2021": 7248,
+    "2022": 4320,
+    "2023": 5162,
+    "2024": 6783,
+    "2025": 7844,
+    "2026": 2502
+  }
+}

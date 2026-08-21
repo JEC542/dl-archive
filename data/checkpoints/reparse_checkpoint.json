@@ -1,0 +1,10 @@
+{
+  "max_processed_record_id": 28938430,
+  "phase": "null_rp",
+  "rows_fetched": 3454516,
+  "rows_ts_updated": 2358922,
+  "rows_rp_updated": 3454459,
+  "rows_skipped": 57,
+  "parse_errors": 14,
+  "start_time": "2026-08-18T22:23:15.907279"
+}

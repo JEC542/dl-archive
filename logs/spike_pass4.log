@@ -1,0 +1,91 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Pass 4 — phrase emergence discovery
+  Resuming from record_id 0, 0 rows done
+  50,000 rows | multi-thread shingles: 316,154 | >= 8 threads: 26,412 | 30951 rows/min
+  100,000 rows | multi-thread shingles: 614,264 | >= 8 threads: 61,843 | 34291 rows/min
+  150,000 rows | multi-thread shingles: 911,779 | >= 8 threads: 99,117 | 35504 rows/min
+  200,000 rows | multi-thread shingles: 1,182,210 | >= 8 threads: 133,713 | 35375 rows/min
+  250,000 rows | multi-thread shingles: 1,458,772 | >= 8 threads: 169,562 | 33276 rows/min
+  300,000 rows | multi-thread shingles: 1,741,927 | >= 8 threads: 207,962 | 33481 rows/min
+  350,000 rows | multi-thread shingles: 2,084,647 | >= 8 threads: 253,046 | 33518 rows/min
+  400,000 rows | multi-thread shingles: 2,358,253 | >= 8 threads: 289,935 | 33690 rows/min
+  450,000 rows | multi-thread shingles: 2,630,984 | >= 8 threads: 326,775 | 33914 rows/min
+  500,000 rows | multi-thread shingles: 2,878,531 | >= 8 threads: 359,706 | 34429 rows/min
+  550,000 rows | multi-thread shingles: 3,131,740 | >= 8 threads: 393,857 | 34714 rows/min
+  600,000 rows | multi-thread shingles: 3,404,525 | >= 8 threads: 431,450 | 35042 rows/min
+  650,000 rows | multi-thread shingles: 3,717,061 | >= 8 threads: 474,077 | 35268 rows/min
+  700,000 rows | multi-thread shingles: 3,984,741 | >= 8 threads: 510,400 | 35407 rows/min
+  750,000 rows | multi-thread shingles: 4,223,756 | >= 8 threads: 543,449 | 35621 rows/min
+  800,000 rows | multi-thread shingles: 4,502,956 | >= 8 threads: 581,849 | 35737 rows/min
+  850,000 rows | multi-thread shingles: 4,769,170 | >= 8 threads: 619,237 | 35794 rows/min
+  900,000 rows | multi-thread shingles: 5,031,615 | >= 8 threads: 655,850 | 35765 rows/min
+  950,000 rows | multi-thread shingles: 5,287,323 | >= 8 threads: 691,326 | 35697 rows/min
+  1,000,000 rows | multi-thread shingles: 5,531,730 | >= 8 threads: 725,997 | 35867 rows/min
+  1,050,000 rows | multi-thread shingles: 5,782,861 | >= 8 threads: 761,028 | 35753 rows/min
+  1,100,000 rows | multi-thread shingles: 6,025,633 | >= 8 threads: 795,449 | 35553 rows/min
+  1,150,000 rows | multi-thread shingles: 6,285,095 | >= 8 threads: 832,208 | 34720 rows/min
+  1,200,000 rows | multi-thread shingles: 6,527,243 | >= 8 threads: 866,605 | 34579 rows/min
+  1,250,000 rows | multi-thread shingles: 6,774,687 | >= 8 threads: 901,937 | 34241 rows/min
+  1,300,000 rows | multi-thread shingles: 7,036,967 | >= 8 threads: 938,991 | 33877 rows/min
+  1,350,000 rows | multi-thread shingles: 7,275,383 | >= 8 threads: 973,300 | 33514 rows/min
+  1,400,000 rows | multi-thread shingles: 7,525,966 | >= 8 threads: 1,009,014 | 33079 rows/min
+  1,450,000 rows | multi-thread shingles: 7,777,319 | >= 8 threads: 1,044,537 | 32663 rows/min
+  1,500,000 rows | multi-thread shingles: 8,021,974 | >= 8 threads: 1,079,627 | 31564 rows/min
+  1,550,000 rows | multi-thread shingles: 8,272,758 | >= 8 threads: 1,115,573 | 31267 rows/min
+  1,600,000 rows | multi-thread shingles: 8,523,908 | >= 8 threads: 1,151,639 | 30877 rows/min
+  1,650,000 rows | multi-thread shingles: 8,770,688 | >= 8 threads: 1,186,900 | 30537 rows/min
+  1,700,000 rows | multi-thread shingles: 9,018,911 | >= 8 threads: 1,222,923 | 30231 rows/min
+  1,750,000 rows | multi-thread shingles: 9,271,318 | >= 8 threads: 1,258,945 | 29818 rows/min
+  1,800,000 rows | multi-thread shingles: 9,516,518 | >= 8 threads: 1,294,332 | 29466 rows/min
+  1,850,000 rows | multi-thread shingles: 9,753,786 | >= 8 threads: 1,329,275 | 29019 rows/min
+  1,900,000 rows | multi-thread shingles: 10,003,984 | >= 8 threads: 1,365,512 | 28623 rows/min
+  1,950,000 rows | multi-thread shingles: 10,240,685 | >= 8 threads: 1,399,604 | 27661 rows/min
+  2,000,000 rows | multi-thread shingles: 10,474,983 | >= 8 threads: 1,433,534 | 27502 rows/min
+  2,050,000 rows | multi-thread shingles: 10,687,949 | >= 8 threads: 1,464,480 | 27362 rows/min
+  2,100,000 rows | multi-thread shingles: 10,924,718 | >= 8 threads: 1,498,665 | 27083 rows/min
+  2,150,000 rows | multi-thread shingles: 11,161,477 | >= 8 threads: 1,533,387 | 26736 rows/min
+  2,200,000 rows | multi-thread shingles: 11,401,699 | >= 8 threads: 1,568,425 | 26282 rows/min
+  2,250,000 rows | multi-thread shingles: 11,621,055 | >= 8 threads: 1,600,609 | 25930 rows/min
+  2,300,000 rows | multi-thread shingles: 11,839,296 | >= 8 threads: 1,632,451 | 25639 rows/min
+  2,350,000 rows | multi-thread shingles: 12,052,456 | >= 8 threads: 1,663,028 | 25323 rows/min
+  2,400,000 rows | multi-thread shingles: 12,261,526 | >= 8 threads: 1,693,347 | 25091 rows/min
+  2,450,000 rows | multi-thread shingles: 12,466,965 | >= 8 threads: 1,723,399 | 24861 rows/min
+  2,500,000 rows | multi-thread shingles: 12,674,474 | >= 8 threads: 1,754,127 | 24593 rows/min
+  2,550,000 rows | multi-thread shingles: 12,876,616 | >= 8 threads: 1,784,286 | 24278 rows/min
+  2,600,000 rows | multi-thread shingles: 13,097,803 | >= 8 threads: 1,817,489 | 23292 rows/min
+  2,650,000 rows | multi-thread shingles: 13,312,236 | >= 8 threads: 1,848,473 | 23037 rows/min
+  2,700,000 rows | multi-thread shingles: 13,521,439 | >= 8 threads: 1,879,627 | 22920 rows/min
+  2,750,000 rows | multi-thread shingles: 13,730,000 | >= 8 threads: 1,910,164 | 22960 rows/min
+  2,800,000 rows | multi-thread shingles: 13,948,269 | >= 8 threads: 1,942,118 | 22958 rows/min
+  2,850,000 rows | multi-thread shingles: 14,170,473 | >= 8 threads: 1,974,770 | 22938 rows/min
+  2,900,000 rows | multi-thread shingles: 14,390,690 | >= 8 threads: 2,007,141 | 22773 rows/min
+  2,950,000 rows | multi-thread shingles: 14,620,784 | >= 8 threads: 2,040,034 | 22711 rows/min
+  3,000,000 rows | multi-thread shingles: 14,844,850 | >= 8 threads: 2,072,446 | 22641 rows/min
+
+Stream complete. 3,007,060 rows processed.
+Building candidate list...
+Candidates with >= 8 distinct threads: 2,076,682
+Top 300 by crystallization score saved → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_pass4_phrases.json
+
+Top 20 candidates:
+  'they won the': 25 threads, score=25.0, explained=0%
+  'in our office': 25 threads, score=25.0, explained=0%
+  'us during': 25 threads, score=25.0, explained=0%
+  'signing of': 25 threads, score=25.0, explained=0%
+  'for week': 25 threads, score=25.0, explained=0%
+  'as result': 25 threads, score=25.0, explained=0%
+  'for few': 25 threads, score=25.0, explained=0%
+  'there was man': 25 threads, score=25.0, explained=0%
+  'this happened but': 25 threads, score=25.0, explained=0%
+  'happened again': 25 threads, score=25.0, explained=0%
+  'once year': 25 threads, score=25.0, explained=0%
+  'for couple': 25 threads, score=25.0, explained=0%
+  'on table': 25 threads, score=25.0, explained=0%
+  'in corner': 25 threads, score=25.0, explained=0%
+  'thought was the only': 25 threads, score=25.0, explained=0%
+  'said think': 25 threads, score=25.0, explained=0%
+  'of the windows': 25 threads, score=25.0, explained=0%
+  'for few days': 25 threads, score=25.0, explained=0%
+  'my friend that': 25 threads, score=25.0, explained=0%
+  'so some of the': 25 threads, score=25.0, explained=0%

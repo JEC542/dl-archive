@@ -1,0 +1,511 @@
+{
+  "total_clusters": 166,
+  "kind_counts": {
+    "subject": 52,
+    "dl-native": 114,
+    "bit-persona": 0,
+    "unknown": 0
+  },
+  "flagged_labels": [],
+  "kind_changes": [
+    {
+      "cluster_id": 120,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Closeted Celebrities and Gay Identity",
+      "v2_label": "celebrity sexuality speculation threads"
+    },
+    {
+      "cluster_id": 9,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Royal Family Drama Queens",
+      "v2_label": "Royal Family gossip and drama"
+    },
+    {
+      "cluster_id": 45,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "ghost stories and paranormal experiences",
+      "v2_label": "ghost stories and paranormal experiences"
+    },
+    {
+      "cluster_id": 89,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "nostalgic gay bar memories",
+      "v2_label": "nostalgic gay bar stories"
+    },
+    {
+      "cluster_id": 99,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Trump derangement syndrome threads",
+      "v2_label": "Trump obsession threads"
+    },
+    {
+      "cluster_id": 123,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "porn star gossip and critiques",
+      "v2_label": "porn actor discussions and critiques"
+    },
+    {
+      "cluster_id": 1,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "wedding gift etiquette debates",
+      "v2_label": "wedding gift etiquette threads"
+    },
+    {
+      "cluster_id": 129,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Hollywood career trainwrecks",
+      "v2_label": "celebrity career decline discussions"
+    },
+    {
+      "cluster_id": 31,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Pet Rescue Drama and Neighbor Wars",
+      "v2_label": "pet adoption and neighbor drama threads"
+    },
+    {
+      "cluster_id": 3,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "figure skating shade and gossip",
+      "v2_label": "figure skating gossip and drama threads"
+    },
+    {
+      "cluster_id": 113,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Hollywood's Closet Cases and Camp",
+      "v2_label": "Tom Cruise and Hollywood gossip threads"
+    },
+    {
+      "cluster_id": 61,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Racist Rants and Woke Wars",
+      "v2_label": "racism and cultural commentary threads"
+    },
+    {
+      "cluster_id": 33,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "SNL skit debates and critiques",
+      "v2_label": "SNL sketch critique threads"
+    },
+    {
+      "cluster_id": 148,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Wig and Hair Drama",
+      "v2_label": "wig and hair discussion threads"
+    },
+    {
+      "cluster_id": 163,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Oscar gossip and film critiques",
+      "v2_label": "Oscar discussion threads"
+    },
+    {
+      "cluster_id": 154,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Diversity in Film Discussions",
+      "v2_label": "diversity in film casting discussions"
+    },
+    {
+      "cluster_id": 59,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Creepy true crime tales",
+      "v2_label": "scary true crime tales threads"
+    },
+    {
+      "cluster_id": 82,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Accents and Pronunciation Drama",
+      "v2_label": "pronunciation and accent threads"
+    },
+    {
+      "cluster_id": 135,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "John and Paul's Complicated Love Affair",
+      "v2_label": "John and Paul relationship speculation"
+    },
+    {
+      "cluster_id": 85,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Subway and City Transit Rants",
+      "v2_label": "subway system complaints and comparisons"
+    },
+    {
+      "cluster_id": 15,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Rob and Anderson's Hot Mess",
+      "v2_label": "Anderson Cooper and Rob speculation threads"
+    },
+    {
+      "cluster_id": 162,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Madonna vs. Gaga Showdown",
+      "v2_label": "Madonna vs. Lady Gaga debates"
+    },
+    {
+      "cluster_id": 70,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Celebrity Death Conspiracies",
+      "v2_label": "celebrity death speculation threads"
+    },
+    {
+      "cluster_id": 55,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Renner's messy love life",
+      "v2_label": "Jeremy Renner divorce drama threads"
+    },
+    {
+      "cluster_id": 160,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Divas and their vocal legacies",
+      "v2_label": "vocal talent comparisons threads"
+    },
+    {
+      "cluster_id": 147,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Celebrity Face Critiques",
+      "v2_label": "celebrity appearance critique threads"
+    },
+    {
+      "cluster_id": 58,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Celebrity Baby Drama",
+      "v2_label": "celebrity baby gossip threads"
+    },
+    {
+      "cluster_id": 104,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Andrew and Mike drama",
+      "v2_label": "Andrew and Mike relationship drama threads"
+    },
+    {
+      "cluster_id": 155,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Broadway ballads and tearjerkers",
+      "v2_label": "favorite musical songs threads"
+    },
+    {
+      "cluster_id": 28,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Menopause and Medical Misadventures",
+      "v2_label": "menopause and health advice threads"
+    },
+    {
+      "cluster_id": 54,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "kissing culture and male intimacy",
+      "v2_label": "kissing customs and cultural differences"
+    },
+    {
+      "cluster_id": 25,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "ethnic taste and racial discourse",
+      "v2_label": "ethnicity and dating preferences threads"
+    },
+    {
+      "cluster_id": 140,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Anal Sex Debates and Asshole Anatomy",
+      "v2_label": "anal sex discussion threads"
+    },
+    {
+      "cluster_id": 38,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Annoying News Voices Rant",
+      "v2_label": "most annoying news and radio voices"
+    },
+    {
+      "cluster_id": 137,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "first time masturbation stories",
+      "v2_label": "first time masturbation stories"
+    },
+    {
+      "cluster_id": 46,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Cheyenne Jackson drama club",
+      "v2_label": "Cheyenne Jackson gossip threads"
+    },
+    {
+      "cluster_id": 51,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Leo and Andrew's Showmance Drama",
+      "v2_label": "Leo and Andrew gossip threads"
+    },
+    {
+      "cluster_id": 23,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Jewish Identity and Celebrity Gossip",
+      "v2_label": "Jewish identity and stereotypes threads"
+    },
+    {
+      "cluster_id": 97,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Department Store Nostalgia",
+      "v2_label": "nostalgic department store memories"
+    },
+    {
+      "cluster_id": 101,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Skyline Showdown",
+      "v2_label": "American city skyline debate threads"
+    },
+    {
+      "cluster_id": 2,
+      "v1_kind": "dl-native",
+      "v2_kind": "subject",
+      "v1_label": "Tennis Trash Talk and Player Teams",
+      "v2_label": "tennis fandom and player commentary"
+    },
+    {
+      "cluster_id": 94,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Lindsey Graham's Closet Chronicles",
+      "v2_label": "Lindsey Graham gay speculation threads"
+    },
+    {
+      "cluster_id": 0,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "NASCAR Gossip and Closet Cases",
+      "v2_label": "NASCAR gay speculation threads"
+    },
+    {
+      "cluster_id": 157,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Suzanne Somers and the 3's Company Drama",
+      "v2_label": "Suzanne Somers drama threads"
+    },
+    {
+      "cluster_id": 43,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Hollywood's Flawed Icons and Bitter Truths",
+      "v2_label": "Hollywood celebrity critique threads"
+    },
+    {
+      "cluster_id": 165,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "movies that traumatized us",
+      "v2_label": "movies that fucked you up"
+    },
+    {
+      "cluster_id": 27,
+      "v1_kind": "dl-native",
+      "v2_kind": "subject",
+      "v1_label": "Kidney Stone Pain Olympics",
+      "v2_label": "kidney stone pain discussions"
+    },
+    {
+      "cluster_id": 41,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Kardashian vs Hilton drama",
+      "v2_label": "Kardashian and Hilton family drama threads"
+    },
+    {
+      "cluster_id": 108,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Domestic Drama and Dishwashing Disasters",
+      "v2_label": "household tips and product rants"
+    },
+    {
+      "cluster_id": 92,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "hookup culture and rentboy tales",
+      "v2_label": "rentboy and hookup culture threads"
+    },
+    {
+      "cluster_id": 39,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Hayden vs Luke Gay Wars",
+      "v2_label": "Hayden Christensen and Luke McFarlane rumors"
+    },
+    {
+      "cluster_id": 20,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Sharon Stone and Sophia Loren gossip",
+      "v2_label": "Sharon Stone and Sophia Loren threads"
+    },
+    {
+      "cluster_id": 4,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Keanu Reeves gossip and speculation",
+      "v2_label": "Keanu Reeves gay rumors threads"
+    },
+    {
+      "cluster_id": 156,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Whitney's Wild Ride",
+      "v2_label": "Whitney Houston drug and sexuality discussions"
+    },
+    {
+      "cluster_id": 13,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Tyler's Love Life and Sexuality",
+      "v2_label": "Tyler and Wyatt relationship speculation"
+    },
+    {
+      "cluster_id": 80,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Trump and Epstein conspiracy theories",
+      "v2_label": "Trump and Epstein conspiracy threads"
+    },
+    {
+      "cluster_id": 119,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Gale Harold speculation threads",
+      "v2_label": "Gale Harold sexuality speculation threads"
+    },
+    {
+      "cluster_id": 52,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Dysfunctional Holiday Family Dramas",
+      "v2_label": "toxic family Christmas stories"
+    },
+    {
+      "cluster_id": 12,
+      "v1_kind": "dl-native",
+      "v2_kind": "subject",
+      "v1_label": "Benzos and Booze Banter",
+      "v2_label": "benzodiazepine discussion threads"
+    },
+    {
+      "cluster_id": 111,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Madden and Froy drama",
+      "v2_label": "celebrity relationship speculation threads"
+    },
+    {
+      "cluster_id": 22,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Lesbian Bar Economics",
+      "v2_label": "lesbian bar survival discussions"
+    },
+    {
+      "cluster_id": 78,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Fashion Police: The Dress Debacle",
+      "v2_label": "fashion critique threads"
+    },
+    {
+      "cluster_id": 57,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "James Dean vs. Rob Lowe debates",
+      "v2_label": "James Dean vs. Rob Lowe threads"
+    },
+    {
+      "cluster_id": 102,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Shithole Town Showdown",
+      "v2_label": "shady city critiques and comparisons"
+    },
+    {
+      "cluster_id": 74,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Ben Platt ticket drama",
+      "v2_label": "Ben Platt concert ticket drama"
+    },
+    {
+      "cluster_id": 161,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Janet vs Madonna smackdowns",
+      "v2_label": "Madonna vs. Janet Jackson stan wars"
+    },
+    {
+      "cluster_id": 110,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Delivery Drama in NYC",
+      "v2_label": "delivery drama threads"
+    },
+    {
+      "cluster_id": 126,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Liza Minnelli worship",
+      "v2_label": "Liza Minnelli appreciation threads"
+    },
+    {
+      "cluster_id": 5,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Bonding Over Bond's Downfall",
+      "v2_label": "James Bond casting controversy threads"
+    },
+    {
+      "cluster_id": 143,
+      "v1_kind": "dl-native",
+      "v2_kind": "subject",
+      "v1_label": "Streisand's Campy Career Critiques",
+      "v2_label": "Barbra Streisand discussion threads"
+    },
+    {
+      "cluster_id": 50,
+      "v1_kind": "subject",
+      "v2_kind": "dl-native",
+      "v1_label": "Garbo, Merman, and Hollywood Gossip",
+      "v2_label": "Garbo and Merman marriage gossip"
+    }
+  ],
+  "bit_persona_clusters": [],
+  "verdict_method_a": "0 bit-persona clusters found via re-labeling. 71 clusters changed kind from v1. 0 labels flagged for political framing."
+}

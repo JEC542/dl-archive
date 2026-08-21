@@ -1,0 +1,532 @@
+{
+  "sample_author_stats": {
+    "total_posts_with_author_data": 50000,
+    "non_anonymous_posts_in_sample": 2956,
+    "distinct_handles_in_sample": 154,
+    "top_handles_in_sample": [
+      [
+        "DL Icon Jane Sanders",
+        151
+      ],
+      [
+        "Never going to Shitcouver",
+        147
+      ],
+      [
+        "What's new, Pussycat? Whoa whoa whoa whoa oooh",
+        132
+      ],
+      [
+        "Stella Kowalski",
+        110
+      ],
+      [
+        "STREISAND''S HUMBLE SERVANT",
+        108
+      ],
+      [
+        "Rob Lowe",
+        95
+      ],
+      [
+        "Carry on, bitches",
+        94
+      ],
+      [
+        "mean old lady",
+        90
+      ],
+      [
+        "Mama Topole",
+        85
+      ],
+      [
+        "Your turn",
+        84
+      ],
+      [
+        "TIA!",
+        81
+      ],
+      [
+        "Glenn",
+        67
+      ],
+      [
+        "Weeping Buckets",
+        66
+      ],
+      [
+        "It''s not funny the nine zillionth time, and it ain;t any less racist.",
+        65
+      ],
+      [
+        "Ropes and Bedposts",
+        62
+      ],
+      [
+        "You''re Welcome",
+        58
+      ],
+      [
+        "Karen Wolek, Belle du Jour",
+        55
+      ],
+      [
+        "The Ghost of Geraldine Pag",
+        53
+      ],
+      [
+        "Kelt",
+        53
+      ],
+      [
+        "Not sure if this is gossip or politics...",
+        43
+      ],
+      [
+        "Missy Pissy",
+        42
+      ],
+      [
+        "LGBTQQIAA2P",
+        38
+      ],
+      [
+        "Cheryl",
+        38
+      ],
+      [
+        "Haaaaaaaanks!",
+        37
+      ],
+      [
+        "Mr. Potter's manservant",
+        34
+      ],
+      [
+        "Raul and the b/c",
+        31
+      ],
+      [
+        "Gronan Bareit",
+        31
+      ],
+      [
+        "Bitter, angry queen",
+        28
+      ],
+      [
+        "Hal Rockland",
+        28
+      ],
+      [
+        "A. Jolie",
+        25
+      ]
+    ]
+  },
+  "corpus_author_stats": {
+    "total_non_anonymous_in_corpus": null,
+    "corpus_rows_fetched": 14000,
+    "distinct_handles_in_corpus_fetch": 144,
+    "top_handles_in_corpus": [
+      [
+        "the talking hat",
+        601
+      ],
+      [
+        "Bored2",
+        601
+      ],
+      [
+        "9PM on TNT, holla!",
+        584
+      ],
+      [
+        "Zachary Quinto",
+        575
+      ],
+      [
+        "Your turn",
+        367
+      ],
+      [
+        "Fat frauen flattens family",
+        354
+      ],
+      [
+        "Sappho",
+        317
+      ],
+      [
+        "Office worker in a tizzy",
+        305
+      ],
+      [
+        "Simon Halls's Bag of Oranges",
+        284
+      ],
+      [
+        "Hal Rockland",
+        265
+      ],
+      [
+        "Mamie",
+        262
+      ],
+      [
+        "OP",
+        244
+      ],
+      [
+        "Capitol Connexion",
+        217
+      ],
+      [
+        "gay gossip",
+        208
+      ],
+      [
+        "Rob Lowe",
+        197
+      ],
+      [
+        "Mrs. Johnstone",
+        196
+      ],
+      [
+        "The Voice of the Night",
+        192
+      ],
+      [
+        "Brenton Thwaites troll",
+        180
+      ],
+      [
+        "Scared.",
+        173
+      ],
+      [
+        "David Geffin",
+        166
+      ],
+      [
+        "Pippa. The People's Princess and a Good Sort",
+        163
+      ],
+      [
+        "Curious millennial",
+        160
+      ],
+      [
+        "Haaaaaaaanks!",
+        155
+      ],
+      [
+        "Any response, Davey ???",
+        155
+      ],
+      [
+        "mean old lady",
+        153
+      ],
+      [
+        "Doesn''t hearing it just take you back?",
+        151
+      ],
+      [
+        "Cackle Cackle's son.",
+        148
+      ],
+      [
+        "STREISAND''S HUMBLE SERVANT",
+        142
+      ],
+      [
+        "It''s not funny the nine zillionth time, and it ain;t any less racist.",
+        139
+      ],
+      [
+        "The run in Jerry Hall's nylons",
+        138
+      ]
+    ]
+  },
+  "body_signature_hits": {
+    "Helen Lawson": {
+      "count": 18,
+      "record_ids": [
+        22019887,
+        13314116,
+        27521682,
+        18367436,
+        16073135,
+        26140653,
+        18368413,
+        17440735,
+        22029406,
+        35759633,
+        11943662,
+        8773964,
+        6133827,
+        18355050,
+        8889657,
+        33471515,
+        16987017,
+        16987357
+      ]
+    },
+    "Peg the": {
+      "count": 1,
+      "record_ids": [
+        5414701
+      ]
+    },
+    "as Peg,": {
+      "count": 0,
+      "record_ids": []
+    },
+    "Dionne Warwick": {
+      "count": 5,
+      "record_ids": [
+        31637831,
+        35302163,
+        23393283,
+        8849176,
+        18368420
+      ]
+    },
+    "posting as": {
+      "count": 3,
+      "record_ids": [
+        8389107,
+        8388963,
+        33470785
+      ]
+    },
+    "Valley of the Dolls": {
+      "count": 3,
+      "record_ids": [
+        29806749,
+        22029406,
+        16063557
+      ]
+    },
+    "Freeper Madness": {
+      "count": 0,
+      "record_ids": []
+    }
+  },
+  "method_c_voice_scatter": {
+    "DL Icon Jane Sanders": {
+      "post_count_in_sample": 151,
+      "cluster_distribution": {
+        "100": 91,
+        "-1": 50,
+        "63": 2,
+        "125": 2,
+        "99": 2,
+        "30": 1,
+        "128": 1,
+        "103": 1,
+        "130": 1
+      },
+      "n_distinct_clusters": 8,
+      "noise_count": 50,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "Never going to Shitcouver": {
+      "post_count_in_sample": 147,
+      "cluster_distribution": {
+        "68": 82,
+        "-1": 47,
+        "79": 4,
+        "61": 2,
+        "25": 2,
+        "82": 2,
+        "89": 2,
+        "124": 1,
+        "76": 1,
+        "99": 1,
+        "85": 1,
+        "131": 1,
+        "127": 1
+      },
+      "n_distinct_clusters": 12,
+      "noise_count": 47,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "What's new, Pussycat? Whoa whoa whoa whoa oooh": {
+      "post_count_in_sample": 132,
+      "cluster_distribution": {
+        "-1": 85,
+        "159": 22,
+        "163": 13,
+        "48": 2,
+        "59": 2,
+        "106": 1,
+        "131": 1,
+        "153": 1,
+        "45": 1,
+        "117": 1,
+        "33": 1,
+        "116": 1,
+        "128": 1
+      },
+      "n_distinct_clusters": 12,
+      "noise_count": 85,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "Stella Kowalski": {
+      "post_count_in_sample": 110,
+      "cluster_distribution": {
+        "93": 76,
+        "-1": 26,
+        "127": 2,
+        "131": 1,
+        "32": 1,
+        "153": 1,
+        "33": 1,
+        "47": 1,
+        "130": 1
+      },
+      "n_distinct_clusters": 8,
+      "noise_count": 26,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "STREISAND''S HUMBLE SERVANT": {
+      "post_count_in_sample": 108,
+      "cluster_distribution": {
+        "-1": 72,
+        "143": 9,
+        "162": 7,
+        "161": 4,
+        "129": 3,
+        "160": 2,
+        "133": 1,
+        "130": 1,
+        "159": 1,
+        "46": 1,
+        "145": 1,
+        "156": 1,
+        "126": 1,
+        "58": 1,
+        "44": 1,
+        "153": 1,
+        "106": 1
+      },
+      "n_distinct_clusters": 16,
+      "noise_count": 72,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "Rob Lowe": {
+      "post_count_in_sample": 95,
+      "cluster_distribution": {
+        "-1": 79,
+        "30": 3,
+        "120": 2,
+        "117": 2,
+        "14": 2,
+        "155": 2,
+        "56": 1,
+        "116": 1,
+        "54": 1,
+        "159": 1,
+        "57": 1
+      },
+      "n_distinct_clusters": 10,
+      "noise_count": 79,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "Carry on, bitches": {
+      "post_count_in_sample": 94,
+      "cluster_distribution": {
+        "-1": 57,
+        "159": 14,
+        "163": 9,
+        "129": 3,
+        "32": 2,
+        "124": 2,
+        "120": 2,
+        "93": 1,
+        "59": 1,
+        "143": 1,
+        "153": 1,
+        "117": 1
+      },
+      "n_distinct_clusters": 11,
+      "noise_count": 57,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "mean old lady": {
+      "post_count_in_sample": 90,
+      "cluster_distribution": {
+        "-1": 35,
+        "152": 27,
+        "159": 17,
+        "151": 2,
+        "115": 2,
+        "131": 1,
+        "127": 1,
+        "103": 1,
+        "1": 1,
+        "145": 1,
+        "121": 1,
+        "130": 1
+      },
+      "n_distinct_clusters": 11,
+      "noise_count": 35,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "Mama Topole": {
+      "post_count_in_sample": 85,
+      "cluster_distribution": {
+        "-1": 60,
+        "123": 8,
+        "120": 7,
+        "81": 2,
+        "147": 2,
+        "53": 1,
+        "16": 1,
+        "60": 1,
+        "142": 1,
+        "47": 1,
+        "104": 1
+      },
+      "n_distinct_clusters": 10,
+      "noise_count": 60,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    },
+    "Your turn": {
+      "post_count_in_sample": 84,
+      "cluster_distribution": {
+        "-1": 40,
+        "39": 13,
+        "3": 11,
+        "120": 10,
+        "25": 3,
+        "114": 2,
+        "4": 2,
+        "85": 1,
+        "142": 1,
+        "100": 1
+      },
+      "n_distinct_clusters": 9,
+      "noise_count": 40,
+      "scattered": true,
+      "verdict": "SCATTERED \u2014 voice phenomenon, not detectable by content embedding"
+    }
+  },
+  "verdict_method_b": "Sample: 2956 non-Anonymous posts across 154 distinct handles. Full corpus: None total non-Anonymous posts (fetched 14000). Top handles: ['DL Icon Jane Sanders', 'Never going to Shitcouver', \"What's new, Pussycat? Whoa whoa whoa whoa oooh\", 'Stella Kowalski', \"STREISAND''S HUMBLE SERVANT\"]. Body signature hits: {'Helen Lawson': 18, 'Peg the': 1, 'as Peg,': 0, 'Dionne Warwick': 5, 'posting as': 3, 'Valley of the Dolls': 3, 'Freeper Madness': 0}.",
+  "verdict_method_c": "10/10 of top handles are scatter-distributed across clusters. Personas are a VOICE phenomenon \u2014 content embedding alone cannot surface them. Full build needs separate signature/stylometric detection."
+}

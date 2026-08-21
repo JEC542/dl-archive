@@ -1,0 +1,209 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 3 — Timestamp & reply_position reparse
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+
+[Phase null_ts] Streaming rows with null create_timestamp...
+  fetched=20,000 ts_updated=19,980 rp_updated=19,989 skipped=11 errors=11 rate=25677/min max_id=9,719,345
+  fetched=40,000 ts_updated=39,959 rp_updated=39,987 skipped=13 errors=13 rate=25658/min max_id=11,566,387
+  fetched=60,000 ts_updated=59,950 rp_updated=59,986 skipped=14 errors=14 rate=25190/min max_id=12,888,126
+  fetched=80,000 ts_updated=79,931 rp_updated=79,986 skipped=14 errors=14 rate=24515/min max_id=14,289,491
+  fetched=100,000 ts_updated=99,863 rp_updated=99,986 skipped=14 errors=14 rate=23408/min max_id=15,534,118
+  fetched=120,000 ts_updated=108,811 rp_updated=119,986 skipped=14 errors=14 rate=21581/min max_id=16,076,777
+  fetched=140,000 ts_updated=128,774 rp_updated=139,986 skipped=14 errors=14 rate=21715/min max_id=17,303,149
+  fetched=160,000 ts_updated=148,752 rp_updated=159,986 skipped=14 errors=14 rate=21795/min max_id=18,115,096
+  fetched=180,000 ts_updated=168,721 rp_updated=179,986 skipped=14 errors=14 rate=21765/min max_id=18,839,084
+  fetched=200,000 ts_updated=188,452 rp_updated=199,986 skipped=14 errors=14 rate=21605/min max_id=20,157,049
+  fetched=220,000 ts_updated=191,463 rp_updated=219,986 skipped=14 errors=14 rate=21649/min max_id=20,321,278
+  fetched=240,000 ts_updated=211,456 rp_updated=239,986 skipped=14 errors=14 rate=21819/min max_id=20,968,434
+  fetched=260,000 ts_updated=231,450 rp_updated=259,986 skipped=14 errors=14 rate=22000/min max_id=21,482,019
+  fetched=280,000 ts_updated=251,446 rp_updated=279,986 skipped=14 errors=14 rate=22175/min max_id=22,071,381
+  fetched=300,000 ts_updated=271,199 rp_updated=299,986 skipped=14 errors=14 rate=22290/min max_id=22,508,522
+  fetched=320,000 ts_updated=291,145 rp_updated=319,986 skipped=14 errors=14 rate=22307/min max_id=23,185,350
+  fetched=340,000 ts_updated=310,349 rp_updated=339,986 skipped=14 errors=14 rate=22067/min max_id=23,967,915
+  fetched=360,000 ts_updated=329,377 rp_updated=359,986 skipped=14 errors=14 rate=21990/min max_id=24,622,840
+  fetched=380,000 ts_updated=349,326 rp_updated=379,986 skipped=14 errors=14 rate=21881/min max_id=25,369,153
+  fetched=400,000 ts_updated=369,259 rp_updated=399,986 skipped=14 errors=14 rate=21818/min max_id=25,885,327
+  fetched=420,000 ts_updated=389,136 rp_updated=419,986 skipped=14 errors=14 rate=21738/min max_id=26,353,525
+  fetched=440,000 ts_updated=400,215 rp_updated=439,986 skipped=14 errors=14 rate=21682/min max_id=26,684,663
+  fetched=460,000 ts_updated=415,150 rp_updated=459,986 skipped=14 errors=14 rate=21655/min max_id=26,967,267
+  fetched=480,000 ts_updated=420,456 rp_updated=479,986 skipped=14 errors=14 rate=21582/min max_id=27,177,600
+  fetched=500,000 ts_updated=426,656 rp_updated=499,986 skipped=14 errors=14 rate=21540/min max_id=27,437,368
+  fetched=520,000 ts_updated=440,832 rp_updated=519,986 skipped=14 errors=14 rate=21518/min max_id=27,765,082
+  fetched=540,000 ts_updated=452,250 rp_updated=539,986 skipped=14 errors=14 rate=21516/min max_id=28,016,015
+  fetched=560,000 ts_updated=467,336 rp_updated=559,986 skipped=14 errors=14 rate=21506/min max_id=28,270,332
+  fetched=580,000 ts_updated=474,466 rp_updated=579,986 skipped=14 errors=14 rate=21486/min max_id=28,381,844
+  fetched=600,000 ts_updated=486,403 rp_updated=599,986 skipped=14 errors=14 rate=21480/min max_id=28,664,577
+  fetched=620,000 ts_updated=496,298 rp_updated=619,986 skipped=14 errors=14 rate=21483/min max_id=28,805,137
+  fetched=640,000 ts_updated=515,756 rp_updated=639,986 skipped=14 errors=14 rate=21539/min max_id=28,937,128
+  fetched=660,000 ts_updated=529,290 rp_updated=659,986 skipped=14 errors=14 rate=21567/min max_id=28,971,494
+  fetched=680,000 ts_updated=547,406 rp_updated=679,986 skipped=14 errors=14 rate=16925/min max_id=29,097,771
+  Upsert error attempt 1: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')), waiting 10s
+  fetched=700,000 ts_updated=567,406 rp_updated=699,986 skipped=14 errors=14 rate=16698/min max_id=29,247,572
+  fetched=720,000 ts_updated=587,406 rp_updated=719,986 skipped=14 errors=14 rate=16824/min max_id=29,324,859
+  fetched=740,000 ts_updated=607,406 rp_updated=739,986 skipped=14 errors=14 rate=16806/min max_id=29,354,973
+  Upsert error attempt 1: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer')), waiting 10s
+  fetched=760,000 ts_updated=627,406 rp_updated=759,986 skipped=14 errors=14 rate=16643/min max_id=29,442,364
+  fetched=780,000 ts_updated=647,406 rp_updated=779,986 skipped=14 errors=14 rate=16775/min max_id=29,497,718
+  fetched=800,000 ts_updated=667,406 rp_updated=799,986 skipped=14 errors=14 rate=16210/min max_id=29,521,275
+  fetched=820,000 ts_updated=687,406 rp_updated=819,986 skipped=14 errors=14 rate=16166/min max_id=29,555,136
+  fetched=840,000 ts_updated=707,406 rp_updated=839,986 skipped=14 errors=14 rate=16087/min max_id=29,606,170
+  fetched=860,000 ts_updated=727,406 rp_updated=859,986 skipped=14 errors=14 rate=15924/min max_id=29,701,655
+  fetched=880,000 ts_updated=747,406 rp_updated=879,986 skipped=14 errors=14 rate=14992/min max_id=29,758,993
+  fetched=900,000 ts_updated=767,406 rp_updated=899,986 skipped=14 errors=14 rate=15136/min max_id=29,784,897
+  fetched=920,000 ts_updated=787,406 rp_updated=919,986 skipped=14 errors=14 rate=15277/min max_id=29,854,294
+  fetched=940,000 ts_updated=807,406 rp_updated=939,986 skipped=14 errors=14 rate=15418/min max_id=29,991,317
+  fetched=960,000 ts_updated=827,406 rp_updated=959,986 skipped=14 errors=14 rate=15556/min max_id=30,066,164
+  fetched=980,000 ts_updated=847,406 rp_updated=979,986 skipped=14 errors=14 rate=15685/min max_id=30,095,042
+  fetched=1,000,000 ts_updated=867,406 rp_updated=999,986 skipped=14 errors=14 rate=15802/min max_id=30,129,339
+  fetched=1,020,000 ts_updated=887,406 rp_updated=1,019,986 skipped=14 errors=14 rate=15922/min max_id=30,278,193
+  fetched=1,040,000 ts_updated=907,406 rp_updated=1,039,986 skipped=14 errors=14 rate=16036/min max_id=30,458,637
+  fetched=1,060,000 ts_updated=927,406 rp_updated=1,059,986 skipped=14 errors=14 rate=16152/min max_id=30,697,600
+  fetched=1,080,000 ts_updated=947,406 rp_updated=1,079,986 skipped=14 errors=14 rate=16253/min max_id=30,902,612
+  fetched=1,100,000 ts_updated=967,406 rp_updated=1,099,986 skipped=14 errors=14 rate=16359/min max_id=31,028,008
+  fetched=1,120,000 ts_updated=987,406 rp_updated=1,119,986 skipped=14 errors=14 rate=16469/min max_id=31,076,852
+  fetched=1,140,000 ts_updated=1,007,406 rp_updated=1,139,986 skipped=14 errors=14 rate=16555/min max_id=31,134,506
+  fetched=1,160,000 ts_updated=1,027,406 rp_updated=1,159,986 skipped=14 errors=14 rate=16624/min max_id=31,319,745
+  fetched=1,180,000 ts_updated=1,047,406 rp_updated=1,179,986 skipped=14 errors=14 rate=16690/min max_id=31,535,734
+  fetched=1,200,000 ts_updated=1,067,406 rp_updated=1,199,986 skipped=14 errors=14 rate=16785/min max_id=31,733,045
+  fetched=1,220,000 ts_updated=1,087,406 rp_updated=1,219,986 skipped=14 errors=14 rate=16829/min max_id=31,910,416
+  fetched=1,240,000 ts_updated=1,107,406 rp_updated=1,239,986 skipped=14 errors=14 rate=16925/min max_id=32,016,082
+  fetched=1,260,000 ts_updated=1,127,406 rp_updated=1,259,986 skipped=14 errors=14 rate=17017/min max_id=32,058,725
+  fetched=1,280,000 ts_updated=1,147,406 rp_updated=1,279,986 skipped=14 errors=14 rate=17108/min max_id=32,113,211
+  fetched=1,300,000 ts_updated=1,167,406 rp_updated=1,299,986 skipped=14 errors=14 rate=17196/min max_id=32,237,115
+  fetched=1,320,000 ts_updated=1,187,406 rp_updated=1,319,986 skipped=14 errors=14 rate=17280/min max_id=32,318,500
+  fetched=1,340,000 ts_updated=1,207,406 rp_updated=1,339,986 skipped=14 errors=14 rate=17363/min max_id=32,354,564
+  fetched=1,360,000 ts_updated=1,227,406 rp_updated=1,359,986 skipped=14 errors=14 rate=17437/min max_id=32,378,310
+  fetched=1,380,000 ts_updated=1,247,406 rp_updated=1,379,986 skipped=14 errors=14 rate=17511/min max_id=32,486,869
+  fetched=1,400,000 ts_updated=1,267,406 rp_updated=1,399,986 skipped=14 errors=14 rate=17584/min max_id=32,575,141
+  fetched=1,420,000 ts_updated=1,287,406 rp_updated=1,419,986 skipped=14 errors=14 rate=17655/min max_id=32,632,811
+  fetched=1,440,000 ts_updated=1,307,406 rp_updated=1,439,986 skipped=14 errors=14 rate=17714/min max_id=32,662,661
+  fetched=1,460,000 ts_updated=1,327,406 rp_updated=1,459,986 skipped=14 errors=14 rate=17783/min max_id=32,701,109
+  fetched=1,480,000 ts_updated=1,347,406 rp_updated=1,479,986 skipped=14 errors=14 rate=17857/min max_id=32,878,304
+  fetched=1,500,000 ts_updated=1,367,406 rp_updated=1,499,986 skipped=14 errors=14 rate=17920/min max_id=32,960,742
+  fetched=1,520,000 ts_updated=1,387,406 rp_updated=1,519,986 skipped=14 errors=14 rate=17982/min max_id=32,994,315
+  fetched=1,540,000 ts_updated=1,407,406 rp_updated=1,539,986 skipped=14 errors=14 rate=18057/min max_id=33,194,729
+  fetched=1,560,000 ts_updated=1,427,406 rp_updated=1,559,986 skipped=14 errors=14 rate=18127/min max_id=33,360,066
+  fetched=1,580,000 ts_updated=1,447,406 rp_updated=1,579,986 skipped=14 errors=14 rate=18198/min max_id=33,456,806
+  fetched=1,600,000 ts_updated=1,467,406 rp_updated=1,599,986 skipped=14 errors=14 rate=18263/min max_id=33,531,969
+  fetched=1,620,000 ts_updated=1,487,406 rp_updated=1,619,986 skipped=14 errors=14 rate=18329/min max_id=33,672,035
+  fetched=1,640,000 ts_updated=1,507,406 rp_updated=1,639,986 skipped=14 errors=14 rate=18392/min max_id=33,708,952
+  fetched=1,660,000 ts_updated=1,527,406 rp_updated=1,659,986 skipped=14 errors=14 rate=18444/min max_id=33,751,304
+  fetched=1,680,000 ts_updated=1,547,406 rp_updated=1,679,986 skipped=14 errors=14 rate=18497/min max_id=33,915,349
+  fetched=1,700,000 ts_updated=1,567,406 rp_updated=1,699,986 skipped=14 errors=14 rate=18555/min max_id=33,987,806
+  fetched=1,720,000 ts_updated=1,587,406 rp_updated=1,719,986 skipped=14 errors=14 rate=18611/min max_id=34,042,095
+  fetched=1,740,000 ts_updated=1,607,406 rp_updated=1,739,986 skipped=14 errors=14 rate=18662/min max_id=34,163,393
+  fetched=1,760,000 ts_updated=1,627,406 rp_updated=1,759,986 skipped=14 errors=14 rate=18713/min max_id=34,194,777
+  fetched=1,780,000 ts_updated=1,647,406 rp_updated=1,779,986 skipped=14 errors=14 rate=18773/min max_id=34,275,890
+  fetched=1,800,000 ts_updated=1,667,406 rp_updated=1,799,986 skipped=14 errors=14 rate=18839/min max_id=34,330,543
+  fetched=1,820,000 ts_updated=1,687,406 rp_updated=1,819,986 skipped=14 errors=14 rate=18892/min max_id=34,372,378
+  fetched=1,840,000 ts_updated=1,707,406 rp_updated=1,839,986 skipped=14 errors=14 rate=18952/min max_id=34,416,073
+  fetched=1,860,000 ts_updated=1,727,406 rp_updated=1,859,986 skipped=14 errors=14 rate=19008/min max_id=34,488,650
+  fetched=1,880,000 ts_updated=1,747,406 rp_updated=1,879,986 skipped=14 errors=14 rate=19060/min max_id=34,535,437
+  fetched=1,900,000 ts_updated=1,767,406 rp_updated=1,899,986 skipped=14 errors=14 rate=19108/min max_id=34,609,132
+  fetched=1,920,000 ts_updated=1,787,406 rp_updated=1,919,986 skipped=14 errors=14 rate=19156/min max_id=34,676,924
+  fetched=1,940,000 ts_updated=1,807,406 rp_updated=1,939,986 skipped=14 errors=14 rate=19205/min max_id=34,740,326
+  fetched=1,960,000 ts_updated=1,827,406 rp_updated=1,959,986 skipped=14 errors=14 rate=19254/min max_id=34,799,704
+  fetched=1,980,000 ts_updated=1,847,406 rp_updated=1,979,986 skipped=14 errors=14 rate=19284/min max_id=34,839,074
+  fetched=2,000,000 ts_updated=1,867,406 rp_updated=1,999,986 skipped=14 errors=14 rate=19324/min max_id=34,919,292
+  fetched=2,020,000 ts_updated=1,887,406 rp_updated=2,019,986 skipped=14 errors=14 rate=19368/min max_id=34,972,563
+  fetched=2,040,000 ts_updated=1,907,406 rp_updated=2,039,986 skipped=14 errors=14 rate=19415/min max_id=35,029,031
+  fetched=2,060,000 ts_updated=1,927,406 rp_updated=2,059,986 skipped=14 errors=14 rate=19459/min max_id=35,132,899
+  fetched=2,080,000 ts_updated=1,947,406 rp_updated=2,079,986 skipped=14 errors=14 rate=19495/min max_id=35,221,790
+  fetched=2,100,000 ts_updated=1,967,406 rp_updated=2,099,986 skipped=14 errors=14 rate=19529/min max_id=35,310,827
+  fetched=2,120,000 ts_updated=1,987,406 rp_updated=2,119,986 skipped=14 errors=14 rate=19567/min max_id=35,387,236
+  fetched=2,140,000 ts_updated=2,007,406 rp_updated=2,139,986 skipped=14 errors=14 rate=19607/min max_id=35,490,896
+  fetched=2,160,000 ts_updated=2,027,406 rp_updated=2,159,986 skipped=14 errors=14 rate=19657/min max_id=35,529,654
+  fetched=2,180,000 ts_updated=2,047,406 rp_updated=2,179,986 skipped=14 errors=14 rate=19707/min max_id=35,599,147
+  fetched=2,200,000 ts_updated=2,067,406 rp_updated=2,199,986 skipped=14 errors=14 rate=19755/min max_id=35,636,312
+  fetched=2,220,000 ts_updated=2,087,406 rp_updated=2,219,986 skipped=14 errors=14 rate=19799/min max_id=35,693,636
+  fetched=2,240,000 ts_updated=2,107,406 rp_updated=2,239,986 skipped=14 errors=14 rate=19849/min max_id=35,752,788
+  fetched=2,260,000 ts_updated=2,127,406 rp_updated=2,259,986 skipped=14 errors=14 rate=19892/min max_id=35,786,147
+  fetched=2,280,000 ts_updated=2,147,406 rp_updated=2,279,986 skipped=14 errors=14 rate=19935/min max_id=35,834,486
+  fetched=2,300,000 ts_updated=2,167,406 rp_updated=2,299,986 skipped=14 errors=14 rate=19977/min max_id=35,869,375
+  fetched=2,320,000 ts_updated=2,187,406 rp_updated=2,319,986 skipped=14 errors=14 rate=20019/min max_id=35,929,951
+  fetched=2,340,000 ts_updated=2,207,406 rp_updated=2,339,986 skipped=14 errors=14 rate=20057/min max_id=35,965,115
+  fetched=2,360,000 ts_updated=2,227,406 rp_updated=2,359,986 skipped=14 errors=14 rate=20097/min max_id=36,077,807
+  fetched=2,380,000 ts_updated=2,247,406 rp_updated=2,379,986 skipped=14 errors=14 rate=20123/min max_id=36,148,667
+  fetched=2,400,000 ts_updated=2,267,406 rp_updated=2,399,986 skipped=14 errors=14 rate=20165/min max_id=36,335,873
+  fetched=2,420,000 ts_updated=2,287,406 rp_updated=2,419,986 skipped=14 errors=14 rate=20200/min max_id=36,466,154
+  fetched=2,440,000 ts_updated=2,307,406 rp_updated=2,439,986 skipped=14 errors=14 rate=20239/min max_id=36,542,620
+  fetched=2,460,000 ts_updated=2,327,406 rp_updated=2,459,986 skipped=14 errors=14 rate=20272/min max_id=36,582,677
+  fetched=2,480,000 ts_updated=2,347,406 rp_updated=2,479,986 skipped=14 errors=14 rate=20294/min max_id=36,640,577
+  No more rows. Phase null_ts complete.
+
+[Phase null_rp] Streaming rows with null reply_position...
+  fetched=2,500,516 ts_updated=2,358,922 rp_updated=2,500,487 skipped=29 errors=14 rate=7211878/min max_id=8,742,356
+  fetched=2,520,516 ts_updated=2,358,922 rp_updated=2,520,473 skipped=43 errors=14 rate=2197129/min max_id=10,751,311
+  fetched=2,540,516 ts_updated=2,358,922 rp_updated=2,540,470 skipped=46 errors=14 rate=1353788/min max_id=12,363,689
+  fetched=2,560,516 ts_updated=2,358,922 rp_updated=2,560,465 skipped=51 errors=14 rate=971912/min max_id=13,902,885
+  fetched=2,580,516 ts_updated=2,358,922 rp_updated=2,580,460 skipped=56 errors=14 rate=757611/min max_id=15,138,527
+  fetched=2,600,516 ts_updated=2,358,922 rp_updated=2,600,460 skipped=56 errors=14 rate=620866/min max_id=15,501,915
+  fetched=2,620,516 ts_updated=2,358,922 rp_updated=2,620,460 skipped=56 errors=14 rate=523429/min max_id=15,557,024
+  fetched=2,640,516 ts_updated=2,358,922 rp_updated=2,640,460 skipped=56 errors=14 rate=449572/min max_id=15,610,943
+  fetched=2,660,516 ts_updated=2,358,922 rp_updated=2,660,460 skipped=56 errors=14 rate=395317/min max_id=15,664,623
+  fetched=2,680,516 ts_updated=2,358,922 rp_updated=2,680,460 skipped=56 errors=14 rate=355212/min max_id=15,720,282
+  fetched=2,700,516 ts_updated=2,358,922 rp_updated=2,700,460 skipped=56 errors=14 rate=322646/min max_id=15,945,986
+  fetched=2,720,516 ts_updated=2,358,922 rp_updated=2,720,459 skipped=57 errors=14 rate=297243/min max_id=16,794,994
+  fetched=2,740,516 ts_updated=2,358,922 rp_updated=2,740,459 skipped=57 errors=14 rate=276092/min max_id=17,768,534
+  fetched=2,760,516 ts_updated=2,358,922 rp_updated=2,760,459 skipped=57 errors=14 rate=258567/min max_id=18,519,446
+  fetched=2,780,516 ts_updated=2,358,922 rp_updated=2,780,459 skipped=57 errors=14 rate=243674/min max_id=19,166,056
+  fetched=2,800,516 ts_updated=2,358,922 rp_updated=2,800,459 skipped=57 errors=14 rate=230360/min max_id=19,698,781
+  fetched=2,820,516 ts_updated=2,358,922 rp_updated=2,820,459 skipped=57 errors=14 rate=218913/min max_id=19,927,325
+  fetched=2,840,516 ts_updated=2,358,922 rp_updated=2,840,459 skipped=57 errors=14 rate=207942/min max_id=20,115,338
+  fetched=2,860,516 ts_updated=2,358,922 rp_updated=2,860,459 skipped=57 errors=14 rate=198147/min max_id=20,625,195
+  fetched=2,880,516 ts_updated=2,358,922 rp_updated=2,880,459 skipped=57 errors=14 rate=189354/min max_id=21,953,149
+  fetched=2,900,516 ts_updated=2,358,922 rp_updated=2,900,459 skipped=57 errors=14 rate=181333/min max_id=22,885,887
+  fetched=2,920,516 ts_updated=2,358,922 rp_updated=2,920,459 skipped=57 errors=14 rate=174438/min max_id=23,291,101
+  fetched=2,940,516 ts_updated=2,358,922 rp_updated=2,940,459 skipped=57 errors=14 rate=168170/min max_id=23,408,289
+  fetched=2,960,516 ts_updated=2,358,922 rp_updated=2,960,459 skipped=57 errors=14 rate=162457/min max_id=23,626,097
+  fetched=2,980,516 ts_updated=2,358,922 rp_updated=2,980,459 skipped=57 errors=14 rate=157190/min max_id=24,109,455
+  fetched=3,000,516 ts_updated=2,358,922 rp_updated=3,000,459 skipped=57 errors=14 rate=152090/min max_id=25,006,555
+  fetched=3,020,516 ts_updated=2,358,922 rp_updated=3,020,459 skipped=57 errors=14 rate=146853/min max_id=25,817,820
+  fetched=3,040,516 ts_updated=2,358,922 rp_updated=3,040,459 skipped=57 errors=14 rate=142205/min max_id=26,138,076
+  fetched=3,060,516 ts_updated=2,358,922 rp_updated=3,060,459 skipped=57 errors=14 rate=137995/min max_id=26,225,417
+  fetched=3,080,516 ts_updated=2,358,922 rp_updated=3,080,459 skipped=57 errors=14 rate=134269/min max_id=26,395,086
+  fetched=3,100,516 ts_updated=2,358,922 rp_updated=3,100,459 skipped=57 errors=14 rate=130726/min max_id=26,512,585
+  fetched=3,120,516 ts_updated=2,358,922 rp_updated=3,120,459 skipped=57 errors=14 rate=127419/min max_id=26,619,479
+  fetched=3,140,516 ts_updated=2,358,922 rp_updated=3,140,459 skipped=57 errors=14 rate=124200/min max_id=26,677,805
+  fetched=3,160,516 ts_updated=2,358,922 rp_updated=3,160,459 skipped=57 errors=14 rate=121155/min max_id=26,882,682
+  fetched=3,180,516 ts_updated=2,358,922 rp_updated=3,180,459 skipped=57 errors=14 rate=118394/min max_id=26,953,370
+  fetched=3,200,516 ts_updated=2,358,922 rp_updated=3,200,459 skipped=57 errors=14 rate=115368/min max_id=27,104,253
+  fetched=3,220,516 ts_updated=2,358,922 rp_updated=3,220,459 skipped=57 errors=14 rate=112763/min max_id=27,170,183
+  fetched=3,240,516 ts_updated=2,358,922 rp_updated=3,240,459 skipped=57 errors=14 rate=110350/min max_id=27,353,764
+  fetched=3,260,516 ts_updated=2,358,922 rp_updated=3,260,459 skipped=57 errors=14 rate=108034/min max_id=27,422,869
+  fetched=3,280,516 ts_updated=2,358,922 rp_updated=3,280,459 skipped=57 errors=14 rate=105666/min max_id=27,642,928
+  fetched=3,300,516 ts_updated=2,358,922 rp_updated=3,300,459 skipped=57 errors=14 rate=103552/min max_id=27,756,083
+  fetched=3,320,516 ts_updated=2,358,922 rp_updated=3,320,459 skipped=57 errors=14 rate=101707/min max_id=27,931,859
+  fetched=3,340,516 ts_updated=2,358,922 rp_updated=3,340,459 skipped=57 errors=14 rate=100070/min max_id=28,011,338
+  fetched=3,360,516 ts_updated=2,358,922 rp_updated=3,360,459 skipped=57 errors=14 rate=98404/min max_id=28,250,074
+  fetched=3,380,516 ts_updated=2,358,922 rp_updated=3,380,459 skipped=57 errors=14 rate=96718/min max_id=28,379,532
+  fetched=3,400,516 ts_updated=2,358,922 rp_updated=3,400,459 skipped=57 errors=14 rate=95277/min max_id=28,455,577
+  fetched=3,420,516 ts_updated=2,358,922 rp_updated=3,420,459 skipped=57 errors=14 rate=93810/min max_id=28,605,114
+  fetched=3,440,516 ts_updated=2,358,922 rp_updated=3,440,459 skipped=57 errors=14 rate=92405/min max_id=28,687,943
+Traceback (most recent call last):
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 388, in <module>
+    main()
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 375, in main
+    cp = run_phase_null_rp(cp)
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 324, in run_phase_null_rp
+    rows = fetch_page_null_rp(cp["max_processed_record_id"], FETCH_BATCH)
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 189, in fetch_page_null_rp
+    raise RuntimeError(f"Fetch failed {r.status_code}: {r.text[:300]}")
+RuntimeError: Fetch failed 500: {"code":"57014","details":null,"hint":null,"message":"canceling statement due to statement timeout"}
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 3 — Timestamp & reply_position reparse
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+
+[Phase null_rp] Streaming rows with null reply_position...
+Traceback (most recent call last):
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 388, in <module>
+    main()
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 375, in main
+    cp = run_phase_null_rp(cp)
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 324, in run_phase_null_rp
+    rows = fetch_page_null_rp(cp["max_processed_record_id"], FETCH_BATCH)
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/phase3_reparse.py", line 189, in fetch_page_null_rp
+    raise RuntimeError(f"Fetch failed {r.status_code}: {r.text[:300]}")
+RuntimeError: Fetch failed 500: {"code":"57014","details":null,"hint":null,"message":"canceling statement due to statement timeout"}

@@ -1,0 +1,24 @@
+{
+  "total_noise_posts": 28318,
+  "total_clustered_posts": 21682,
+  "noise_rate_pct": 56.6,
+  "check_a": {
+    "sample_size": 100,
+    "category_counts": {
+      "substantive": 71,
+      "one_liner": 26,
+      "unknown": 1,
+      "meta": 2
+    },
+    "verdict": "Of 100 random noise posts: 26 one-liners, 71 substantive, 2 meta. SIGNIFICANT SIGNAL LOSS \u2014 many substantive posts in noise. Method is losing content."
+  },
+  "check_b": {
+    "noise_in_clustered_thread": 26551,
+    "noise_in_unclustered_thread": 1767,
+    "noise_no_thread": 0,
+    "pct_noise_in_clustered_thread": 93.8,
+    "distinct_noise_thread_ids": 3036,
+    "distinct_clustered_thread_ids": 2633,
+    "verdict": "93.8% of noise posts (26,551) share a thread_id with \u22651 clustered post. HIGH OVERLAP \u2014 noise posts are diffuse replies inside coherent threads. Thread-level embedding is likely to improve coverage and reduce effective noise rate."
+  }
+}

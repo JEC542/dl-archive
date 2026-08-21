@@ -1,0 +1,101 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Joey Luft / I like blue pull
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+Streaming from record_id 28,236,857 (1,450,000 rows done)
+  1,500,000 rows | hits: 225 total (attr=0 body=225)
+[heartbeat] 15:20:07 rows=1500000 rpm=inf retries=0 eta~0min
+  1,550,000 rows | hits: 237 total (attr=0 body=237)
+[heartbeat] 15:22:03 rows=1550000 rpm=25781 retries=0 eta~76min
+  1,600,000 rows | hits: 250 total (attr=0 body=250)
+[heartbeat] 15:24:06 rows=1600000 rpm=25028 retries=0 eta~76min
+  1,650,000 rows | hits: 256 total (attr=0 body=256)
+[heartbeat] 15:26:07 rows=1650000 rpm=24583 retries=0 eta~75min
+  1,700,000 rows | hits: 262 total (attr=0 body=262)
+[heartbeat] 15:28:06 rows=1700000 rpm=25029 retries=0 eta~72min
+  1,750,000 rows | hits: 265 total (attr=0 body=265)
+[heartbeat] 15:30:06 rows=1750000 rpm=25064 retries=0 eta~70min
+  1,800,000 rows | hits: 273 total (attr=0 body=273)
+[heartbeat] 15:32:05 rows=1800000 rpm=25147 retries=0 eta~68min
+  1,850,000 rows | hits: 278 total (attr=0 body=278)
+[heartbeat] 15:34:08 rows=1850000 rpm=24832 retries=0 eta~66min
+  1,900,000 rows | hits: 288 total (attr=0 body=288)
+[heartbeat] 15:36:01 rows=1900000 rpm=25412 retries=0 eta~63min
+  1,950,000 rows | hits: 295 total (attr=0 body=295)
+[heartbeat] 15:38:01 rows=1950000 rpm=25741 retries=0 eta~60min
+  2,000,000 rows | hits: 310 total (attr=0 body=310)
+[heartbeat] 15:39:55 rows=2000000 rpm=25646 retries=0 eta~58min
+  2,050,000 rows | hits: 336 total (attr=0 body=336)
+[heartbeat] 15:41:44 rows=2050000 rpm=26887 retries=0 eta~54min
+  2,100,000 rows | hits: 341 total (attr=0 body=341)
+[heartbeat] 15:43:43 rows=2100000 rpm=26307 retries=0 eta~53min
+  2,150,000 rows | hits: 347 total (attr=0 body=347)
+[heartbeat] 15:45:39 rows=2150000 rpm=25594 retries=0 eta~53min
+  2,200,000 rows | hits: 353 total (attr=0 body=353)
+[heartbeat] 15:47:40 rows=2200000 rpm=25246 retries=0 eta~51min
+  2,250,000 rows | hits: 360 total (attr=0 body=360)
+[heartbeat] 15:49:45 rows=2250000 rpm=24387 retries=0 eta~51min
+  2,300,000 rows | hits: 367 total (attr=0 body=367)
+[heartbeat] 15:51:37 rows=2300000 rpm=25328 retries=0 eta~47min
+  2,350,000 rows | hits: 374 total (attr=0 body=374)
+[heartbeat] 15:53:32 rows=2350000 rpm=26373 retries=0 eta~44min
+  2,400,000 rows | hits: 382 total (attr=0 body=382)
+[heartbeat] 15:55:36 rows=2400000 rpm=25175 retries=0 eta~44min
+  2,450,000 rows | hits: 388 total (attr=0 body=388)
+[heartbeat] 15:57:37 rows=2450000 rpm=24540 retries=0 eta~43min
+  2,500,000 rows | hits: 392 total (attr=0 body=392)
+[heartbeat] 15:59:28 rows=2500000 rpm=25804 retries=0 eta~39min
+  2,550,000 rows | hits: 395 total (attr=0 body=395)
+[heartbeat] 16:01:19 rows=2550000 rpm=26995 retries=0 eta~35min
+  2,600,000 rows | hits: 406 total (attr=0 body=406)
+[heartbeat] 16:03:10 rows=2600000 rpm=27032 retries=0 eta~33min
+  2,650,000 rows | hits: 413 total (attr=0 body=413)
+[heartbeat] 16:05:05 rows=2650000 rpm=26520 retries=0 eta~32min
+  2,700,000 rows | hits: 421 total (attr=0 body=421)
+[heartbeat] 16:06:57 rows=2700000 rpm=26472 retries=0 eta~30min
+  2,750,000 rows | hits: 433 total (attr=0 body=433)
+[heartbeat] 16:08:59 rows=2750000 rpm=25624 retries=0 eta~29min
+  2,800,000 rows | hits: 440 total (attr=0 body=440)
+[heartbeat] 16:10:54 rows=2800000 rpm=25270 retries=0 eta~28min
+  2,850,000 rows | hits: 449 total (attr=0 body=449)
+[heartbeat] 16:12:44 rows=2850000 rpm=26772 retries=0 eta~24min
+  2,900,000 rows | hits: 458 total (attr=0 body=458)
+[heartbeat] 16:14:32 rows=2900000 rpm=27577 retries=0 eta~22min
+  2,950,000 rows | hits: 462 total (attr=0 body=462)
+[heartbeat] 16:16:28 rows=2950000 rpm=26720 retries=0 eta~21min
+  3,000,000 rows | hits: 466 total (attr=0 body=466)
+[heartbeat] 16:18:30 rows=3000000 rpm=25215 retries=0 eta~20min
+  3,050,000 rows | hits: 475 total (attr=0 body=475)
+[heartbeat] 16:20:33 rows=3050000 rpm=24510 retries=0 eta~18min
+  3,100,000 rows | hits: 486 total (attr=0 body=486)
+[heartbeat] 16:22:28 rows=3100000 rpm=25159 retries=0 eta~16min
+  3,150,000 rows | hits: 494 total (attr=0 body=494)
+[heartbeat] 16:24:26 rows=3150000 rpm=25729 retries=0 eta~14min
+  3,200,000 rows | hits: 508 total (attr=0 body=508)
+[heartbeat] 16:26:16 rows=3200000 rpm=26364 retries=0 eta~11min
+  3,250,000 rows | hits: 519 total (attr=0 body=519)
+[heartbeat] 16:28:08 rows=3250000 rpm=27076 retries=0 eta~9min
+  3,300,000 rows | hits: 524 total (attr=0 body=524)
+[heartbeat] 16:30:04 rows=3300000 rpm=26356 retries=0 eta~8min
+  3,350,000 rows | hits: 537 total (attr=0 body=537)
+[heartbeat] 16:31:56 rows=3350000 rpm=26226 retries=0 eta~6min
+  3,400,000 rows | hits: 583 total (attr=0 body=583)
+[heartbeat] 16:33:49 rows=3400000 rpm=26581 retries=0 eta~4min
+  3,450,000 rows | hits: 595 total (attr=0 body=595)
+[heartbeat] 16:35:49 rows=3450000 rpm=25854 retries=0 eta~2min
+
+Stream complete: 3,485,711 rows, 619 hits.
+Results → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_blue_pull.json (619 hits)
+Report → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_blue_pull_report.md
+Loaded i_like_blue: 619 record_ids into reading queue.
+
+=== SUMMARY ===
+  i_like_blue          body             183
+  joey_cluster         body              70
+  joey_luft            body              53
+  luft                 body             313
+
+  Garland cross-ref: 316
+  Noise-flagged:     16
+
+Done. i_like_blue loaded. Joshua reads.

@@ -1,0 +1,61 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 2 — Embedding
+Sample loaded: 50,000 posts
+Already embedded: 0
+To embed: 50,000
+  1,000/50,000 embedded | 48,377 tokens | $0.0010 | 1551/min
+  2,000/50,000 embedded | 96,604 tokens | $0.0019 | 1558/min
+  3,000/50,000 embedded | 143,554 tokens | $0.0029 | 1528/min
+  4,000/50,000 embedded | 195,665 tokens | $0.0039 | 1585/min
+  5,000/50,000 embedded | 249,840 tokens | $0.0050 | 1603/min
+  6,000/50,000 embedded | 302,761 tokens | $0.0061 | 1626/min
+  7,000/50,000 embedded | 352,148 tokens | $0.0070 | 1661/min
+  8,000/50,000 embedded | 402,667 tokens | $0.0081 | 1686/min
+  9,000/50,000 embedded | 454,106 tokens | $0.0091 | 1696/min
+  10,000/50,000 embedded | 501,579 tokens | $0.0100 | 1717/min
+  11,000/50,000 embedded | 550,781 tokens | $0.0110 | 1731/min
+  12,000/50,000 embedded | 598,843 tokens | $0.0120 | 1731/min
+  13,000/50,000 embedded | 648,035 tokens | $0.0130 | 1747/min
+  14,000/50,000 embedded | 697,377 tokens | $0.0139 | 1761/min
+  15,000/50,000 embedded | 750,640 tokens | $0.0150 | 1778/min
+  16,000/50,000 embedded | 800,626 tokens | $0.0160 | 1796/min
+  17,000/50,000 embedded | 850,615 tokens | $0.0170 | 1796/min
+  18,000/50,000 embedded | 904,178 tokens | $0.0181 | 1812/min
+  19,000/50,000 embedded | 954,810 tokens | $0.0191 | 1827/min
+  20,000/50,000 embedded | 1,007,968 tokens | $0.0202 | 1836/min
+  21,000/50,000 embedded | 1,061,191 tokens | $0.0212 | 1846/min
+  22,000/50,000 embedded | 1,115,943 tokens | $0.0223 | 1850/min
+  23,000/50,000 embedded | 1,170,951 tokens | $0.0234 | 1864/min
+  24,000/50,000 embedded | 1,218,029 tokens | $0.0244 | 1875/min
+  25,000/50,000 embedded | 1,271,459 tokens | $0.0254 | 1882/min
+  26,000/50,000 embedded | 1,324,551 tokens | $0.0265 | 1887/min
+  27,000/50,000 embedded | 1,380,391 tokens | $0.0276 | 1894/min
+  28,000/50,000 embedded | 1,430,060 tokens | $0.0286 | 1899/min
+  29,000/50,000 embedded | 1,485,119 tokens | $0.0297 | 1901/min
+  30,000/50,000 embedded | 1,534,765 tokens | $0.0307 | 1909/min
+  31,000/50,000 embedded | 1,581,458 tokens | $0.0316 | 1911/min
+  32,000/50,000 embedded | 1,636,339 tokens | $0.0327 | 1909/min
+  33,000/50,000 embedded | 1,683,907 tokens | $0.0337 | 1905/min
+  34,000/50,000 embedded | 1,741,272 tokens | $0.0348 | 1907/min
+  35,000/50,000 embedded | 1,791,440 tokens | $0.0358 | 1910/min
+  36,000/50,000 embedded | 1,844,781 tokens | $0.0369 | 1909/min
+  37,000/50,000 embedded | 1,895,349 tokens | $0.0379 | 1910/min
+  38,000/50,000 embedded | 1,945,135 tokens | $0.0389 | 1915/min
+  39,000/50,000 embedded | 1,995,336 tokens | $0.0399 | 1920/min
+  40,000/50,000 embedded | 2,046,733 tokens | $0.0409 | 1922/min
+  41,000/50,000 embedded | 2,096,568 tokens | $0.0419 | 1922/min
+  42,000/50,000 embedded | 2,144,660 tokens | $0.0429 | 1910/min
+  43,000/50,000 embedded | 2,193,702 tokens | $0.0439 | 1911/min
+  44,000/50,000 embedded | 2,241,576 tokens | $0.0448 | 1911/min
+  45,000/50,000 embedded | 2,289,491 tokens | $0.0458 | 1910/min
+  46,000/50,000 embedded | 2,344,731 tokens | $0.0469 | 1910/min
+  47,000/50,000 embedded | 2,398,099 tokens | $0.0480 | 1909/min
+  48,000/50,000 embedded | 2,453,959 tokens | $0.0491 | 1912/min
+  49,000/50,000 embedded | 2,503,636 tokens | $0.0501 | 1909/min
+  50,000/50,000 embedded | 2,557,340 tokens | $0.0511 | 1905/min
+
+Done. 50,000 posts embedded.
+Total tokens: 2,557,340
+Total cost: $0.0511
+Elapsed: 26.2min

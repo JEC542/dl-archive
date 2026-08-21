@@ -1,0 +1,40 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 2.5 — Thread-level embedding test
+Loading sample...
+  Total unique thread_ids in sample: 3,331
+  Threads with ≥3 posts in sample: 2,455
+  Selected 2,000 threads for embedding
+  Thread texts built: 2,000
+
+Embedding threads...
+  50/2000 threads | 22,112 tokens | $0.0004
+  550/2000 threads | 243,807 tokens | $0.0049
+  1050/2000 threads | 453,371 tokens | $0.0091
+  1550/2000 threads | 667,011 tokens | $0.0133
+
+Embedding done: 2000 threads, 860,058 tokens, $0.0172, 0.7min
+Matrix shape: (2000, 1536)
+
+UMAP 5D reduction...
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+UMAP 2D reduction...
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+HDBSCAN clustering...
+
+Thread-level clustering results:
+  Total threads: 2000
+  Clusters found: 29
+  Noise: 601 (30.0%)
+  Clustered: 1399 (70.0%)
+  Top 10 cluster sizes: [192, 126, 83, 73, 68, 59, 56, 54, 44, 44]
+
+── Comparison ──
+  Post-level: 56.6% noise, 166 clusters (50k posts)
+  Thread-level: 30.0% noise, 29 clusters (2000 threads)
+  Thread-level embedding REDUCES noise significantly — thread is the better unit.
+
+Saved: /Users/jcohen217@cable.comcast.com/datalounge-archive/output/thread_clusters.jsonl
+Saved: /Users/jcohen217@cable.comcast.com/datalounge-archive/output/thread_summary.json

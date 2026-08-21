@@ -1,0 +1,711 @@
+{
+  "sample_size": 100,
+  "category_counts": {
+    "substantive": 71,
+    "one_liner": 26,
+    "unknown": 1,
+    "meta": 2
+  },
+  "annotated_posts": [
+    {
+      "record_id": 3924507,
+      "year": 2009,
+      "body": "Corporate cube farm, r309. These people are all over.",
+      "category": "substantive",
+      "reason": "Comment about corporate culture."
+    },
+    {
+      "record_id": 5423801,
+      "year": 2010,
+      "body": "I met Joel Crothers with his younger blond boyfriend at a gay party on the upper West Side in 1980.",
+      "category": "substantive",
+      "reason": "Personal anecdote about meeting a celebrity."
+    },
+    {
+      "record_id": 5780760,
+      "year": 2010,
+      "body": "Gee, I wonder why not?",
+      "category": "one_liner",
+      "reason": "Short, rhetorical question."
+    },
+    {
+      "record_id": 6222392,
+      "year": 2011,
+      "body": "r739: [quote]Maybe it's more relaxed in the design oriented fields. Your writing is a little TOO relaxed.",
+      "category": "substantive",
+      "reason": "Discussion about writing style."
+    },
+    {
+      "record_id": 6502372,
+      "year": 2008,
+      "body": "Doesn't he like Kayser (or is it Keyser?) live in L.A. Kayser's divorced and ran a dance school with his ex. How Patrick Swayze!",
+      "category": "substantive",
+      "reason": "Comment about a public figure's personal life."
+    },
+    {
+      "record_id": 6514098,
+      "year": 2011,
+      "body": "Excuse me, 200 years old and never married. What do you think?",
+      "category": "one_liner",
+      "reason": "Rhetorical question."
+    },
+    {
+      "record_id": 6521411,
+      "year": 2011,
+      "body": "C'mon DL. Help feed the animals.",
+      "category": "one_liner",
+      "reason": "Brief request for help."
+    },
+    {
+      "record_id": 7013901,
+      "year": 2008,
+      "body": "Richard Meier's got to be hiding something. Otherwise, there doesn't seem to be a reason why he would have to lock his son in a psychiatric hospital, only because he has jewish contacts at the Mt. Sinai hospital. It looks like he has many things to hide, not just that he's gay.",
+      "category": "substantive",
+      "reason": "Speculation about a public figure's actions."
+    },
+    {
+      "record_id": 7024781,
+      "year": 2008,
+      "body": "the point is that is no-one expects that priests would be either gay or pedophile",
+      "category": "substantive",
+      "reason": "Comment on societal expectations of priests."
+    },
+    {
+      "record_id": 8816992,
+      "year": 2010,
+      "body": "[quote]The stories..... is legendary. Is they, ?",
+      "category": "one_liner",
+      "reason": "Fragmented quote."
+    },
+    {
+      "record_id": 8823091,
+      "year": 2010,
+      "body": "I saw Beemer at Gym Bar in NYC a while back between his Days and B&B; stints. Of course that doesn't mean anything. He could've been hanging with some gay friends. I have gay friends who bring their straight buddies there because it's a sports bar, which I guess makes being in a gay bar less intimid",
+      "category": "substantive",
+      "reason": "Anecdote about seeing a celebrity."
+    },
+    {
+      "record_id": 8889540,
+      "year": 2012,
+      "body": "And then there's the vomit-scat hybrid where the scat is coprophagously ingested and then puked up (must often happen naturally without any effort), and then THAT is eaten by the partner. They call it the ultimate communion.",
+      "category": "substantive",
+      "reason": "Graphic description of a sexual act."
+    },
+    {
+      "record_id": 9195470,
+      "year": 2012,
+      "body": "There was a blind item to that effect. People were guessing that it was Jennifer and Jesse who broke up because of a guy.",
+      "category": "substantive",
+      "reason": "Reference to a blind item about a celebrity."
+    },
+    {
+      "record_id": 9198033,
+      "year": 2012,
+      "body": "Nicholas Sparks owns this thread.",
+      "category": "one_liner",
+      "reason": "Comment about a thread."
+    },
+    {
+      "record_id": 9212656,
+      "year": 2012,
+      "body": "Is that all there is?",
+      "category": "one_liner",
+      "reason": "Rhetorical question."
+    },
+    {
+      "record_id": 9708800,
+      "year": 2012,
+      "body": "But didn't Seiber gain a lot of weight too? Both Kudisch and Chris used to be the hot studs of Broadway.",
+      "category": "substantive",
+      "reason": "Discussion about actors' appearances."
+    },
+    {
+      "record_id": 9715764,
+      "year": 2010,
+      "body": "Wasn't this the film where people on set were making fun of JT's acting.",
+      "category": "substantive",
+      "reason": "Comment about a film's production."
+    },
+    {
+      "record_id": 9718029,
+      "year": 2012,
+      "body": ", and guess who had been the former head of the CIA before he became VP?",
+      "category": "one_liner",
+      "reason": "Incomplete thought."
+    },
+    {
+      "record_id": 10121318,
+      "year": 2011,
+      "body": "I LOVE YOU . I think the Ms. Seboka story was one of Bonnie's first.",
+      "category": "one_liner",
+      "reason": "Expression of love."
+    },
+    {
+      "record_id": 10144981,
+      "year": 2013,
+      "body": "\"Re-design! Re-design! Re-design!\"",
+      "category": "one_liner",
+      "reason": "Repetitive phrase."
+    },
+    {
+      "record_id": 10566446,
+      "year": 2013,
+      "body": "He and Minka had very publicly announced that they would be getting married after the *last* baseball season ended in 2010, and yet there's still no wedding. I've heard he *is* gay, but very much on the DL...",
+      "category": "substantive",
+      "reason": "Speculation about a celebrity's sexuality."
+    },
+    {
+      "record_id": 11047919,
+      "year": 2011,
+      "body": "Not defending idiocy r11, but there will be people old enough to vote next year who were, in fact, not yet born when Clinton was elected.",
+      "category": "substantive",
+      "reason": "Comment on generational differences."
+    },
+    {
+      "record_id": 11054743,
+      "year": 2011,
+      "body": "He's such a fuckin' rat face who would care? Of course he's not gay. He just wears low waisted jeans, high heels and carries a poodle because he likes to.",
+      "category": "substantive",
+      "reason": "Opinion about a public figure's appearance."
+    },
+    {
+      "record_id": 11071611,
+      "year": 2011,
+      "body": "A friend recommended I read Atlas Shrugged. First, I want the time I wasted reading that dreck back! And that link with the debunk, he's just as bad. His \"Look at Europe\" quip is enough to convince me of that. You see, what happened in Europe is the banks fault. And why does Germany have a shining e",
+      "category": "substantive",
+      "reason": "Critique of a political figure's statements."
+    },
+    {
+      "record_id": 11488982,
+      "year": 2012,
+      "body": "Well, it was only the first week of previews ;)",
+      "category": "one_liner",
+      "reason": "Comment about a theater event."
+    },
+    {
+      "record_id": 11499151,
+      "year": 2012,
+      "body": ", why is it that guys named Marty are always edgy and twitchy?",
+      "category": "one_liner",
+      "reason": "Rhetorical question."
+    },
+    {
+      "record_id": 11955979,
+      "year": 2012,
+      "body": "Pharr Library Atlanta GA",
+      "category": "one_liner",
+      "reason": "Location mention."
+    },
+    {
+      "record_id": 11961866,
+      "year": 2012,
+      "body": "Wow, what a bitter fat whore.",
+      "category": "substantive",
+      "reason": "Insult directed at someone."
+    },
+    {
+      "record_id": 11962120,
+      "year": 2012,
+      "body": "Way to avoid the important issues, guys.",
+      "category": "substantive",
+      "reason": "Comment on forum discussions."
+    },
+    {
+      "record_id": 11964439,
+      "year": 2014,
+      "body": "A 62 year old guy is too old for her. Time to go younger.",
+      "category": "substantive",
+      "reason": "Opinion about age differences in relationships."
+    },
+    {
+      "record_id": 12398105,
+      "year": 2014,
+      "body": "Uhh she has a contract with Neutrogena, she is the star of the beauty and the beast remake on the cw - how much more do you want her to have?",
+      "category": "substantive",
+      "reason": "Information about a celebrity's contract."
+    },
+    {
+      "record_id": 12421347,
+      "year": 2013,
+      "body": "No stairs were mentioned, were they? Did I miss the stairs debacle?",
+      "category": "one_liner",
+      "reason": "Question about missing information."
+    },
+    {
+      "record_id": 12873850,
+      "year": 2013,
+      "body": ", how do you know him?",
+      "category": "one_liner",
+      "reason": "Question about a person."
+    },
+    {
+      "record_id": 13355970,
+      "year": 2013,
+      "body": "Obama pushed that unpopular legislation through even though he knew he was blatantly lying. He lied about Bengazi. He is a liar. Sorry to dissilusion any of you hopey/changey folks who worshipped him like a Greek god. He is just as corrupt as Bush was.",
+      "category": "substantive",
+      "reason": "Critique of a political figure."
+    },
+    {
+      "record_id": 13788289,
+      "year": 2015,
+      "body": "Is that the pic of Taylor Hanson people here are always taking about?",
+      "category": "one_liner",
+      "reason": "Question about a picture."
+    },
+    {
+      "record_id": 13790304,
+      "year": 2015,
+      "body": "One person and one person only. I was in Air Force ROTC in college and our cadet wing commander came out his senior year (I was a sophomore). Since Don't Ask Don't Tell was still in effect when it happened (early 2000s), he had to pay back all the money the Air Force had given him for school. The gu",
+      "category": "substantive",
+      "reason": "Anecdote about a personal experience."
+    },
+    {
+      "record_id": 14264869,
+      "year": 2015,
+      "body": "That was your lame excuse for bumping the thread, r242? It wasn't even funny.",
+      "category": "one_liner",
+      "reason": "Comment about thread bumping."
+    },
+    {
+      "record_id": 14714760,
+      "year": 2014,
+      "body": "Since Mary Anderson &amp; Alicia Rhett both passed away in the last year or so, Olivia deHavilland is the only actress still alive who played an adult role in the 1939 classic. The film premiered in Atlanta 75 years ago tonight. Was a tremendous event at the time. Tickets to attend the premiere were",
+      "category": "substantive",
+      "reason": "Historical reference to a film premiere."
+    },
+    {
+      "record_id": 14714807,
+      "year": 2014,
+      "body": "The only bad thing about Lee posting Zimmerman's address was that it wasn't the right address. There's no defending Zimmerman, Kelt, and if that's your thing then, yeah, you are a racist.",
+      "category": "substantive",
+      "reason": "Comment about a public figure's actions."
+    },
+    {
+      "record_id": 15165731,
+      "year": 2015,
+      "body": "I think if Rosario Dawson demanded I strip, I'd bloody well strip. I might be gay, but damnit, I love that woman.",
+      "category": "substantive",
+      "reason": "Expression of attraction."
+    },
+    {
+      "record_id": 16065438,
+      "year": 2015,
+      "body": "Six Degrees of Kevin Bacon who starred in Footloose which went to Broadway. Chris Penn, two-time Oscar winner Sean Penn's brother, was in it. I forgot the original question.",
+      "category": "substantive",
+      "reason": "Connection between actors and films."
+    },
+    {
+      "record_id": 16084951,
+      "year": 2015,
+      "body": "How dare he unfriend you after you told him you don't want to be friends right now?! He's a monster!",
+      "category": "substantive",
+      "reason": "Comment about social media behavior."
+    },
+    {
+      "record_id": 16524306,
+      "year": 2016,
+      "body": "\"The nominations for Big Documentary Short are... no, wait\". I assumed it was connected to that as in \"The Big Short Sell\" but it still seems designed to keep people out of the theatre, as Pauline Kael once said about the ad campaign for \"The Sterile Cuckoo\" with Liza on the poster and the words \"Hu",
+      "category": "substantive",
+      "reason": "Opinion about a celebrity's impact."
+    },
+    {
+      "record_id": 16532362,
+      "year": 2016,
+      "body": "Jennifer Aniston ruins everything she's in for me. Maybe the movie would have worked better if they'd cast someone else.",
+      "category": "unknown",
+      "reason": ""
+    },
+    {
+      "record_id": 16532723,
+      "year": 2016,
+      "body": "glad you are back, though. so, biggest disappointment? who? oh, come on.",
+      "category": "one_liner",
+      "reason": "Question about disappointment."
+    },
+    {
+      "record_id": 17441735,
+      "year": 2016,
+      "body": ", I forgot to ask... please spill the dirt you alluded to about the Grey's ladies.",
+      "category": "one_liner",
+      "reason": "Request for gossip."
+    },
+    {
+      "record_id": 18815644,
+      "year": 2017,
+      "body": "His nose looks like a pig snout.",
+      "category": "substantive",
+      "reason": "Comment about someone's appearance."
+    },
+    {
+      "record_id": 18827375,
+      "year": 2017,
+      "body": "\u201cHe would use words like \u2018hook me up\u2019. That means get me something. An erection was \u2018lights.\u2019\u201cLights was an erection. Go ahead.\u201d\u201cCum was \u2018duck butter.'\u201d EWW",
+      "category": "substantive",
+      "reason": "Discussion about sexual terminology."
+    },
+    {
+      "record_id": 18832804,
+      "year": 2017,
+      "body": "Yes. Charming had a meta entertainment value - what they were trying to get us to swallow onscreen versus what RSJ was swallowing... eh... onscreen.",
+      "category": "substantive",
+      "reason": "Comment on entertainment value."
+    },
+    {
+      "record_id": 19277456,
+      "year": 2017,
+      "body": "Jim Cavaziel and his wife",
+      "category": "one_liner",
+      "reason": "Mention of a celebrity."
+    },
+    {
+      "record_id": 19277544,
+      "year": 2017,
+      "body": "Oh, my dears, my dears. Can you NOT hear the \"click-click-clicking\" sound that Kate and I hear?",
+      "category": "one_liner",
+      "reason": "Rhetorical question."
+    },
+    {
+      "record_id": 19727928,
+      "year": 2017,
+      "body": "Oh God I want to. Talented, smart, and dreamy looking. \ud83d\ude1c",
+      "category": "substantive",
+      "reason": "Expression of desire."
+    },
+    {
+      "record_id": 20185858,
+      "year": 2017,
+      "body": "Janbot, if that's the \"real\" Janbot, I love you/him. I've been coming here at least five years now, and Janbot lit this place up way back when. Are the arguments insane? Yes! But JanBot always dished it right back and never stopped smiling. I find his stalkers to be completely UN-entertaining, which",
+      "category": "substantive",
+      "reason": "Comment about a forum member."
+    },
+    {
+      "record_id": 20190145,
+      "year": 2018,
+      "body": "but you are talented enough to write a winning script?",
+      "category": "substantive",
+      "reason": "Question about writing ability."
+    },
+    {
+      "record_id": 20675270,
+      "year": 2018,
+      "body": "Does anyone have the original WWE Paige leaks? Looking for the pics and videos of Brad Maddox. I downloaded a Paige file but the solo videos and pics of Maddox jerking odd aren't there.",
+      "category": "substantive",
+      "reason": "Request for explicit content."
+    },
+    {
+      "record_id": 21103632,
+      "year": 2018,
+      "body": "[quote] He looks really unmasculine with pretty features. Maybe it explains why he did not have a bigger career, besides it will be tough for casting directors to cast him in a movie. This indicts the commercial American film industry more than Macchio\u2019s face. Perhaps Ralph would have fared better i",
+      "category": "substantive",
+      "reason": "Comment about casting in film."
+    },
+    {
+      "record_id": 21105895,
+      "year": 2018,
+      "body": "I've been waiting patiently to do it, r348. I thought for chrissakes could we use it now! Anyhoo, Miss Olivia is there to promote Lady in a Cage. Lady in a Cage!!!",
+      "category": "substantive",
+      "reason": "Comment about a film promotion."
+    },
+    {
+      "record_id": 21112732,
+      "year": 2018,
+      "body": "The only mosterous r24, is that Frankencunt wound you\u2019re dilating.",
+      "category": "substantive",
+      "reason": "Comment about a character."
+    },
+    {
+      "record_id": 21564132,
+      "year": 2018,
+      "body": "Just watch today\u2019s episode, that Ellie sure is a bitch. Hopefully Sammy and Imran gang rape her before throwing her out of the window",
+      "category": "substantive",
+      "reason": "Comment about a TV episode."
+    },
+    {
+      "record_id": 21574542,
+      "year": 2018,
+      "body": "r87 there was a time where it didn't have it. I remember reading the ingredients. Then I remember that they announced that they were putting it back in. Of course all of this may have been a dream.....................",
+      "category": "meta",
+      "reason": "Comment about thread history."
+    },
+    {
+      "record_id": 21575033,
+      "year": 2018,
+      "body": "This is ridiculous. I really wish Datalounge, and the government, would stop asking questions about my personal life. It\u2019s nobody\u2019s business if... Oh, hold on, this thread isn\u2019t about me? Um, carry on then.",
+      "category": "meta",
+      "reason": "Comment about personal life privacy."
+    },
+    {
+      "record_id": 22019759,
+      "year": 2019,
+      "body": "Yeah, Coke is GREAT when you want to get the rust off something! \ud83d\ude44\ud83d\ude44\ud83d\ude44 Coke gets the rust off nails in less than 5 minutes!",
+      "category": "substantive",
+      "reason": "Comment about Coke's uses."
+    },
+    {
+      "record_id": 22030537,
+      "year": 2019,
+      "body": "I thought he was gorgeous in the 90s. he has had great work done, I'd be happy to have a man that looks like him on my arm at this age.",
+      "category": "substantive",
+      "reason": "Comment about someone's appearance."
+    },
+    {
+      "record_id": 22480346,
+      "year": 2019,
+      "body": "[quote]I think some of you have your tinfoil hats on too tight. Maybe, maybe not. Let's review, shall we? -- Twitter accounts that all went radio silent on Thursday: Fox News (3 accounts), Wikileaks(!), Matt Drudge, Giuliani, National Enquirer(!) -- Stormy Daniels story in the WSJ gets pulled. -- Tr",
+      "category": "substantive",
+      "reason": "Discussion about conspiracy theories."
+    },
+    {
+      "record_id": 22944410,
+      "year": 2019,
+      "body": "Can anyone post interviews for Landon? Does anyone have any information about him?",
+      "category": "one_liner",
+      "reason": "Request for information."
+    },
+    {
+      "record_id": 23392856,
+      "year": 2019,
+      "body": "When literally 80 percent of breakdowns call for \"diverse only\" then yes, it is extremism.",
+      "category": "substantive",
+      "reason": "Comment about casting calls."
+    },
+    {
+      "record_id": 23860969,
+      "year": 2020,
+      "body": "could be part of the agreement. I mean, that weird flamenco gig suddenly incorporated into faoi. So he does this class in return.",
+      "category": "substantive",
+      "reason": "Speculation about an agreement."
+    },
+    {
+      "record_id": 25229909,
+      "year": 2020,
+      "body": "You have to be realistic about certain issues. I was just explaining in another thread how I was bullied in my teens for being a girly boy, and how these days Muslim youth gangs seem to be doing the same thing to random gay people on the street. We can oppose islamist extremist views without being b",
+      "category": "substantive",
+      "reason": "Personal story about bullying."
+    },
+    {
+      "record_id": 25235244,
+      "year": 2019,
+      "body": "I don\u2019t know how I know this (probably Datalounge), but I think George was the youngest child, so Melanie was older than 55. I think the mother\u2019s birthday was Christmas, too, for more weirdness.",
+      "category": "substantive",
+      "reason": "Comment about a celebrity's family."
+    },
+    {
+      "record_id": 26140136,
+      "year": 2020,
+      "body": "Oh I know . But JanBot would have you believe Janet is some cultural force who could put asses in the seats. Of course when you check the facts, JanBot, as usual, fails.",
+      "category": "substantive",
+      "reason": "Comment about a cultural figure."
+    },
+    {
+      "record_id": 26144517,
+      "year": 2020,
+      "body": "[quote]Moscow Mitch will give you more aid, if he gets to take your SS. Allowing recipients to take some of their social security benefits now instead of waiting until retirement is not \"cutting\" benefits.",
+      "category": "substantive",
+      "reason": "Comment about social security."
+    },
+    {
+      "record_id": 27057017,
+      "year": 2020,
+      "body": "I dislike and have NO respect for Jamey Giddens because he dragged every Y&R; EP and writer on his podcast while stating how HE could make Y&R; great. He never got hired for Y&R; - thank GOD!! Jamey wrote his own show (kudos for doing it) but Ambitions was a disaster! It had terrible ratings and los",
+      "category": "substantive",
+      "reason": "Critique of a writer."
+    },
+    {
+      "record_id": 27517650,
+      "year": 2021,
+      "body": "\"For Spiro Agnew, a proudly sensitive man, his son's difficulties are all the more painful because the Vice President has lectured the nation on handling young people and has boasted of his own family life.\" Hardee-Har-Har!!!!",
+      "category": "substantive",
+      "reason": "Comment about a political figure."
+    },
+    {
+      "record_id": 27522665,
+      "year": 2021,
+      "body": "for the record, her dad sort of looked like that when he was young",
+      "category": "substantive",
+      "reason": "Comment about someone's appearance."
+    },
+    {
+      "record_id": 27974477,
+      "year": 2022,
+      "body": "Soft dick is your type?",
+      "category": "one_liner",
+      "reason": "Question about preference."
+    },
+    {
+      "record_id": 27974755,
+      "year": 2021,
+      "body": "Poor little Navy Joan still ain't met Grampa Joe. Them Biden's are sure stuck-up assholes.",
+      "category": "substantive",
+      "reason": "Comment about a political family."
+    },
+    {
+      "record_id": 27976685,
+      "year": 2021,
+      "body": "Twelfth Knight Keep all of the original plot elements, including the cross-dressing. But Toby ends up with Andrew in the end, and Malvolio leaves Illyria to compete on RuPaul's Drag Race.",
+      "category": "substantive",
+      "reason": "Comment about a character in a play."
+    },
+    {
+      "record_id": 28890329,
+      "year": 2022,
+      "body": ", another teen in the Deep South when I saw this. Surprising our little small town theater showed it.",
+      "category": "substantive",
+      "reason": "Comment about a film experience."
+    },
+    {
+      "record_id": 29346181,
+      "year": 2022,
+      "body": "Very supportive of hot, young guys slutting it up. Much better than the androgynous VMA look.",
+      "category": "substantive",
+      "reason": "Comment about fashion."
+    },
+    {
+      "record_id": 29805038,
+      "year": 2023,
+      "body": "[quote]They even invited me to the party they were going to. Sure Jan! Paul McCartney would absolutely invite a stranger, he just met and briefly chatted with in an elevator, to a party he was attending.",
+      "category": "substantive",
+      "reason": "Comment about a celebrity encounter."
+    },
+    {
+      "record_id": 29807510,
+      "year": 2023,
+      "body": "Did you catch their dorm name? Dykstra. I know Lenny, but still.",
+      "category": "one_liner",
+      "reason": "Comment about a dorm name."
+    },
+    {
+      "record_id": 30267163,
+      "year": 2023,
+      "body": "Behind us was a large lot that had a home where a few hippie families lived. When Sharon Tate was murdered not too far from us, rumors started that members of the Manson family were partying up there. Nana and everybody in the neighborhood were understandably on edge, as our property was literally a",
+      "category": "substantive",
+      "reason": "Anecdote about neighborhood history."
+    },
+    {
+      "record_id": 30267580,
+      "year": 2023,
+      "body": "Pamela Ludwig Justine Bateman Krista Errickson",
+      "category": "one_liner",
+      "reason": "List of names."
+    },
+    {
+      "record_id": 30726301,
+      "year": 2023,
+      "body": "Wasn't he in The Ghost and Mrs. Muir? The seductive, married man? Rex Harrison was in that movie. I like both actors. I don't think of George Sanders as a \"poor man's\" anything. If anything, it's the other way around! I didn't know about his tragic death. Strokes are terrible. I can imagine being su",
+      "category": "substantive",
+      "reason": "Comment about actors."
+    },
+    {
+      "record_id": 30729421,
+      "year": 2023,
+      "body": "Monica was a pretty young woman. Beanie is ugly as a dog's ass.",
+      "category": "substantive",
+      "reason": "Comment about someone's appearance."
+    },
+    {
+      "record_id": 30729652,
+      "year": 2023,
+      "body": "I did not say I worked with Dan on SC. It was on something else. I do believe he is very retiring and shy when he's not familiar with the environment. I did say he was bossy which many people here have confirmed. I believe his bossy personality can come across as bitchy and unkind but he is known to",
+      "category": "substantive",
+      "reason": "Comment about a person's personality."
+    },
+    {
+      "record_id": 31182924,
+      "year": 2023,
+      "body": "OK she didn't fail despite her lack of talent and average looks. That's why frauen love her.",
+      "category": "substantive",
+      "reason": "Comment about a celebrity's success."
+    },
+    {
+      "record_id": 31184995,
+      "year": 2023,
+      "body": "Really? You think this is what makes me rationally understand how privileged I am to be an American while living in America??? Fuck off.",
+      "category": "substantive",
+      "reason": "Comment about privilege."
+    },
+    {
+      "record_id": 32095733,
+      "year": 2024,
+      "body": "OMG - are you HIM? ?",
+      "category": "one_liner",
+      "reason": "Rhetorical question."
+    },
+    {
+      "record_id": 32095867,
+      "year": 2024,
+      "body": "\"Do young women really faint that much nowadays?\" Oh, my sides! Men faint, too, brain trust at .",
+      "category": "substantive",
+      "reason": "Comment about fainting."
+    },
+    {
+      "record_id": 32096360,
+      "year": 2024,
+      "body": "Why would Dylan consent to his top recording his dick ride if he didn't want others to see it?",
+      "category": "substantive",
+      "reason": "Question about consent."
+    },
+    {
+      "record_id": 33011300,
+      "year": 2024,
+      "body": "She always has such a sunny disposition! Can\u2019t wait to read her book - Who Hacked Me Tits Off.",
+      "category": "substantive",
+      "reason": "Comment about a book."
+    },
+    {
+      "record_id": 33931904,
+      "year": 2025,
+      "body": "OMFG - it\u2019s heavenly",
+      "category": "one_liner",
+      "reason": "Expression of excitement."
+    },
+    {
+      "record_id": 34386817,
+      "year": 2025,
+      "body": "the ones that piss me off a re the companies who hire from within and the post a job publicly to satisfy some requirement. So the outsiders like me, we do our research, we prepare we go to the interview seriously expecting to be considered, and the HR person already knows they won't hire me because ",
+      "category": "substantive",
+      "reason": "Comment about hiring practices."
+    },
+    {
+      "record_id": 34843953,
+      "year": 2025,
+      "body": ": \"But, she is going to distract any potential suitors.\" Oh, I'm betting she's already busy enough with her \"polycule\". (Or claims she is.)",
+      "category": "substantive",
+      "reason": "Comment about a person's lifestyle."
+    },
+    {
+      "record_id": 34844213,
+      "year": 2025,
+      "body": "When the deplorable speaks, I hit \u201cCancel\u201d.",
+      "category": "substantive",
+      "reason": "Comment about a political figure."
+    },
+    {
+      "record_id": 34844276,
+      "year": 2025,
+      "body": "Look, if I\u2019m supposed to believe Rachel Zegler has skin as white as snow or that Gabriel Byrne and Toni Collette\u2019s son would look like Alex Wolff, I can believe he is Bateman.",
+      "category": "substantive",
+      "reason": "Comment about a casting choice."
+    },
+    {
+      "record_id": 35302829,
+      "year": 2025,
+      "body": "datalounge=DL down low. It was a joke, at least then",
+      "category": "substantive",
+      "reason": "Comment about a person's public image."
+    },
+    {
+      "record_id": 35759317,
+      "year": 2025,
+      "body": "I miss a curated image of a person whose schtick fooled a lot of people once she grew up a little, but it didn't make her more stable, sensible, or careful.",
+      "category": "substantive",
+      "reason": "Comment about a person's growth."
+    },
+    {
+      "record_id": 36226381,
+      "year": 2026,
+      "body": "Colton is such a derp at this game.",
+      "category": "substantive",
+      "reason": "Comment about a person's gameplay."
+    }
+  ]
+}

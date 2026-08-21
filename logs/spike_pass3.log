@@ -1,0 +1,34 @@
+Pass 3b — seeded body sweep (50k sample)
+  Sample loaded: 50,000 posts
+  'Helen Lawson': 18 posts in 16 threads (sample)
+  'Poo Shoes': 8 posts in 6 threads (sample)
+  'Dionne Warwick': 5 posts in 5 threads (sample)
+  'Patsy Ramsey': 5 posts in 3 threads (sample)
+  'Boulder Colorado': 0 hits
+  'Lisha': 6 posts in 4 threads (sample)
+  'Liza Minelli': 1 posts in 1 threads (sample)
+  'Liza Minnelli': 12 posts in 10 threads (sample)
+  'Freeper Madness': 0 hits
+  'Freeper': 37 posts in 19 threads (sample)
+  'Eldergay': 49 posts in 41 threads (sample)
+  'eldergay': 49 posts in 41 threads (sample)
+  'Muriel': 25 posts in 21 threads (sample)
+  'posting as': 3 posts in 2 threads (sample)
+  'Valley of the Dolls': 3 posts in 3 threads (sample)
+  'Neely O'Hara': 1 posts in 1 threads (sample)
+  'Ann-Margret': 10 posts in 8 threads (sample)
+  'Mary!': 36 posts in 32 threads (sample)
+  'Peg': 85 posts in 46 threads (sample)
+  'Helen lawson': 18 posts in 16 threads (sample)
+  'Brought to you by': 0 hits
+  'smell the stink': 0 hits
+  'Smell the Stink': 0 hits
+  'Simon Halls': 8 posts in 6 threads (sample)
+  'Dr Lulu Fong': 0 hits
+  'Naughty Nicole': 0 hits
+  'Ruth Madoff': 0 hits
+
+  Checking 18 handle seeds in body...
+  'Just Curious': 13 body mentions in 11 threads
+
+Saved 21 seeds → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_pass3_body.json

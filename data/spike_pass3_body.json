@@ -1,0 +1,384 @@
+[
+  {
+    "phrase": "Peg",
+    "source": "nyt",
+    "total_posts": 85,
+    "distinct_threads": 46,
+    "first_seen": "2007-09-13T00:00:00+00:00",
+    "last_seen": "2020-05-15T00:00:00+00:00",
+    "sample_ids": [
+      14274013,
+      7834992,
+      25238142,
+      25233188,
+      25234017,
+      11492093,
+      7836327,
+      13819078,
+      10126814,
+      23850847
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Eldergay",
+    "source": "nyt",
+    "total_posts": 49,
+    "distinct_threads": 41,
+    "first_seen": "2011-11-20T00:00:00+00:00",
+    "last_seen": "2021-04-29T00:00:00+00:00",
+    "sample_ids": [
+      30733381,
+      23397185,
+      25682706,
+      24769099,
+      24783955,
+      25684825,
+      20650540,
+      33015243,
+      24308374,
+      12412723
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "eldergay",
+    "source": "nyt",
+    "total_posts": 49,
+    "distinct_threads": 41,
+    "first_seen": "2011-11-20T00:00:00+00:00",
+    "last_seen": "2021-04-29T00:00:00+00:00",
+    "sample_ids": [
+      30733381,
+      23397185,
+      25682706,
+      24769099,
+      24783955,
+      25684825,
+      20650540,
+      33015243,
+      24308374,
+      12412723
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Mary!",
+    "source": "nyt",
+    "total_posts": 36,
+    "distinct_threads": 32,
+    "first_seen": "2008-05-15T00:00:00+00:00",
+    "last_seen": "2021-02-16T00:00:00+00:00",
+    "sample_ids": [
+      26140253,
+      13824925,
+      10580099,
+      30269390,
+      8421720,
+      13313545,
+      30268435,
+      9699908,
+      34385946,
+      35301614
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Muriel",
+    "source": "nyt",
+    "total_posts": 25,
+    "distinct_threads": 21,
+    "first_seen": "2014-08-03T00:00:00+00:00",
+    "last_seen": "2017-09-29T00:00:00+00:00",
+    "sample_ids": [
+      34385324,
+      31188236,
+      33470180,
+      29346834,
+      33470746,
+      14242504,
+      27520593,
+      25229900,
+      19727827,
+      30269642
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Freeper",
+    "source": "nyt",
+    "total_posts": 37,
+    "distinct_threads": 19,
+    "first_seen": "2008-06-13T00:00:00+00:00",
+    "last_seen": "2015-07-22T00:00:00+00:00",
+    "sample_ids": [
+      11070674,
+      11966132,
+      7387629,
+      6582150,
+      7388839,
+      7387625,
+      10136572,
+      6500276,
+      13354951,
+      8277866
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Helen Lawson",
+    "source": "nyt",
+    "total_posts": 18,
+    "distinct_threads": 16,
+    "first_seen": "2008-03-04T00:00:00+00:00",
+    "last_seen": "2020-05-14T00:00:00+00:00",
+    "sample_ids": [
+      22019887,
+      13314116,
+      27521682,
+      18367436,
+      16073135,
+      26140653,
+      18368413,
+      17440735,
+      22029406,
+      35759633
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Helen lawson",
+    "source": "nyt",
+    "total_posts": 18,
+    "distinct_threads": 16,
+    "first_seen": "2008-03-04T00:00:00+00:00",
+    "last_seen": "2020-05-14T00:00:00+00:00",
+    "sample_ids": [
+      22019887,
+      13314116,
+      27521682,
+      18367436,
+      16073135,
+      26140653,
+      18368413,
+      17440735,
+      22029406,
+      35759633
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Just Curious",
+    "source": "pass1_handle",
+    "total_posts": 13,
+    "distinct_threads": 11,
+    "first_seen": "2007-10-10T00:00:00+00:00",
+    "last_seen": "2017-07-16T00:00:00+00:00",
+    "sample_ids": [
+      12873663,
+      19269719,
+      35759509,
+      5527151,
+      8360636,
+      19272810,
+      31640615,
+      32097557,
+      3988391,
+      19272639
+    ],
+    "note": "50k sample only"
+  },
+  {
+    "phrase": "Liza Minnelli",
+    "source": "nyt",
+    "total_posts": 12,
+    "distinct_threads": 10,
+    "first_seen": "2008-02-07T00:00:00+00:00",
+    "last_seen": "2016-05-27T00:00:00+00:00",
+    "sample_ids": [
+      9700149,
+      11483730,
+      16981887,
+      9698184,
+      9695516,
+      21582847,
+      22026720,
+      6010540,
+      34385163,
+      13335432
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Ann-Margret",
+    "source": "nyt",
+    "total_posts": 10,
+    "distinct_threads": 8,
+    "first_seen": "2008-05-26T00:00:00+00:00",
+    "last_seen": "2019-12-27T00:00:00+00:00",
+    "sample_ids": [
+      11968102,
+      28891968,
+      14231404,
+      28431922,
+      36233235,
+      14241430,
+      25237755,
+      6514630,
+      6500515,
+      33933672
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Poo Shoes",
+    "source": "nyt",
+    "total_posts": 8,
+    "distinct_threads": 6,
+    "first_seen": "2016-08-15T00:00:00+00:00",
+    "last_seen": "2016-08-16T00:00:00+00:00",
+    "sample_ids": [
+      17436916,
+      17438247,
+      18357789,
+      25230187,
+      16979724,
+      25229985,
+      34386208,
+      16551177
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Simon Halls",
+    "source": "nyt",
+    "total_posts": 8,
+    "distinct_threads": 6,
+    "first_seen": "2011-02-06T00:00:00+00:00",
+    "last_seen": "2017-10-01T00:00:00+00:00",
+    "sample_ids": [
+      13778234,
+      16539714,
+      30721673,
+      11494182,
+      13778580,
+      10137803,
+      13777861,
+      19737886
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Dionne Warwick",
+    "source": "nyt",
+    "total_posts": 5,
+    "distinct_threads": 5,
+    "first_seen": "2010-02-02T00:00:00+00:00",
+    "last_seen": "2019-03-16T00:00:00+00:00",
+    "sample_ids": [
+      31637831,
+      35302163,
+      23393283,
+      8849176,
+      18368420
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Lisha",
+    "source": "nyt",
+    "total_posts": 6,
+    "distinct_threads": 4,
+    "first_seen": "2010-10-02T00:00:00+00:00",
+    "last_seen": "2021-02-17T00:00:00+00:00",
+    "sample_ids": [
+      17442983,
+      9696113,
+      29805074,
+      17448273,
+      27975343,
+      17437851
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Patsy Ramsey",
+    "source": "nyt",
+    "total_posts": 5,
+    "distinct_threads": 3,
+    "first_seen": "2012-09-14T00:00:00+00:00",
+    "last_seen": "2012-09-14T00:00:00+00:00",
+    "sample_ids": [
+      16083553,
+      16078717,
+      7508018,
+      11946116,
+      16083189
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Valley of the Dolls",
+    "source": "nyt",
+    "total_posts": 3,
+    "distinct_threads": 3,
+    "first_seen": "2015-11-15T00:00:00+00:00",
+    "last_seen": "2015-11-15T00:00:00+00:00",
+    "sample_ids": [
+      29806749,
+      22029406,
+      16063557
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "posting as",
+    "source": "nyt",
+    "total_posts": 3,
+    "distinct_threads": 2,
+    "first_seen": "2009-10-04T00:00:00+00:00",
+    "last_seen": "2009-10-04T00:00:00+00:00",
+    "sample_ids": [
+      8389107,
+      8388963,
+      33470785
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Liza Minelli",
+    "source": "nyt",
+    "total_posts": 1,
+    "distinct_threads": 1,
+    "first_seen": "2008-12-30T00:00:00+00:00",
+    "last_seen": "2008-12-30T00:00:00+00:00",
+    "sample_ids": [
+      7365880
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "Neely O'Hara",
+    "source": "nyt",
+    "total_posts": 1,
+    "distinct_threads": 1,
+    "first_seen": "2017-02-05T00:00:00+00:00",
+    "last_seen": "2017-02-05T00:00:00+00:00",
+    "sample_ids": [
+      18355092
+    ],
+    "note": "50k sample only \u2014 extrapolate to full corpus"
+  },
+  {
+    "phrase": "The Voice of the Night",
+    "source": "pass1_handle",
+    "total_posts": 1,
+    "distinct_threads": 1,
+    "first_seen": null,
+    "last_seen": null,
+    "sample_ids": [
+      5613522
+    ],
+    "note": "50k sample only"
+  }
+]

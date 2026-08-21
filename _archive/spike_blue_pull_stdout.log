@@ -1,0 +1,67 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Joey Luft / I like blue pull
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+Streaming from record_id 0 (0 rows done)
+  50,000 rows | hits: 7 total (attr=0 body=7)
+[heartbeat] 12:33:34 rows=50000 rpm=inf retries=0 eta~0min
+  100,000 rows | hits: 12 total (attr=0 body=12)
+[heartbeat] 12:35:14 rows=100000 rpm=29939 retries=0 eta~114min
+  150,000 rows | hits: 15 total (attr=0 body=15)
+[heartbeat] 12:36:57 rows=150000 rpm=29527 retries=0 eta~113min
+  200,000 rows | hits: 30 total (attr=0 body=30)
+[heartbeat] 12:38:40 rows=200000 rpm=29118 retries=0 eta~113min
+  250,000 rows | hits: 39 total (attr=0 body=39)
+[heartbeat] 12:40:24 rows=250000 rpm=29042 retries=0 eta~112min
+  300,000 rows | hits: 59 total (attr=0 body=59)
+[heartbeat] 12:42:09 rows=300000 rpm=28666 retries=0 eta~112min
+  350,000 rows | hits: 73 total (attr=0 body=73)
+[heartbeat] 12:43:52 rows=350000 rpm=28739 retries=0 eta~110min
+  400,000 rows | hits: 79 total (attr=0 body=79)
+[heartbeat] 12:45:35 rows=400000 rpm=29129 retries=0 eta~106min
+  450,000 rows | hits: 86 total (attr=0 body=86)
+[heartbeat] 12:47:24 rows=450000 rpm=28356 retries=0 eta~108min
+  500,000 rows | hits: 99 total (attr=0 body=99)
+[heartbeat] 12:49:05 rows=500000 rpm=28657 retries=0 eta~105min
+  Fetch error: ('Connection aborted.', OSError(49, "Can't assign requested address")), waiting 15s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.19998091&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 30s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.19998091&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 60s...
+  Fetch error: HTTPSConnectionPool(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Max retries exceeded with url: /rest/v1/dl_raw_posts?select=record_id%2Cthread_id%2Cauthor%2Ccreate_timestamp%2Cbody&record_id=gt.19998091&order=record_id.asc&limit=200 (Caused by NameResolutionError("HTTPSConnection(host='kcyzvdrtjjshcckosjeb.supabase.co', port=443): Failed to resolve 'kcyzvdrtjjshcckosjeb.supabase.co' ([Errno 8] nodename nor servname provided, or not known)")), waiting 120s...
+  550,000 rows | hits: 104 total (attr=0 body=104)
+[heartbeat] 13:24:02 rows=550000 rpm=inf retries=4 eta~0min
+  600,000 rows | hits: 109 total (attr=0 body=109)
+[heartbeat] 13:25:45 rows=600000 rpm=29055 retries=4 eta~100min
+  650,000 rows | hits: 113 total (attr=0 body=113)
+[heartbeat] 13:27:32 rows=650000 rpm=28611 retries=4 eta~100min
+  700,000 rows | hits: 114 total (attr=0 body=114)
+[heartbeat] 13:29:23 rows=700000 rpm=27647 retries=4 eta~101min
+  750,000 rows | hits: 116 total (attr=0 body=116)
+[heartbeat] 13:31:14 rows=750000 rpm=27025 retries=4 eta~102min
+  800,000 rows | hits: 120 total (attr=0 body=120)
+[heartbeat] 13:33:03 rows=800000 rpm=27152 retries=4 eta~99min
+  850,000 rows | hits: 129 total (attr=0 body=129)
+[heartbeat] 13:34:54 rows=850000 rpm=27306 retries=4 eta~97min
+  900,000 rows | hits: 157 total (attr=0 body=157)
+[heartbeat] 13:36:53 rows=900000 rpm=26194 retries=4 eta~99min
+  950,000 rows | hits: 162 total (attr=0 body=162)
+[heartbeat] 13:38:52 rows=950000 rpm=25195 retries=4 eta~101min
+  1,000,000 rows | hits: 172 total (attr=0 body=172)
+[heartbeat] 13:40:50 rows=1000000 rpm=25271 retries=4 eta~99min
+  1,050,000 rows | hits: 174 total (attr=0 body=174)
+[heartbeat] 13:42:49 rows=1050000 rpm=25321 retries=4 eta~97min
+  1,100,000 rows | hits: 178 total (attr=0 body=178)
+[heartbeat] 13:44:47 rows=1100000 rpm=25303 retries=4 eta~95min
+  1,150,000 rows | hits: 182 total (attr=0 body=182)
+[heartbeat] 13:46:45 rows=1150000 rpm=25361 retries=4 eta~93min
+  1,200,000 rows | hits: 187 total (attr=0 body=187)
+[heartbeat] 13:48:44 rows=1200000 rpm=25371 retries=4 eta~91min
+  1,250,000 rows | hits: 197 total (attr=0 body=197)
+[heartbeat] 13:50:43 rows=1250000 rpm=25276 retries=4 eta~89min
+  1,300,000 rows | hits: 203 total (attr=0 body=203)
+[heartbeat] 13:52:43 rows=1300000 rpm=25032 retries=4 eta~88min
+  1,350,000 rows | hits: 210 total (attr=0 body=210)
+[heartbeat] 13:54:42 rows=1350000 rpm=25067 retries=4 eta~86min
+  1,400,000 rows | hits: 221 total (attr=0 body=221)
+[heartbeat] 13:56:38 rows=1400000 rpm=25563 retries=4 eta~82min
+  1,450,000 rows | hits: 224 total (attr=0 body=224)
+[heartbeat] 13:58:35 rows=1450000 rpm=25758 retries=4 eta~80min

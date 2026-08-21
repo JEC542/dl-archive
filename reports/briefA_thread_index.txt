@@ -1,0 +1,634 @@
+BRIEF A — title-search results (OP rows only)
+629 threads, 67,607 posts total
+
+cat            posts  thread_id  first      last        title
+--------------------------------------------------------------------------------------------------------------
+spooky           604  23046964   2019-01-31 2019-05-03  Part 3 - The Paranormal All-Inclusive Thread
+tennis           604  35835050                          The Gays and Tennis, Part 191 - U.S. Open
+tennis           604  35851678                          The Gays and Tennis, Part 192 -- US Open, the Business End
+tennis           603  30080322   2022-01-13 2022-01-16  Novak Djokovic should be deported Part 3
+tennis           603  34276760   2024-04-27 2024-05-17  The Gays and Tennis, Part 166 -- Le Chemin a Paris
+tennis           603  34549144   2024-07-14 2024-08-04  The Gays and Tennis, Part 171 - Wimbledon...and Beyond
+holiday          602  22542097   2018-11-22 2018-11-26  Let's be a Lesbian Thanksgiving
+tennis           602  30066965   2022-01-11 2022-01-13  Novak Djokovic has visa cancelled, told to leave Australia PART 2.
+tennis           601  22534091   2018-11-20 2019-01-05  The Gays and Tennis 32: A. Zverev Looks to the Majors
+holiday          601  22868724   2019-01-07 2019-06-13  Gay YouTube Part 16 - Déjà vu for the New Year
+spooky           601  29326903   2021-09-11 2021-09-21  The 9/11 Jumpers haunt me more than anything this time of year
+holiday          601  29741241   2021-11-19 2021-12-15  I want to be underwhelmed—Holiday edition
+heartstopper     601  31951356   2022-11-05 2022-12-11  Heartstopper
+holiday          601  32056062   2022-11-23 2022-11-29  Chris Watts Will Celebrate Thanksgiving 2022 With a Dinner Behind Bars: Menu Revealed
+heartstopper     601  32095686   2022-11-30 2022-12-05  Heartstopper
+tennis           601  32325761   2023-01-16 2023-01-23  The Gays and Tennis 138 - Australian Open 2023
+tennis           601  33929540   2024-01-26 2024-02-23  The Gays and Tennis Part 162 - The Australian Open Finals
+tennis           601  34115054   2024-03-13 2024-04-01  The Gays and Tennis, Part 164 -- The Sunshine Double
+tennis           601  34395321   2024-06-01 2024-06-13  The Gays and Tennis,  Part 167 --  Here Comes the Rain Again!
+tennis           601  35589912                          The Gays and Tennis, Part 184 Roland-Garros
+heartstopper     600  33238903   2023-07-22 2023-07-25  Heartstopper
+spooky           599  13070159   2013-08-15 2014-12-08  Most eerie/scary true crime murders that haunt you
+heartstopper     594  32014592   2022-11-16 2022-11-29  Heartstopper
+tennis           592  15517192   2015-06-28 2015-07-12  Wimbledon 2015: The DL Thread
+holiday          591  26194970   2020-05-22 2020-06-07  Coronavirus Freakout 41: Death Takes A Holiday
+holiday          590  18536179   2017-03-10 2017-08-01  Call Me By Your Name is opening on Thanksgiving for some reason (part 8)
+tennis           577  33623178   2023-11-02 2023-12-12  The Gays and Tennis Part 159 -- Ou la la and on to Turin!
+tennis           576  35205031   2025-01-21 2025-02-14  The Gays and Tennis, Part 178 -- Down to the wire in Oz
+tennis           573  34742974   2024-09-02 2024-09-09  The Gays and Tennis, Part 174 -- US Open 2nd Week
+tennis           572  32968566   2023-05-22 2023-06-04  The Gays and Tennis Part 148 - On to Roland Garros
+tennis           546  33437377   2023-09-11 2023-10-04  The Gays and Tennis -- Part 156 USO and the Carpet Season
+tennis           544  34513117   2024-07-05 2024-07-14  The Gays and Tennis,  Part 170 -- On to the Wimbledon Finals!
+tennis           541  32560265   2023-03-05 2023-03-19  The Gays and Tennis - Part 141: It's a Medvedev world
+holiday          533  36027520                          Dateline Port Charles: A Quartermaine Thanksgiving
+tennis           524  30047580   2022-01-09 2022-01-21  The Gays and Tennis Part 105: Australian swing and the Djokovic debacle!
+tennis           492  30996597   2022-06-08 2022-06-24  The Gays and Tennis Part 120: Start of the Grass season
+tennis           490  26910117   2020-09-07 2020-09-16  The Gays and Tennis Part 59: USO part III  a slam with no BIG 3 in the QF
+heartstopper     461  31929408   2022-11-02 2022-12-06  ‘Heartstopper’ star Kit Connor says he has been forced to come out as bisexual
+tennis           458  28681200   2021-06-09 2021-06-15  The Gays and Tennis Part 78: deuxième semaine de Roland Garros!
+holiday          446  12296941   2012-12-31 2020-01-05  Happy New Year from me, Bea Benederet
+holiday          441  32159687   2022-12-11 2025-01-07  Happy New Year from me, Bea Benederet, Part 2
+holiday          438  18087871   2016-12-19 2016-12-29  Breaking News : Lorry drives into Christmas market in Berlin, with several people injured, media reports say
+tennis           435  30092645   2022-01-16 2022-02-10  Novak Djokovic should be deported....part 4
+tennis           417  26940098   2020-09-12 2020-09-16  The Gays and Tennis Part 60: end of the USO and onto the clay!
+tennis           406  28660645   2021-06-05 2021-06-09  The Gays and Tennis Part 77: au coeur de Roland Garros!
+tennis           405  29448105   2021-10-03 2021-10-16  The Gays and Tennis: Part 100 fall season
+heartstopper     398  33121599   2023-06-24 2023-06-25  Heartstopper
+holiday          389  32056626   2022-11-23 2022-12-08  DL Fave Tori Spelling Debuts Christmas Card With Army of Children and "Beloved Husband Dean"
+spooky           379  35368447   2025-03-12 2025-03-24  Molly Ringwald now suggesting director John Hughes was predatory and creepy" for casting her in his films
+holiday          377  13391047   2013-11-19 2020-02-18  Best Gay gossip you have heard on Datalounge and why you believe it. - Thanksgiving Holiday Issue
+spooky           373  30112549   2022-01-19 2022-01-29  Television Episodes That Haunt You to This Day
+tennis           366  32682919   2023-03-26 2023-04-04  The Gays and Tennis: Part 143 Miami continued
+tennis           364  29329540   2021-09-12 2021-09-17  The Gays and Tennis Part 99: USO finals
+tennis           356  32648301   2023-03-19 2023-03-29  The Gays and Tennis - Part 142: 2023 Sunshine Double
+tennis           354  34185058   2024-03-31 2024-04-19  The Gays and Tennis, Part 165 -- Le Retour a la Terre Battue
+holiday          352  25212004   2019-12-23 2020-12-07  I just popped over to my neighbour to give his children Christmas cookies.
+holiday          342  27539323   2020-12-09 2021-01-20  RuPaul’s Drag Race Season 13. Happy New Year, bitches!
+holiday          340  29964562   2021-12-27 2022-01-15  Christmas kisses from the Beckhams!
+tennis           340  35685765                          The Gays and Tennis, Part 187  -- Wimby, On To the Bizness End
+spooky           333  19888725   2017-10-25 2017-12-03  Lets post some eery and creepy mysteries that are yet to be solved!!
+tennis           330  35501947                          The Gays and Tennis - Part 182 Clay Continuing Currently
+tennis           325  27129537   2020-10-10 2020-10-13  The Gays and Tennis Part 64: RG men's final and fall tournaments
+tennis           312  29524455   2021-10-16 2021-10-30  The Gays and Tennis: Part 101 - The Sunset Single
+tennis           291  28443860   2021-05-01 2021-05-06  The Gays and Tennis Part 73-Heart of the Clay Season!
+holiday          291  29705596   2021-11-14 2021-11-29  As a single gay man, do you find it difficult to be included in holiday events?
+tennis           288  35608693                          The Gays and Tennis, Part 185 - To Wimbledon
+tennis           286  28905927   2021-07-12 2021-07-17  The Gays and Tennis - Part 87: Hall of Fame Open and Road to "USA Open"
+holiday          282  33629156   2023-11-04 2023-12-01  Datalounge Thanksgiving Lonely Hearts
+holiday          281  31979264   2022-11-10 2022-11-29  Let's Be a Lesbian Thanksgiving
+heartstopper     280  33672546   2023-11-16 2023-11-17  Heartstopper
+holiday          278  36112995                          Dateline Port Charles: Dear Santa, Bring Me A Man This Christmas
+spooky           275  20205021                          Beautifully arranged and produced songs that still haunt you today.
+tennis           273  34970154   2024-11-10 2024-12-03  The Gays and Tennis Part 176 - Is this where we talk about Nitto ATP Finals?
+holiday          272  29730469   2021-11-18 2021-11-26  Harry & Meghan Rejected the Queen’s Christmas ‘Invitation’—Here’s Why They’re ‘Not Coming’
+heartstopper     272  33523955   2023-10-05 2023-10-06  Heartstopper
+heartstopper     267  33126492   2023-06-25 2023-06-26  Heartstopper
+tennis           265  27995674   2021-02-20 2021-02-25  The Gays and Tennis: Part 68 wrapping up the AO and onto the post-AO swing
+tennis           265  34630655   2024-08-04 2024-08-15  The Gays and Tennis Part 172 -- Montreal, Cincinnati  and the US Open
+spooky           264  28836434   2021-07-02 2021-07-17  Sha’Carri Richardson’s Homophobic Past Comes Back to Haunt Her
+holiday          264  31986661   2022-11-11 2022-11-25  Let’s be Thanksgiving
+heartstopper     262  33153476   2023-07-02 2023-07-02  Heartstopper
+holiday          257  29790977   2021-11-27 2021-12-27  What is your favorite Christmas song?
+holiday          256  24996052   2019-11-14 2021-02-23  Celebrating the holidays in Bay City, Oakdale and Springfield
+tennis           256  35753503                          The Gays and Tennis, Part 189 -- The ASSphalt Season
+holiday          253  18009573   2016-12-03 2017-01-15  My cousin is coming into town for the holidays and I don't want to see him.
+tennis           243  32353722   2023-01-23 2023-01-29  The Gays and Tennis Part 139 -- Another Week in Oz!
+holiday          239  29745428   2021-11-20 2021-11-27  Thanksgiving Sides You Hate?
+heartstopper     238  33091696   2023-06-19 2023-06-20  Heartstopper
+tennis           237  27335348   2020-11-08 2020-11-23  The Gays and Tennis Part 66: end of the season!
+tennis           237  35867409                          The Gays and Tennis, Part 193 - The Rest of the Season
+tennis           235  28253122   2021-04-01 2021-04-05  The Gays and Tennis Part 71 - Miami and Beyond
+heartstopper     235  33471923   2023-09-20 2023-09-21  Heartstopper S3 filming octuber - Joe Locke's HOT
+heartstopper     231  30894095   2022-05-24 2022-06-20  Heartstopper part 3
+holiday          230  35090847   2024-12-18 2025-03-02  Which books will you be reading in the new year this 2025?
+tennis           228  36541198                          The Gays and Tennis, Part 201 -- On to London SW 19
+heartstopper     225  33288456   2023-08-03 2023-08-04  Heartstopper
+spooky           223  33763010   2023-12-13 2024-01-10  Random spooky, UNEXPLAINED, mysterious stories
+holiday          214  29772372   2021-11-24 2021-11-27  Got invited to a potluck Thanksgiving dinner run by a group of queens I loathe
+holiday          213  25258129                          Michigan man killed on Christmas after Grindr hookup goes wrong
+heartstopper     213  33679202   2023-11-18 2023-11-19  Heartstopper
+holiday          212  34982280   2024-11-13 2024-11-27  My Husband And His Family Voted For Trump — So I'm Canceling Thanksgiving And Christmas
+holiday          211  20095100   2017-11-28 2017-12-03  Let's discuss classic Christmas movies.
+spooky           208  26520835   2020-07-14 2020-08-03  Haunted houses
+tennis           205  27609030   2020-12-20 2021-01-20  The Gays and Tennis Part 67: The Long, Cold Break of Service
+heartstopper     203  32685945   2023-03-26 2023-03-27  Heartstopper
+holiday          201  11149568   2011-12-24 2017-05-07  Annual DL Holiday We Hate the Film "Love. Actually" Thread
+heartstopper     199  33657989   2023-11-12 2023-11-13  Heartstopper
+holiday          198  35014614   2024-11-23 2024-12-02  I Want to Be Underwhelmed🎄Holiday Season 2024
+heartstopper     196  33315865   2023-08-10 2023-08-11  Heartstopper
+holiday          194  16093338   2015-11-23 2021-11-25  Would you dare serve pizza at Thanksgiving?
+holiday          190  29673510   2021-11-09 2021-11-28  Care to share a Thanksgiving recipe?
+heartstopper     185  33169234   2023-07-05 2023-07-06  Heartstopper
+heartstopper     184  32132019   2022-12-06 2022-12-08  Heartstopper
+heartstopper     183  34074759   2024-03-03 2024-03-03  Heartstopper
+holiday          183  35125915   2024-12-29 2025-01-12  King Charles Slammed for Brutal Christmas Rejection of Prince Harry
+spooky           182  30970538   2022-06-04 2024-04-03  Poltergeist at 40: Spielberg’s haunted house hit brought horror home
+heartstopper     180  33782558   2023-12-18 2023-12-19  Heartstopper
+holiday          178  29853975   2021-12-08 2021-12-27  Lauren Boebert Releases Her Family Christmas Card
+holiday          175  32059439   2022-11-23 2022-12-08  Where the fuck is Greg with his god damn Thanksgiving menu?
+tennis           175  35282661   2025-02-14 2025-02-25  The Gays and Tennis, Part 179 -- The South American Swing to Indian Wells
+heartstopper     174  33821446   2023-12-30 2023-12-30  Heartstopper
+heartstopper     173  33531448   2023-10-08 2023-10-08  Heartstopper
+holiday          171  17056463   2016-06-09 2017-05-17  Which Poseidon Adventure character would you most like to sit next to at your next lavish New Year's Eve banquet?
+spooky           169  25427769   2020-01-27 2020-05-17  There’s something creepy & off-putting about Tyler Perry - and he hates the black community
+holiday          166  20213195                          "A Christmas Story" LIVE
+holiday          162  18097742   2016-12-21 2017-01-08  Cheesy Christmas décor.
+heartstopper     161  33337888   2023-08-16 2023-08-17  Heartstopper
+holiday          159  9901121    2010-12-01 2017-12-09  Annie Lennox ruined Christmas
+holiday          155  19959271   2017-11-05 2017-12-02  Admit it, bitches.  Some of you love Christmas music
+heartstopper     155  33158241   2023-07-03 2023-07-03  Heartstopper
+tennis           154  26625672   2020-07-29 2020-08-04  The Gays and Tennis part 55: will the USO and other summer events actually happen?
+spooky           153  17860957   2016-11-06 2017-03-10  Haunting Disappearances
+holiday          150  32152583   2022-12-10 2023-05-04  “Smiley,” Netflix’s Christmas Gay Rom-Com
+heartstopper     150  33459766   2023-09-17 2023-09-24  Any Heartstopper haters out there?
+tennis           148  31923807   2022-11-03 2022-12-08  The Gays and Tennis 137
+heartstopper     148  34265400   2024-04-23 2024-04-24  Heartstopper
+holiday          147  20183174                          Crazy/ bad holiday memories of your family.
+heartstopper     144  33283533   2023-08-02 2023-08-02  Heartstopper
+holiday          144  35115244   2024-12-26 2025-01-07  My Christmas Gift to You: Prince Charming in the flesh !
+heartstopper     143  33878126   2024-01-14 2024-01-14  Heartstopper
+tennis           140  15564907   2015-07-12 2015-07-26  Wimbledon 2015 part II
+holiday          139  9967287    2010-12-21 2015-12-25  EXCLUSIVE! Peter Billingsley Breaks His Silence On ''A Christmas Story''
+heartstopper     139  33300552   2023-08-06 2023-08-07  Heartstopper
+heartstopper     139  33721116   2023-12-01 2023-12-01  Heartstopper
+holiday          138  29779561   2021-11-25 2021-11-30  A Thanksgiving Note from Pete and Chasten
+heartstopper     138  33231925   2023-07-20 2023-07-21  Heartstopper S2: HeartTopper
+holiday          138  36072480                          Favorite Christmas Movie
+holiday          137  26607905   2020-07-27 2020-08-01  If you're American, is saying "I'm on holiday" pretentious?
+holiday          137  33689324   2023-11-21 2024-12-01  Your worst Thanksgiving ever!
+heartstopper     136  33652634   2023-11-11 2023-11-11  Heartstopper
+holiday          134  20206235                          Trump could fire Mueller next week before Christmas, when congress is gone
+holiday          134  29501420   2021-10-13 2021-10-15  Is “Same Old Lang Syne” by Dan Fogelberg really a Christmas song?
+heartstopper     133  33665101   2023-11-14 2023-11-15  Heartstopper
+holiday          131  29720922   2021-11-16 2021-12-17  Holiday Treats!
+heartstopper     131  33277179   2023-08-01 2023-08-01  Heartstopper
+heartstopper     128  33111532   2023-06-22 2023-06-23  Heartstopper
+heartstopper     128  33183547   2023-07-09 2023-07-09  Heartstopper
+tennis           128  34764973   2024-09-09 2024-09-22  The Gays and Tennis Part 175 - on to Indoor Carpet Munching
+holiday          127  27397108   2020-11-17 2020-11-17  *****Breaking News***** Trump to barricade himself in White House during Thanksgiving!
+heartstopper     127  33100732   2023-06-21 2023-06-21  Heartstopper
+heartstopper     127  33634524   2023-11-05 2023-11-06  Heartstopper
+tennis           126  15710471   2015-08-18 2015-08-29  The Gays and Tennis - Part 11
+tennis           126  32962452   2023-05-21 2023-05-24  Anti-vaxxer Novak Djokovic's cock
+spooky           126  36539676                          Karen Carpenter offers a haunting warning for Ariana Grande fans
+holiday          123  32170601   2022-12-13 2022-12-18  Things you miss about Christmases gone by
+holiday          121  36087717                          Datalounge Office Christmas Party 2025
+heartstopper     120  33190483   2023-07-10 2023-07-11  Heartstopper
+heartstopper     120  33411238   2023-09-04 2023-09-05  Heartstopper
+heartstopper     119  34050767   2024-02-26 2024-02-28  Heartstopper
+heartstopper     117  34023300   2024-02-19 2024-02-19  Heartstopper
+holiday          115  29804291   2021-11-29 2021-12-25  Your favorite version of "A Christmas Carol"
+heartstopper     113  33433337   2023-09-10 2023-09-10  Heartstopper
+holiday          113  33666659   2023-11-15 2023-11-26  Thanksgiving 2023
+spooky           112  31342656                          Datalounge Ghost Stories 2022
+heartstopper     112  33959089   2024-02-26 2024-02-26  Heartstopper
+heartstopper     109  33057094   2023-06-14 2023-06-14  Heartstopper
+heartstopper     109  33998286   2024-02-13 2024-02-13  Heartstopper
+spooky           109  34744096   2024-09-02 2024-09-08  RNC co-chair Lara Trump releases a new, "soulful" tune and haunting video
+holiday          108  20186466                          Let's Be Gifts that Stores Sell Every Christmas But Either Don't Work or No One Uses.
+heartstopper     108  32698699   2023-03-29 2023-03-29  Heartstopper
+heartstopper     108  33364511   2023-08-24 2023-08-24  Heartstopper
+holiday          107  27485569   2020-11-30 2021-01-11  Ben Shapiro - Keep Gay Characters OUT Of Holiday Movies
+heartstopper     107  33644616   2023-11-09 2023-11-09  Heartstopper
+tennis           107  34741557   2024-09-01 2024-09-04  Is Retired Tennis Stud Jan-Michael Gambill openly gay now?
+holiday          107  36075178                          Barbra Streisand shares photos of her family from Thanksgiving Day
+holiday          106  29773187   2021-11-24 2021-11-28  Home alone, Thanksgiving 2021
+heartstopper     106  33764565   2023-12-13 2023-12-16  Heartstopper
+tennis           104  28362895   2021-04-19 2021-05-03  Rafael Nadal wore pink booty shorts to a tennis match and instantly broke gay Twitter – thanks, Nike
+heartstopper     102  33001608   2023-05-31 2023-05-31  Heartstopper
+heartstopper     102  33330464   2023-08-15 2023-08-15  Heartstopper
+tennis           102  35950112                          The Gays and Tennis, Part 194 Year End
+heartstopper     101  33452569   2023-09-15 2023-09-15  Heartstopper
+holiday          100  16078717   2015-11-19 2018-10-02  Modify Patsy Ramsey's 1996 Christmas Newsletter As If She Was Capable of Speaking The Truth...
+holiday           98  8721462    2010-01-04 2010-01-05  Scrooge goes gay in New Hampshire "Christmas Carol"
+holiday           97  33709088   2023-11-27 2023-12-26  Do you enjoy watching Hallmark Christmas movies?
+holiday           96  35013938   2024-11-23 2024-12-02  DL Holiday Party Committee Assignments
+holiday           96  35133680   2025-01-01 2025-01-01  How are you celebrating New Year's Eve??
+holiday           95  27412664   2020-11-19 2020-11-24  CDC Alert:  Don't travel for Thanksgiving
+holiday           95  35116986   2024-12-26 2025-01-03  How will DLer’s be celebrating New Years Eve?
+holiday           93  20059783   2017-11-23 2021-11-21  THANKSGIVING CRUISE UPDATE
+holiday           91  29912401   2021-12-18 2022-01-24  The Munn/Mulaney spawn was born before Thanksgiving.
+holiday           90  32061483   2022-11-24 2022-11-25  Let's be a terrible Thanksgiving
+heartstopper      90  32929351   2023-05-15 2023-05-16  Heartstopper
+heartstopper      90  33039063   2023-06-09 2023-06-10  Heartstopper
+spooky            89  20067814   2017-11-24 2018-10-11  Creepy pedo-themed Shirley Temple scenes analyzed
+holiday           89  32037635   2022-11-20 2022-11-26  Let's be a gay Thanksgiving
+holiday           89  32049854   2022-11-22 2022-11-29  When do you put up your Christmas Tree?
+holiday           89  35017177   2024-11-24 2024-11-29  Macy's Thanksgiving Day Parade!
+spooky            88  14692725   2014-12-12 2019-03-28  Most eerie/scary true crime murders that haunt you PART II
+holiday           86  30071907   2022-01-12 2022-01-15  Police raid homes of 18 suspects over New Year’s Eve sexual assaults in Milan
+holiday           86  33729198   2023-12-03 2023-12-22  Western Electric Christmas party of 1925 -- 2023 Edition.
+holiday           85  29743716   2021-11-20 2021-11-26  Let's revisit the Let's Be a Lesbian Thanksgiving threads!
+heartstopper      85  33358810   2023-08-22 2023-08-22  Heartstopper
+heartstopper      85  33755374   2023-12-11 2023-12-11  Heartstopper
+heartstopper      83  33267526   2023-07-29 2023-07-30  Heartstopper
+heartstopper      83  33489816   2023-09-25 2023-09-26  Heartstopper
+heartstopper      83  33518343   2023-10-04 2023-10-04  Heartstopper
+tennis            83  35850655                          The Baldwins & Anna Wintour at the US Open
+heartstopper      81  33023948   2023-06-05 2023-06-06  Heartstopper
+heartstopper      81  33078309   2023-06-17 2023-06-18  Heartstopper
+holiday           81  35751156                          Protesters block Israeli tourists from entering Greek holiday island
+holiday           80  34840310   2024-10-02 2024-10-09  Thanksgiving Stories
+holiday           79  29782994   2021-11-26 2021-11-30  Lara Trump Cooks Up The Strangest Idea Yet About Democrats And Thanksgiving
+holiday           79  34526212   2024-07-08 2024-07-11  Chicago: 109 shot and wounded, 19 dead in citywide holiday weekend gun violence. What now?
+heartstopper      78  34201291   2024-04-04 2024-04-05  Heartstopper
+holiday           77  27398672   2020-11-18 2020-11-27  Let's be a lesbian Thanksgiving 2020 style.
+holiday           76  29766061   2021-11-23 2021-11-25  Tasteful Friends Thanksgiving Edition - $10 Million 4 Bedroom Apartment At The Apthorp
+heartstopper      76  33685092   2023-11-20 2023-11-20  Heartstopper
+spooky            74  15533080   2015-07-03 2015-08-24  Mysterious stories and haunting
+heartstopper      74  33225294   2023-07-19 2023-07-19  Heartstopper
+heartstopper      74  33745385   2023-12-08 2023-12-08  Heartstopper
+spooky            73  34685851   2024-08-18 2024-08-23  Please post some ethereal / spooky songs...
+tennis            72  15741847   2015-08-25 2015-08-27  Rafael Nadal: Hilfiger’s New Underwear Model
+spooky            72  32675373   2023-03-24 2023-09-20  Spooky stories to tell when it's light out
+heartstopper      72  32861609   2023-04-30 2023-05-01  Heartstopper
+tennis            72  35427487                          The Gays and Tennis - Part 181 Clay Season
+holiday           71  29760363   2021-11-22 2021-11-28  Oh Damn! Joshua Jackson is a hot Daddy DILF in J.C. Holiday Campaign with Wife!
+spooky            69  24665976   2019-09-17 2019-10-04  Denver's creepy airport
+holiday           69  33672109   2023-11-16 2023-11-20  hot thanksgiving appetizers, STAT!
+holiday           69  33696002                          Happy Thanksgiving, DL!
+holiday           68  29773641   2021-11-24 2021-11-26  What's everybody doing for Thanksgiving?
+heartstopper      68  34560363   2024-07-17 2024-08-03  Heartstopper’s Joe Locke would ‘love’ to do James Bond: ‘I’ve not done any films yet’
+spooky            68  35931617                          Expensive and Creepy Old Home for Sale in the Berkshires
+holiday           67  27418731   2020-11-20 2020-11-23  When are you putting up your Christmas tree?
+holiday           67  32086342   2022-11-28 2022-12-18  I'm becoming a Christmas Grouch
+spooky            66  29492854   2021-10-11 2021-10-21  Let's be a Spooky Halloween Party Hosted by your fat co-worker Deb
+holiday           66  29514323   2021-10-15 2021-10-21  “A Very Darren Crissmas”- Darren Criss just dropped a Christmas album!
+holiday           66  32061372   2022-11-24 2022-11-27  What If Your Dinner Guests Brought Tupperware For Thanksgiving Leftovers
+holiday           66  35028634   2024-11-28 2024-12-01  Trump wishes you all a Happy Thanksgiving
+holiday           65  20181114   2017-12-11 2017-12-11  Merry Christmas.
+holiday           65  20213917                          Do They Know It's Christmas? (1984)
+heartstopper      65  33458068   2023-09-16 2023-09-17  Heartstopper
+holiday           65  35028099   2024-11-28 2024-11-29  Macy's Thanksgiving Day Parade Official Viewing Thread
+heartstopper      64  32319677   2023-01-15 2023-01-15  Heartstopper
+holiday           64  34195075   2024-04-03 2024-04-05  Do you give your holiday dinner guests leftovers to take home?
+holiday           63  32056364   2022-11-23 2022-11-25  Thanksgiving:  what are you preparing, serving, bring and eating?
+heartstopper      63  33343536   2023-08-18 2023-08-18  Heartstopper
+heartstopper      63  33601165   2023-10-27 2023-10-28  Heartstopper
+heartstopper      63  33914952   2024-01-23 2024-01-23  Heartstopper
+holiday           62  29721328   2021-11-16 2021-12-26  Peter Comes Home For Christmas
+holiday           62  31854948   2022-10-20 2022-11-24  I'm really looking forward to Christmas this year
+tennis            61  29519322   2021-10-16 2021-10-19  Pro Tennis Player Alexander Zverev
+holiday           61  32006230   2022-11-15 2024-11-30  Have you ever been to a Christmas market?
+heartstopper      61  33942995   2024-01-30 2024-01-30  Heartstopper
+heartstopper      61  33990860   2024-02-11 2024-02-11  Heartstopper
+holiday           61  34381853   2024-05-28 2024-05-30  My tough holiday weekend
+holiday           61  35096693   2024-12-20 2025-01-03  It's sad when families grow apart and Christmas traditions fall by the wayside....
+spooky            60  26792970   2020-08-22 2021-10-15  My exes came back to haunt me
+heartstopper      60  32578294   2023-03-08 2023-03-08  Heartstopper
+holiday           60  35111786   2024-12-24 2025-01-02  Recommend your favorite Christmas songs/covers/renditions?
+holiday           58  29538738   2021-10-19 2021-10-22  Welp.  We have a month until Thanksgiving and two months until Christmas.
+holiday           58  33636053   2023-11-06 2023-11-25  Rankin/Bass stop-motion Christmas specials updated for today
+holiday           58  33677613   2023-11-18 2023-11-30  Who’s watching “A Very Brady Christmas” again this year?
+spooky            58  35609252                          Creepy phone calls or messages
+holiday           57  18126743   2016-12-28 2016-12-29  I need a recipe for an authentic american dish before december 31 that gringos really like to eat on new years eve
+holiday           57  32054567   2022-11-23 2022-11-24  How to keep six month old kittens away from Christmas tree?
+holiday           56  32034782   2022-11-20 2022-11-24  Who Cares About Marks & Spencer Christmas Junk Food?
+heartstopper      56  33145538   2023-06-30 2023-06-30  Heartstopper
+holiday           55  25266363                          Happy New Year Astrology People and Crackpots of the Datalounge
+heartstopper      55  33140390   2023-06-29 2023-06-29  Heartstopper
+heartstopper      55  33352891   2023-08-21 2023-08-21  Heartstopper
+holiday           54  29559842   2021-10-22 2021-10-24  What are the absolute worst holiday foods?
+heartstopper      54  33175912   2023-07-07 2023-07-07  Heartstopper
+holiday           53  29877568   2021-12-12 2021-12-23  Christmas Memories
+holiday           52  18117298   2016-12-26 2016-12-28  My Christmas Cruise rant
+holiday           52  27708718   2021-01-04 2021-01-12  I miss my mom and can't bear to take down my Christmas tree
+heartstopper      52  33151303   2023-07-01 2023-07-01  Heartstopper
+heartstopper      52  34029134   2024-02-20 2024-02-20  Heartstopper
+heartstopper      52  34101660   2024-03-10 2024-03-10  Heartstopper
+holiday           51  27634698   2020-12-25 2021-07-22  I’m watching Meet Me in St Louis for Christmas Eve
+heartstopper      51  33549210   2023-10-13 2023-10-13  Heartstopper
+holiday           51  33598632   2023-10-27 2023-11-28  Vintage gays at Thanksgiving
+heartstopper      50  32421909   2023-02-09 2023-02-09  Heartstopper
+holiday           50  33676085   2023-11-18 2023-11-19  Martha Stewart's Thanksgiving guests ALL cancel on her!
+holiday           50  33728166   2023-12-03 2023-12-10  Campy Christmas Movies
+tennis            49  15572862   2015-07-14 2015-08-26  Preppy sporting, "Tennis whites" and Golf look
+heartstopper      49  33163005   2023-07-04 2023-07-04  Heartstopper
+heartstopper      49  34067243   2024-03-01 2024-03-01  Heartstopper
+tennis            49  34529407   2024-07-09 2024-07-10  Naked Tennis Player
+holiday           49  35896211                          Gay and Bear-ish Christmas Ornaments: Would You Purchase?
+tennis            49  36621251                          The Gays and Tennis Part 203 post-Wimbledon summer
+spooky            48  12883199   2013-06-19 2013-06-21  Jonhah Hill's Creepy Rolling Stone Interview
+holiday           48  27389840   2020-11-16 2020-11-17  So Are You Getting Together With Family for Thanksgiving?
+spooky            48  31086059   2022-06-23 2022-06-24  Creepy Trick Invaded My Kitchen
+heartstopper      48  33584834   2023-10-23 2023-10-23  Heartstopper
+spooky            47  29519887                          Tell me your spooky stories DL. 🎃
+holiday           47  32056026   2022-11-23 2022-11-24  Thanksgiving Stuffing:  what are your recipes?
+heartstopper      47  32543123   2023-03-02 2023-03-02  Heartstopper
+holiday           46  29555155   2021-10-21 2021-11-16  Holiday 2021 Recipes & Food
+holiday           46  33653474   2023-11-11 2023-12-04  Last Christmas
+holiday           46  33687502   2023-11-21 2023-11-24  Holiday menu ideas
+holiday           46  35516571                          Military Parades, Reopening Alcatraz, Saying Merry Christmas Again, The Gulf of America and Gilding the White House
+holiday           45  20174378   2017-12-10 2017-12-11  I am the Christmas Mouse, and I wish you love and happiness!
+holiday           45  29761587   2021-11-23 2021-11-24  Target says it will never open on Thanksgiving again
+heartstopper      45  33445208   2023-09-13 2023-09-13  Heartstopper
+heartstopper      45  34008683   2024-02-15 2024-02-15  Heartstopper
+holiday           44  29758671   2021-11-24 2021-11-29  Thank goodness Thanksgiving is almost history.  What's for Christmas dinner?
+holiday           44  33746758                          Chrissy Metz singing on Christmas at The Opry.
+holiday           44  35058661                          Christmas shopping in 1987
+holiday           43  26962610                          Lifetime casts real-life married gay couple in its first LGBTQ holiday movie
+holiday           43  29746201   2021-11-20 2021-12-01  Hosting my first Thanksgiving Dinner and I need helpwith
+holiday           43  29760240   2021-11-22 2021-11-25  Thanksgiving Travel to Test Airlines’ Mettle as Demand Returns
+spooky            43  29856735   2021-12-09 2022-01-21  Jack Quaid’s creepy lipless smile
+heartstopper      43  33049070   2023-06-12 2023-06-12  Heartstopper
+holiday           42  22777031   2018-12-25 2020-12-20  Christmas is a tragic time of year for me
+holiday           42  29784517   2021-11-26 2021-12-07  A Castle for Christmas
+heartstopper      42  33576761   2023-10-21 2023-10-21  Heartstopper
+heartstopper      42  33856957   2024-01-08 2024-01-08  Heartstopper
+spooky            42  34048037   2024-02-25 2024-02-29  Ghost Story (1972 TV series)
+holiday           41  29779278   2021-11-25 2021-12-06  New favorite holiday movie?
+holiday           41  30054225   2022-01-10 2022-01-29  Henry Cavill shares photos from Florida Christmas
+holiday           41  32153784   2022-12-10 2022-12-10  Vintage pics of ladies posing by their Christmas trees
+spooky            40  28534405                          Creepy case of Frauke Liebs. Anyone here heard of this or any theories as to what happened?
+holiday           40  32064619   2022-11-24 2022-11-25  Dionne Warwick at the Macy's Thanksgiving Day Parade
+heartstopper      40  32764713   2023-04-10 2023-04-10  Heartstopper
+holiday           39  27424308   2020-11-21 2020-11-22  Karen Pence is hosting a "Christmas Craft" on Dec. 9th
+heartstopper      39  33984127   2024-02-09 2024-02-09  Heartstopper
+tennis            38  15508363   2015-06-26 2015-06-29  Wimbledon 2015
+holiday           38  27756778   2021-01-12 2021-01-12  Andra Day IS Lady Day, Miss Billie Holiday
+heartstopper      38  33501812   2023-09-29 2023-09-29  Heartstopper
+holiday           38  35017750   2024-11-25 2024-11-28  Holiday "Feel Good" films
+spooky            37  28454117   2021-05-03 2021-05-03  Do you believe a place can be haunted?
+holiday           37  29349997   2021-09-15 2021-09-16  Favorite City to Visit at Christmas - Warm Climate
+holiday           37  29748468   2021-11-21 2021-11-26  What are your Thanksgiving plans?
+holiday           37  29775007   2021-11-25 2021-11-25  Unwanted guests-- Thanksgiving edition
+holiday           37  32062254   2022-11-24 2022-11-26  Happy Thanksgiving y'all
+heartstopper      37  32909748   2023-05-12 2023-05-12  Heartstopper
+heartstopper      37  33405491   2023-09-03 2023-09-03  Heartstopper
+holiday           36  29781977   2021-11-26 2021-11-26  Anyone else grossed out by Thanksgiving dinner?
+heartstopper      36  31175443   2022-07-06 2022-07-10  Heartstopper 2
+heartstopper      36  33904146   2024-01-20 2024-01-20  Heartstopper
+holiday           35  29769456   2021-11-24 2021-11-25  NYT: We're all ignoramuses about the origin of Thanksgiving
+holiday           35  29785716   2021-11-26 2021-12-15  Let’s be a Frau Christmas
+holiday           35  32159669   2022-12-11 2023-01-24  MY SON BILL WILL COME HOME FOR CHRISTMAS
+heartstopper      35  33067569   2023-06-16 2023-06-16  Heartstopper
+heartstopper      35  33256899   2023-07-27 2023-07-27  Heartstopper
+tennis            35  34497914   2024-07-01 2024-07-11  Wimbledon 2024
+tennis            34  15637352   2015-07-30 2015-08-01  A riveting tennis blind item
+holiday           34  33679108   2023-11-18 2023-11-21  Odious holiday ads
+holiday           34  35134780   2025-01-01 2025-01-01  Andy, Anderson, and friends - New Years 2025
+holiday           33  29519927   2021-10-16 2021-10-16  Best gift places for holiday gifts
+holiday           33  29777010   2021-11-25 2021-11-27  Vintage Thanksgiving
+holiday           33  33686346   2023-11-20 2023-11-22  It's Thanksgiving 1972, Which restaurant do you choose for your holiday meal in LA?
+holiday           33  35137406   2025-01-02 2025-01-05  Were you there dancing at Mar-a-Lago last night to usher in the new year?
+holiday           32  29770218   2021-11-24 2021-11-26  Brandon Routh in the Nine Kittens of Christmas
+holiday           32  29782531   2021-11-26 2021-11-26  You celebrate thanksgiving? FUCK YOU.
+heartstopper      32  33592002   2023-10-25 2023-10-25  Heartstopper
+holiday           32  35132044   2024-12-31 2025-01-01  Dick Clark's New Years Rockin' Eve!
+holiday           31  27422679   2020-11-21 2020-11-22  WHET the DL Trolls of Christmases Past?
+holiday           31  27459248                          Let's be Kevin Spacey unexpectedly crashing a Thanksgiving feast
+holiday           31  29557836   2021-10-22 2021-10-23  Please share 2021 Christmas Ideas: what do you want? what are you giving?
+heartstopper      31  33832558   2024-01-02 2024-01-02  Heartstopper
+holiday           31  36081919                          My female friend chose Charlie Kirk over me and now she gets to spend Christmas alone with her husband who ignores her
+holiday           30  32144879   2022-12-08 2022-12-10  The naughty and not nice during the holiday season.  Treason thread #58.
+heartstopper      30  34317765   2024-05-09 2024-05-09  Heartstopper
+holiday           29  20214646                          Holiday Treats
+heartstopper      29  33694545   2023-11-23 2023-11-23  Heartstopper
+heartstopper      29  33731637   2023-12-04 2023-12-04  Heartstopper
+holiday           29  34924428                          Movies to get through the holiday season
+holiday           29  35019978   2024-11-25 2024-11-27  Are you having a Christmas tree this year?
+tennis            29  36087612                          The Gays and Tennis, Part 195 - the Off Season
+holiday           28  27397204   2020-11-17 2020-11-17  Most Memorable Holiday Dinner
+holiday           28  27422413   2020-11-21 2020-11-23  What Time Do You Serve Your Thanksgiving Meal?
+holiday           28  29772858   2021-11-24 2021-11-25  Two years into Covid-19...let's be this year's Deplorable Thanksgiving!
+heartstopper      28  31927137   2022-11-01 2022-11-04  ‘Heartstopper’ Star Joe Locke Joins ‘WandaVision’ Spinoff ‘Agatha: Coven of Chaos’ for Disney+ (EXCLUSIVE)
+tennis            28  34746136   2024-09-03 2024-09-09  Am I an idiot because I have trouble understanding the fine points of tennis?
+holiday           27  29782285   2021-11-26 2021-11-27  The Datalounge Thanksgiving Parade Float
+holiday           27  32063138   2022-11-24 2022-11-24  Thanksgiving Movies
+holiday           27  32330651   2023-01-17 2023-01-19  Are all your Christmas decorations down?
+holiday           27  33679391   2023-11-18 2023-11-19  Has the Christmas shit always started this early?
+holiday           27  33722666   2023-12-01 2023-12-02  Lana Del Rey covers "Unchained Melody" for the NBC Christmas at Graceland special
+heartstopper      27  34085394   2024-03-06 2024-03-06  Heartstopper
+holiday           27  35028091   2024-11-28 2024-11-29  Kamala’s Thanksgiving video becomes a meme
+spooky            26  20215152                          Creepy Moms Photograph their children as bride and groom
+heartstopper      26  32600455   2023-03-12 2023-03-12  Heartstopper
+heartstopper      26  32637968   2023-03-18 2023-03-18  Heartstopper
+holiday           26  33676412   2023-11-18 2023-11-20  A Charlie Brown Thanksgiving turns 50
+holiday           25  20195637                          Christmas past
+holiday           25  29782132   2021-11-26 2021-11-28  How much weight do you think Baba Bruno is going to gain this Thanksgiving?
+spooky            24  25964571   2020-04-19 2020-05-10  Adam Ellis,  of “Adamtots” comic and “Dear David” viral ghost story, old cum video found
+holiday           24  32049248   2022-11-22 2022-11-25  The DL Pre-Thanksgiving Gratitude Thread
+heartstopper      24  33794170   2023-12-22 2023-12-22  Heartstopper
+heartstopper      24  33841867   2024-01-04 2024-01-04  Heartstopper
+holiday           23  26789141   2020-08-21 2020-08-25  The Christmas Moose Now Has His Own Ride!
+holiday           23  27367357   2020-11-13 2020-11-20  Yet Another HGTV Thread: A holiday blast of charm and character
+heartstopper      23  33294528   2023-08-05 2023-08-05  Heartstopper
+heartstopper      23  33622796   2023-11-02 2023-11-02  Heartstopper
+heartstopper      23  33918455   2024-01-23 2024-01-26  Heartstopper
+holiday           23  34332723   2024-05-13 2024-05-18  Eldergays tell me about Billie Holiday and her tragic life
+holiday           23  36049924                          Ya'll Ready For Meghan's Holiday Special
+tennis            23  36597457                          The Gays and Tennis, Part 202 - Wimbledon 2026 and to the Stars..,
+holiday           22  29786558   2021-11-27 2021-11-27  Teresa Giudice and Fiancé Luis Ruelas Feed Homeless LGBTQ Youth for Thanksgiving
+heartstopper      22  33372894   2023-08-26 2023-08-26  Heartstopper
+heartstopper      22  33512695   2023-10-02 2023-10-02  Heartstopper
+heartstopper      22  33612020   2023-10-30 2023-10-30  Heartstopper
+heartstopper      22  34334021   2024-05-13 2024-05-23  “Heartstopper” season 3 teaser
+holiday           22  35059992   2024-12-09 2024-12-09  Favorite Christmas Carol Version
+tennis            21  15485327   2015-06-19 2015-06-24  Tiger Woods Hit A New Low Point During The First Round Of The US Open
+holiday           21  15711697   2015-08-18 2015-08-20  Thanksgiving travel outside of US
+holiday           21  32058431   2022-11-23 2022-11-23  What does Thanksgiving mean to you?
+heartstopper      21  33556865   2023-10-15 2023-10-15  Heartstopper
+holiday           21  33679983   2023-11-19 2023-11-19  A Very Vegan Thanksgiving
+holiday           21  34750601   2024-09-04 2024-09-07  Cambria Christmas Market
+holiday           21  35109491   2024-12-24 2024-12-24  Spending Christmas Alone: What Should I Watch?
+tennis            21  36553884                          Romeo Beckham is starring in a tennis ripoff of Heated Rivalry
+tennis            20  15570714   2015-07-13 2015-07-14  Novak  Djokovic’s Gluten-Free Diet
+holiday           20  27694298   2021-01-03 2021-12-22  Merry Christmas from Mark Kurian, Keebler Elf to the Cockgobblers
+heartstopper      20  33322151   2023-08-12 2023-08-12  Heartstopper
+heartstopper      20  33438567   2023-09-11 2023-09-11  Heartstopper
+heartstopper      20  34037413   2024-02-22 2024-02-22  Heartstopper
+holiday           20  35026685   2024-11-28 2024-12-02  Let's post the perfect holiday gift for our beloved Dataloungers
+holiday           20  36073354                          It's not Christmas without Trader Joe's Brandy Beans
+holiday           20  36087497                          The 30th Annual Datalounge Christmas Party
+holiday           19  29766981   2021-11-23 2021-11-24  Share Your Thanksgiving Kitchen Tips!
+heartstopper      19  32485077   2023-02-20 2023-02-20  Heartstopper
+holiday           19  33694323   2023-11-23 2023-12-03  Christmas wish list
+holiday           19  35137610   2025-01-02 2025-01-02  Why do so many celebrities die between Christmas and New Year's every year?
+holiday           19  36065201                          Babson freshman detained at Logan Airport, deported to Honduras while trying to travel for Thanksgiving
+heartstopper      18  32820111   2023-04-20 2023-04-20  Heartstopper
+heartstopper      18  32966112   2023-05-22 2023-05-22  Heartstopper
+spooky            18  33434253   2023-09-10 2023-09-24  Kenneth Branagh apparently finally made a good Poirot film with A Haunting in Venice
+heartstopper      18  33567961   2023-10-18 2023-10-18  Heartstopper
+heartstopper      18  33887557   2024-01-16 2024-01-16  Heartstopper
+holiday           18  36084697                          You can only pick one destination for a luxury holiday with your man
+spooky            17  15690767   2015-08-12 2015-08-13  Haunted Bathroom
+spooky            17  29767979   2021-11-24 2021-11-29  *BREAKING NEWS: GREG’s GHOST HAUNTING CAPE COD BREAKING INTO KITCHENS.  POPE WILL EXORCISE*
+holiday           17  29954808   2021-12-25 2022-01-14  William O’Connor’s Christmas Eve post
+holiday           17  32062489   2022-11-24 2022-11-24  Was I scammed into Thanksgiving?
+holiday           17  32214451                          Favorite Melancholy Christmas Songs
+holiday           17  33732059   2023-12-04 2023-12-07  Babs Hires Christmas Help for Basement Mall.
+holiday           17  35023307   2024-11-27 2024-11-27  Pat Boone and Family - Happy Thanksgiving
+spooky            16  13946346   2014-05-02 2014-05-03  Pia Zadora says her real reason for demolishing Pickfair was it was haunted
+holiday           16  27427146                          The traditional "What are you making for Thanksgiving?"  thread
+tennis            16  27803859   2021-01-22 2021-01-24  Most Despised ATP Player
+holiday           16  29507632   2021-10-14 2021-10-14  What modern Christmas songs would you like to become Holiday Classics?
+holiday           16  29899766   2021-12-15 2022-01-22  I want to be underwhelmed—Holiday edition - PART 2
+heartstopper      16  32377095   2023-01-29 2023-01-30  Heartstopper
+heartstopper      16  33702285   2023-11-25 2023-11-25  Heartstopper
+heartstopper      16  33959087   2024-02-03 2024-02-03  Heartstopper
+tennis            16  35709099                          Henry Cavill goes to Wimbledon
+spooky            15  8973596    2010-03-02 2010-03-03  Mr Wynt & Mr Kidd-The creepy gay villains from the Bond Film, Diamonds Are Forever
+spooky            15  15736974   2015-08-24 2015-08-25  Love songs that are supposed to be romantic or sexy, but come across as creepy and stalker-ish
+holiday           15  27382793   2020-11-15 2020-11-23  Mama’s Family Thanksgiving Special
+holiday           15  29506537   2021-10-14 2021-10-16  Holiday concerts are back! I just bought concert tickets to this DL and Gay Icon.
+holiday           15  29679708   2021-11-10 2021-11-10  Ina Garten's Thanksgiving Menu Is Golden
+holiday           15  32059629   2022-11-28 2022-11-28  Let’s be Thanksgiving at Erna’s
+heartstopper      15  32841812   2023-04-25 2023-04-25  Heartstopper
+heartstopper      15  33012233   2023-06-02 2023-06-03  Heartstopper
+tennis            15  34342148   2024-05-17 2024-05-17  The Gays and Tennis, Part 167 -- Les PPs Sont INTERDITES
+holiday           15  35136917   2025-01-01 2025-01-02  Let’s be Awful New Year’s Resolutions
+holiday           15  35140653   2025-01-03 2025-01-03  Shocking New Year's news: Queen Camilla has a facialist
+holiday           15  36672181   2026-07-30 2026-07-30  1925 Western Electric Office Christmas Party - One Last Time
+tennis            14  15535807   2015-07-04 2015-07-04  Wimbledon player Sam Groth
+holiday           14  27169418   2020-10-16 2020-10-17  Plump Dutch couple shamed for holidaying in Greece during the pandemic
+holiday           14  29781638   2021-11-26 2021-11-26  Hideous Christmas tree ornaments
+tennis            14  30072676   2022-01-12 2022-01-13  How Do You Solve a Problem Like Novak Djokovic?
+holiday           14  32064388   2022-11-24 2022-11-25  Happy Thanksgiving!
+tennis            14  35608545                          The Gays and Tennis, Part 185 -- Dirt(y) Ballin Boyz to Wimbledon
+holiday           13  15780997                          Beyonce fans petition White House to make her birthday a national holiday
+holiday           13  32056444   2022-11-23 2022-11-25  I am the Thanksgiving Otter.
+heartstopper      13  32726507   2023-04-03 2023-04-03  Heartstopper
+heartstopper      13  34152740   2024-03-23 2024-03-23  Heartstopper
+holiday           13  35032989   2024-11-30 2024-12-01  What did you do for Thanksgiving?
+holiday           13  35137849   2025-01-02 2025-01-02  New Year Dishes
+tennis            13  35523006                          Young Men in Suits with Tennis Shoes
+holiday           12  29770920   2021-11-24 2021-11-24  OK, who's getting (or giving) the new Bob Mackie coffee table books this Christmas?
+holiday           12  30085197   2022-01-14 2022-01-15  Christmas withdrawal
+holiday           12  32057351   2022-11-23 2022-11-23  Vegetarian Thanksgiving Menu
+holiday           12  32060097   2022-11-24 2022-11-24  World’s most terrifying mall Christmas tree
+heartstopper      12  33306659   2023-08-08 2023-08-08  Heartstopper
+heartstopper      12  33967684   2024-02-05 2024-02-05  Heartstopper
+holiday           12  35028544   2024-11-28 2024-12-03  To celebrate Thanksgiving and combat negativity, let's appreciate the beauty of the male dancer.
+spooky            11  15513905   2015-06-28 2015-07-17  Haunted House thread
+holiday           11  27685777   2021-01-01 2021-01-01  A group of about 50 vandalized federal buildings in Philadelphia for New Year's Eve.
+holiday           11  29778858   2021-11-25 2021-11-26  Happy Thanksgiving 2021!
+holiday           11  32062196   2022-11-24 2022-11-27  For 🚨Emergency🚨 on Holiday, ask me, Your First Melania ⬇️
+heartstopper      11  32457577   2023-02-15 2023-02-15  Heartstopper
+heartstopper      11  32510554   2023-02-24 2023-02-24  Heartstopper
+heartstopper      11  32880533   2023-05-06 2023-05-06  Heartstopper
+heartstopper      11  32994990   2023-05-29 2023-05-29  Heartstopper
+holiday           11  35021967   2024-11-26 2024-11-26  A shadow Thanksgiving
+tennis            10  15514254   2015-06-28 2015-06-28  2015 Wimbledon discussion
+holiday           10  27419921   2020-11-20 2020-11-21  Tasteful Friends: Get your knives out for this Christmas monstrosity!
+holiday           10  27422991   2020-11-21 2020-11-21  I Am Going to Make Turkey Prince Orloff This Thanksgiving, Following Julia Child's Recipe
+holiday           10  27424518   2020-11-21 2020-11-21  Let's be retro Christmas decorations!
+holiday           10  29776506   2021-11-25 2021-11-25  WELP.  Another Thanksgiving has come and gone.
+holiday           10  32061998   2022-11-24 2022-11-24  The Annual What's Open on Thanksgiving Day Thread
+heartstopper      10  33484090   2023-09-24 2023-09-24  Heartstopper
+heartstopper      10  33946412   2024-01-31 2024-02-03  Heartstopper: Joe for lead role as prince in gay fairy tale animated musical?????
+spooky             9  15527868   2015-07-01 2015-07-02  Can a guy be so good looking that he he looks creepy?
+holiday            9  20214634                          How do you prepare/make your Turkey on Christmas Day
+heartstopper       9  33539304   2023-10-10 2023-10-10  Heartstopper
+heartstopper       9  33712016   2023-11-28 2023-11-28  Heartstopper
+heartstopper       9  33952414   2024-02-02 2024-02-02  Heartstopper
+holiday            9  35028198   2024-11-28 2024-11-29  I turned onto the Macy’s Thanksgiving Parade and a chorus line of they/thems were singing a song
+holiday            8  20217384                          A Not So Merry Christmas Card of Will, Kate and the Kids
+holiday            8  29777266   2021-11-25 2021-11-25  A Target Thanksgiving on SNL
+holiday            8  29777617   2021-11-25 2021-11-25  Best Thanksgiving Pie
+holiday            8  29785381   2021-11-26 2021-11-28  A 1960s Christmas
+holiday            8  34748522   2024-09-04 2024-09-04  Nicolas Maduro decrees Christmas is now in October for Venezuela 🎅🎄
+holiday            8  35028420   2024-11-28 2024-11-28  The Patridge Family/My Three Sons Thanksgiving reunion Special 1977
+holiday            8  35261353   2025-02-07 2025-02-21  Kiefer Sutherland and DL fave Rebel Wilson to star in British Christmas comedy ‘Tinsel Town’
+tennis             7  15515090   2015-06-28 2015-06-28  Wimbledon 2015: should there be a new thread?
+spooky             7  19501890   2017-08-24 2017-08-24  Jeremy Renner posts creepy pool photo with daughter
+holiday            7  29780969   2021-11-26 2021-11-27  It’s Christmas in exactly one month 🎅 🎄
+holiday            7  29790774   2021-11-27 2021-11-28  From 2008: Non-reciprocated Christmas card correspondence: WTF?
+holiday            7  32064623   2022-11-24 2022-11-24  Happy Thanksgiving DL!
+heartstopper       7  32344886   2023-01-21 2023-01-21  Heartstopper
+holiday            7  33687468   2023-11-21 2023-11-21  Pandora station fir Thanksgiving
+holiday            7  33727969   2023-12-03 2023-12-03  Flashback 1982: Chicago Christmas Parade Telecast
+heartstopper       7  33764547   2023-12-13 2023-12-13  Heartstopper
+holiday            7  33988992   2024-02-11 2024-02-11  Happy Lunar New Year
+holiday            7  33994498   2024-02-12 2024-02-12  Why are holidays so expensive?
+spooky             7  34921631                          Spooky Stories for Halloween?
+holiday            7  35140769   2025-01-03 2025-01-03  Nearly all of Puerto Rico without power on New Year's Eve
+holiday            7  36053578                          A Kmart Christmas, 1974
+holiday            7  36585848                          Christmas in July!: One last Turn around the Mistletoe
+tennis             6  15655858   2015-08-04 2015-08-04  Which would be more surprising if Roger Federer was gay or Rafael Nadal.
+spooky             6  15780774                          Creepy ‘alternative historian’ writing anti-Hillary book ‘devotes his life to hating the Clintons’
+holiday            6  20216778                          Gay Bear Couple Christmas Display VANDALIZED!
+holiday            6  29557077   2021-10-21 2021-10-22  GOP memo urges lawmakers to blame White House 'grinches' for Christmas delays
+holiday            6  29776861   2021-11-25 2021-11-25  A Microwave Thanksgiving
+holiday            6  29777728   2021-11-25 2021-11-25  This Latino Cagemeat has MOMMA’S MUSSY wanting to be BASTED like a THANKSGIVING TURKEY
+holiday            6  29785505   2021-11-26 2021-12-11  2021 Fanny Cradock Christmas Thread !!!
+heartstopper       6  32061280   2022-11-24 2022-11-24  Heartstopper
+heartstopper       6  32266779   2023-01-01 2023-01-01  Heartstopper
+holiday            6  33676118   2023-11-18 2023-11-19  The perfect Christmas gift for the gayest man you know
+holiday            6  33682283   2023-11-19 2023-11-20  Who is the queen of Christmas, Darlene Love or Mariah Carey?
+holiday            6  33712173   2023-12-01 2023-12-03  Oh Dear.  There are a few commercials I am loving this Holiday Season!
+heartstopper       6  33977317   2024-02-08 2024-02-08  Heartstopper
+spooky             6  35934228                          Elon Musk Doubles Down On Netflix-Bashing Of Animated ‘Dead End: Paranormal Park’. Show Creator Bombarded With Nasty Message
+holiday            6  36085644                          I have a confession to make regarding Christmas Morning and the killer Betty Broderick (and Ms. Meredith Baxter-Birney)
+holiday            5  27423513   2020-11-21 2020-11-21  Why Does DL Hate Annie Lennox’s Critically Acclaimed Christmas Album “ A Christmas Cornucopia”?
+holiday            5  27426811                          Reminder why you should never put holiday lights on palm trees
+holiday            5  29776481   2021-11-25 2021-11-25  Let's be Thanksgiving in Maine with Bette Davis and Family circa 1955
+holiday            5  29782158   2021-11-26 2021-12-04  Last Train to Christmas
+holiday            5  31026364   2022-06-13 2022-06-13  Jean Simmons in Roman Holiday
+spooky             5  32639112   2023-03-18 2023-03-18  He Calls It Cheesy. I Call This McDonalds Commercial From 1980- CREEPY 🙄
+heartstopper       5  33393150   2023-08-31 2023-08-31  Heartstopper
+heartstopper       5  33421906   2023-09-07 2023-09-07  Heartstopper
+holiday            5  33687259   2023-11-21 2023-11-21  OFFICIAL 2023 Thanksgiving Week Thread
+heartstopper       5  33810465   2023-12-27 2023-12-27  Heartstopper
+tennis             5  34381035   2024-05-27 2024-05-27  Novak Djokovic Should Retire While On Top
+tennis             5  34381847   2024-05-28 2024-05-28  Rafael Nadal out on first round!
+holiday            5  34829491   2024-09-28 2024-09-28  High quality Christmas tree?
+holiday            5  35028107   2024-11-28 2024-11-29  What are you having for Thanksgiving Dinner?
+holiday            5  36090931                          Anyone watching FN's 'Holiday Baking Championship' ? Contestant Chase - wow!
+holiday            5  36092610                          Christmas Comes But Once a Year
+spooky             4  15509803   2015-06-26 2015-06-27  What are your encounters with the paranormal?
+holiday            4  15572625   2015-07-14 2015-07-15  holiday
+holiday            4  20207755                          Attention blue light shoppers - Kmart Christmas music
+holiday            4  20214819                          A Hollywood Christmas
+holiday            4  26963987                          If you had to choose between Tommy DiDario, and the Christmas Moose, who would you choose?
+holiday            4  32060384   2022-11-24 2022-11-24  Christmas Gift Catalogues
+heartstopper       4  32175021   2022-12-14 2022-12-14  Heartstopper
+spooky             4  32325001   2023-01-16 2023-01-17  "Seven" or "Identity" - Creepy and well-written
+holiday            4  32364751   2023-01-26 2023-01-26  What you want for Christmas, child?
+holiday            4  33686280   2023-11-20 2023-11-21  Thanksgiving Day
+heartstopper       4  33865807   2024-01-10 2024-01-10  Heartstopper
+heartstopper       4  34117238   2024-03-13 2024-03-13  Heartstopper
+heartstopper       4  34225973   2024-04-12 2024-04-12  Heartstopper
+holiday            4  35026124   2024-11-28 2024-11-28  Ready for a happy Thanksgiving celebration?
+holiday            4  35028973   2024-11-28 2024-11-30  Happy Thanksgiving to my beautiful Gays
+holiday            4  35079804   2024-12-15 2025-01-03  The Holiday Exchange
+spooky             4  35770444                          The 1999 remake of "House on Haunted Hill" remake is an excellent horror movie
+holiday            4  36087385                          Tasteful Friends... let's find the weird crap in these AI-generated Christmas interiors, created to inspire you!
+holiday            3  20210679                          Harry's been interviewing Obama - it's going to be broadcast after Christmas.
+holiday            3  27422347   2020-11-21 2020-11-21  I found the perfect Christmas gifts for you whores!
+holiday            3  29771515   2021-11-24 2021-11-24  Thom Browne Holiday Attire
+holiday            3  29783113   2021-11-26 2021-11-27  Post-Holidays COVID Wave
+tennis+holiday     3  32061814   2022-11-24 2022-11-24  9 Hot Serial Killers Who We Want to Slice Us Open Like a Thanksgiving Turkey
+heartstopper       3  32159398   2022-12-11 2022-12-11  Heartstopper
+holiday            3  32314207   2023-01-13 2023-01-13  "Liza’s brilliant and hilarious take on her iconic song for the New Year…#sayno!"
+holiday            3  33677761   2023-11-18 2023-11-18  Planes, Trains, Automobiles: who's traveling for Thanksgiving?
+holiday            3  35026983   2024-11-28 2024-11-28  The Queen is giving us life for Christmas.
+holiday            3  35134502   2025-01-01 2025-01-01  Is the technical staff of The DataLounge given a New Years Eve shout out?
+holiday            3  35134548   2025-01-01 2025-01-01  New Year's Eve/New Year's Day on TCM
+holiday            3  35139105   2025-01-02 2025-01-02  Thousands turn New Year celebration into anti-government protest in Serbia
+holiday            3  35143516   2025-01-03 2025-01-03  The Ritchie Family wishes all of DataLounge a Happy New Year
+tennis             2  15565607   2015-07-12 2015-07-12  Watching celebs watching & reacting to Wimbledon has really intensified this year
+holiday            2  15775899                          The big holiday release is Transporter Refueled???
+holiday            2  20178737                          The Christmas Moose is thirsty as ever
+holiday            2  20213657                          Holiday Airport Stress
+holiday            2  26963957                          If you  had to choose between Tommy DiDario, and the Christmas Moose, who would you choose?
+holiday            2  32064162   2022-11-24 2022-11-24  Let’s be the thanksgiving turkey
+heartstopper       2  33133743   2023-06-27 2023-06-27  Heartstopper
+heartstopper       2  33200820   2023-07-13 2023-07-13  Heartstopper
+heartstopper       2  33249501   2023-07-25 2023-07-25  Heartstopper
+heartstopper       2  33385045   2023-08-29 2023-08-29  Heartstopper
+holiday            2  35027445   2024-11-28 2024-11-28  Thanksgiving movie of choice
+holiday            2  35031111   2024-11-30 2024-11-30  2024 New Year's Eve Celebrity Death Prediction Thread
+holiday            2  35958500                          Finding Mr. Christmas on Hallmark
+spooky             2  35961105                          "An American Haunting" (2005)
+holiday            1  15510208   2015-06-26 2015-06-26  Memory Lane : footballers on holiday
+spooky             1  15776745                          Creepypasta
+holiday            1  20212065                          Someone mentioned full-frontal nudes of John Brascia from "White Christmas"
+holiday            1  20212962                          Have a very cunty Christmas!
+holiday            1  20217104                          Merry Christmas
+holiday            1  20218787                          TASTEFUL FRIENDS:  What to we think of this Mid-Century WASP Christmas Deco?
+holiday            1  20218869                          The Young & t he Restless:  'Happy Christmas' Edition
+holiday            1  25216889                          I just popped over my neighbour's child for Christmas.
+holiday            1  29774643   2021-11-25 2021-11-25  Can you recognize celebrities from 1980s Thanksgiving Parades?
+holiday            1  29776659   2021-11-25 2021-11-25  Happy Thanksgiving my American Dataloungers!
+holiday            1  29785206   2021-11-26 2021-11-26  Outdoor holiday decorating ideas!
+holiday            1  32148791   2022-12-09 2022-12-09  Happy holiday season, bitches!
+spooky             1  33731631   2023-12-04 2023-12-04  Do you find this song creepy and bad? People say it's the worst song ever made.
+heartstopper       1  33737101   2023-12-05 2023-12-05  Heartstopper
+spooky             1  34926932                          Is Teri Garr's ghost haunting Datalounge?
+holiday            1  36092849                          A True Datalounge Christmas Carol

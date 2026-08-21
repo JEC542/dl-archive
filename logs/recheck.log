@@ -1,0 +1,40 @@
+
+========================================
+Re-check run: 2026-08-18 12:14:14
+
+Pulling CDX...
+Pattern: datalounge.com/thread-view/*
+  page 1: 148 rows
+Pattern: datalounge.com/thread/*
+  page 1: 45410 rows
+Total CDX rows: 45410
+Saved to /Users/jcohen217@cable.comcast.com/datalounge-archive/output/cdx_raw.json
+
+Querying manifest...
+DataLounge CDX Re-check 2026-08-18T16:14:15.300849+00:00
+============================================================
+
+Total unique thread IDs in CDX now : 42,468
+Previously scraped (done)          : 1,000
+Failed (retryable)                 : 0
+NEW IDs available for scraping     : 41,468
+
+Year distribution (earliest 200 snapshot per thread):
+  2015    3,781  ████████████████████
+  2016       44  
+  2017    1,014  █████
+  2018      117  
+  2019      629  ███
+  2020    3,827  ████████████████████
+  2021    7,243  ██████████████████████████████████████
+  2022    4,287  ██████████████████████
+  2023    5,047  ██████████████████████████
+  2024    6,629  ███████████████████████████████████
+  2025    7,486  ████████████████████████████████████████
+  2026    2,364  ████████████
+
+No pre-2015 snapshots found — deep history not yet visible.
+
+Action: 41,468 new threads ready. Run phase1b_scrape.py to pick up the delta.
+Parsed: new_ids=468 pre2015=no
+No-op: new_ids=468 < 2000, no pre-2015. Silent.

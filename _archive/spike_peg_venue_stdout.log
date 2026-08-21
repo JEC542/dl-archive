@@ -1,0 +1,25 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Peg — lesbian-venue probe
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+Streaming from record_id 0 (0 rows done)
+  50,000 rows | peg_hits=13 nutloaf=1
+[heartbeat] 13:41:18 rows=50000 rpm=inf retries=0 eta~0min
+  100,000 rows | peg_hits=19 nutloaf=7
+[heartbeat] 13:43:18 rows=100000 rpm=25000 retries=0 eta~136min
+  150,000 rows | peg_hits=22 nutloaf=11
+[heartbeat] 13:45:13 rows=150000 rpm=25559 retries=0 eta~131min
+  200,000 rows | peg_hits=35 nutloaf=12
+[heartbeat] 13:47:10 rows=200000 rpm=25898 retries=0 eta~127min
+  250,000 rows | peg_hits=40 nutloaf=18
+[heartbeat] 13:49:09 rows=250000 rpm=25395 retries=0 eta~128min
+  300,000 rows | peg_hits=43 nutloaf=21
+[heartbeat] 13:51:08 rows=300000 rpm=25151 retries=0 eta~127min
+  350,000 rows | peg_hits=49 nutloaf=22
+[heartbeat] 13:53:09 rows=350000 rpm=24980 retries=0 eta~126min
+  400,000 rows | peg_hits=54 nutloaf=23
+[heartbeat] 13:55:07 rows=400000 rpm=25113 retries=0 eta~123min
+  450,000 rows | peg_hits=63 nutloaf=24
+[heartbeat] 13:57:05 rows=450000 rpm=25477 retries=0 eta~120min
+  500,000 rows | peg_hits=76 nutloaf=27
+[heartbeat] 13:59:08 rows=500000 rpm=24946 retries=0 eta~120min

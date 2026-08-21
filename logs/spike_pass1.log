@@ -1,0 +1,82 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Pass 1 — author-literal sweep (pages ALL rows by PK, filters client-side)
+  Resuming from record_id 0
+  1,000 total rows | 0 handles | 0s
+  100,000 total rows | 104 handles | 41s
+  101,000 total rows | 104 handles | 42s
+  200,000 total rows | 169 handles | 80s
+  201,000 total rows | 172 handles | 81s
+  300,000 total rows | 476 handles | 122s
+  301,000 total rows | 479 handles | 123s
+  400,000 total rows | 577 handles | 165s
+  401,000 total rows | 577 handles | 165s
+  500,000 total rows | 604 handles | 211s
+  501,000 total rows | 605 handles | 212s
+  600,000 total rows | 675 handles | 255s
+  601,000 total rows | 675 handles | 255s
+  700,000 total rows | 688 handles | 295s
+  701,000 total rows | 688 handles | 295s
+  800,000 total rows | 738 handles | 335s
+  801,000 total rows | 738 handles | 335s
+  900,000 total rows | 754 handles | 378s
+  901,000 total rows | 755 handles | 379s
+  1,000,000 total rows | 791 handles | 422s
+  1,001,000 total rows | 791 handles | 423s
+  1,100,000 total rows | 864 handles | 466s
+  1,101,000 total rows | 864 handles | 466s
+  1,200,000 total rows | 910 handles | 512s
+  1,201,000 total rows | 912 handles | 512s
+  1,300,000 total rows | 989 handles | 563s
+  1,301,000 total rows | 989 handles | 563s
+  1,400,000 total rows | 1,068 handles | 605s
+  1,401,000 total rows | 1,068 handles | 605s
+  1,500,000 total rows | 1,136 handles | 647s
+  1,501,000 total rows | 1,137 handles | 647s
+  1,600,000 total rows | 1,192 handles | 691s
+  1,601,000 total rows | 1,192 handles | 691s
+  1,700,000 total rows | 1,217 handles | 734s
+  1,701,000 total rows | 1,217 handles | 734s
+  1,800,000 total rows | 1,217 handles | 774s
+  1,801,000 total rows | 1,217 handles | 775s
+  1,900,000 total rows | 1,217 handles | 818s
+  1,901,000 total rows | 1,217 handles | 818s
+  2,000,000 total rows | 1,217 handles | 864s
+  2,001,000 total rows | 1,217 handles | 864s
+  2,100,000 total rows | 1,217 handles | 911s
+  2,101,000 total rows | 1,217 handles | 912s
+  2,200,000 total rows | 1,217 handles | 954s
+  2,201,000 total rows | 1,217 handles | 954s
+  2,300,000 total rows | 1,217 handles | 1011s
+  2,301,000 total rows | 1,217 handles | 1012s
+  2,400,000 total rows | 1,217 handles | 1057s
+  2,401,000 total rows | 1,217 handles | 1057s
+  2,500,000 total rows | 1,217 handles | 1108s
+  2,501,000 total rows | 1,217 handles | 1109s
+  2,600,000 total rows | 1,217 handles | 1166s
+  2,601,000 total rows | 1,217 handles | 1169s
+  2,700,000 total rows | 1,217 handles | 1226s
+  2,701,000 total rows | 1,217 handles | 1226s
+  2,800,000 total rows | 1,217 handles | 1274s
+  2,801,000 total rows | 1,217 handles | 1275s
+  2,900,000 total rows | 1,217 handles | 1318s
+  2,901,000 total rows | 1,217 handles | 1319s
+  3,000,000 total rows | 1,217 handles | 1370s
+  3,001,000 total rows | 1,217 handles | 1370s
+  3,100,000 total rows | 1,217 handles | 1425s
+  3,101,000 total rows | 1,217 handles | 1426s
+  3,200,000 total rows | 1,217 handles | 1472s
+  3,201,000 total rows | 1,217 handles | 1473s
+  3,300,000 total rows | 1,217 handles | 1517s
+  3,301,000 total rows | 1,217 handles | 1517s
+  3,400,000 total rows | 1,217 handles | 1570s
+  3,401,000 total rows | 1,217 handles | 1571s
+
+Total rows scanned: 3,455,237
+Distinct non-Anonymous handles: 1,217
+Saved 1217 handles → /Users/jcohen217@cable.comcast.com/datalounge-archive/output/spike_pass1_authors.json
+  Handles in >= 10 distinct threads: 2
+  Handles in >= 5 distinct threads: 5
+  Handles in >= 3 distinct threads: 12
+  Handles in >= 2 distinct threads: 31
+  Handles in >= 1 distinct threads: 1217

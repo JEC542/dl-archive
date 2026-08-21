@@ -1,0 +1,265 @@
+{
+  "embedding_cost_usd": 0.0172,
+  "total_tokens": 860058,
+  "n_threads_embedded": 2000,
+  "min_posts_per_thread_threshold": 3,
+  "umap_settings": {
+    "n_components": 5,
+    "n_neighbors": 10,
+    "metric": "cosine"
+  },
+  "hdbscan_settings": {
+    "min_cluster_size": 15,
+    "min_samples": 5
+  },
+  "thread_level_results": {
+    "n_clusters": 29,
+    "n_noise": 601,
+    "noise_pct": 30.0,
+    "clustered_pct": 70.0,
+    "top_10_cluster_sizes": [
+      192,
+      126,
+      83,
+      73,
+      68,
+      59,
+      56,
+      54,
+      44,
+      44
+    ]
+  },
+  "post_level_baseline": {
+    "n_posts": 50000,
+    "n_clusters": 166,
+    "noise_pct": 56.6,
+    "clustered_pct": 43.4
+  },
+  "comparison": {
+    "noise_reduction": 26.6,
+    "verdict": "Thread-level embedding REDUCES noise significantly \u2014 thread is the better unit."
+  },
+  "top_clusters": [
+    {
+      "cluster_id": 2,
+      "size": 192,
+      "sample_thread_ids": [
+        28885478,
+        13361599,
+        33466322,
+        6217741,
+        34839282
+      ]
+    },
+    {
+      "cluster_id": 22,
+      "size": 126,
+      "sample_thread_ids": [
+        14442767,
+        34840353,
+        30746876,
+        6021912,
+        24382382
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "size": 83,
+      "sample_thread_ids": [
+        12885269,
+        23381176,
+        34385048,
+        9441672,
+        33421604
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "size": 73,
+      "sample_thread_ids": [
+        27398325,
+        33929979,
+        26598597,
+        29813815,
+        34837266
+      ]
+    },
+    {
+      "cluster_id": 21,
+      "size": 68,
+      "sample_thread_ids": [
+        6207566,
+        30205080,
+        18793151,
+        18660451,
+        30173702
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "size": 59,
+      "sample_thread_ids": [
+        9615488,
+        5702992,
+        7834951,
+        32903324,
+        9912601
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "size": 56,
+      "sample_thread_ids": [
+        35182511,
+        32958692,
+        28423176,
+        14258208,
+        15527045
+      ]
+    },
+    {
+      "cluster_id": 26,
+      "size": 54,
+      "sample_thread_ids": [
+        9732519,
+        9699602,
+        18795613,
+        20060135,
+        29731584
+      ]
+    },
+    {
+      "cluster_id": 17,
+      "size": 44,
+      "sample_thread_ids": [
+        31641428,
+        27967117,
+        27013440,
+        32029809,
+        7987537
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "size": 44,
+      "sample_thread_ids": [
+        29235746,
+        19738285,
+        16984123,
+        25240540,
+        27039090
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "size": 42,
+      "sample_thread_ids": [
+        20189285,
+        30685397,
+        31178798,
+        26596365,
+        33465815
+      ]
+    },
+    {
+      "cluster_id": 24,
+      "size": 41,
+      "sample_thread_ids": [
+        14303698,
+        9038129,
+        10130779,
+        9193451,
+        11505507
+      ]
+    },
+    {
+      "cluster_id": 18,
+      "size": 40,
+      "sample_thread_ids": [
+        29784255,
+        35279800,
+        13324688,
+        23835117,
+        24777746
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "size": 40,
+      "sample_thread_ids": [
+        25622710,
+        22183758,
+        24595907,
+        11126611,
+        25757765
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "size": 40,
+      "sample_thread_ids": [
+        16973085,
+        28992733,
+        23369519,
+        6150525,
+        24458747
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "size": 38,
+      "sample_thread_ids": [
+        33014437,
+        34827277,
+        28431389,
+        27466529,
+        12499358
+      ]
+    },
+    {
+      "cluster_id": 27,
+      "size": 37,
+      "sample_thread_ids": [
+        36226922,
+        30731581,
+        27520593,
+        34830132,
+        34381119
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "size": 36,
+      "sample_thread_ids": [
+        9645482,
+        22480963,
+        7398609,
+        30640247,
+        18350635
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "size": 36,
+      "sample_thread_ids": [
+        32034704,
+        28423156,
+        26118781,
+        28874335,
+        24931799
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "size": 35,
+      "sample_thread_ids": [
+        34839906,
+        28369369,
+        31583930,
+        35267173,
+        28839020
+      ]
+    }
+  ]
+}

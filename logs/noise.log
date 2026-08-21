@@ -1,0 +1,24 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 2.5 — Q2: Noise diagnosis
+Noise posts: 28,318
+Clustered posts: 21,682
+
+[Check A] Fetching 100 random noise posts...
+  Fetched 100 posts
+  Categorizing with GPT-4o-mini...
+  Category split: {'substantive': 71, 'one_liner': 26, 'unknown': 1, 'meta': 2}
+
+[Check B] Thread overlap hypothesis...
+  Total noise posts: 28,318
+  Noise posts in a thread that ALSO has clustered posts: 26,551 (93.8%)
+  Noise posts in fully-unclustered threads: 1,767
+  Noise posts with no thread_id: 0
+  Distinct thread_ids in noise: 3,036
+  Distinct thread_ids in clustered: 2,633
+
+Check A verdict: Of 100 random noise posts: 26 one-liners, 71 substantive, 2 meta. SIGNIFICANT SIGNAL LOSS — many substantive posts in noise. Method is losing content.
+Check B verdict: 93.8% of noise posts (26,551) share a thread_id with ≥1 clustered post. HIGH OVERLAP — noise posts are diffuse replies inside coherent threads. Thread-level embedding is likely to improve coverage and reduce effective noise rate.
+
+Saved: /Users/jcohen217@cable.comcast.com/datalounge-archive/output/noise_sample.json
+Saved: /Users/jcohen217@cable.comcast.com/datalounge-archive/output/noise_summary.json

@@ -1,0 +1,53 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 2.5 — Methods B & C: Handle detection + voice scatter
+Sample: 50,000 posts, cluster map: 50,000
+
+[Method B] Fetching author field for sample...
+  Author fetch: 5,000/50,000...
+  Author fetch: 10,000/50,000...
+  Author fetch: 15,000/50,000...
+  Author fetch: 20,000/50,000...
+  Author fetch: 25,000/50,000...
+  Author fetch: 30,000/50,000...
+  Author fetch: 35,000/50,000...
+  Author fetch: 40,000/50,000...
+  Author fetch: 45,000/50,000...
+  Total posts with author data: 50,000
+  Non-Anonymous posts in sample: 2,956
+  Distinct non-Anonymous handles in sample: 154
+  Top handles: [('DL Icon Jane Sanders', 151), ('Never going to Shitcouver', 147), ("What's new, Pussycat? Whoa whoa whoa whoa oooh", 132), ('Stella Kowalski', 110), ("STREISAND''S HUMBLE SERVANT", 108), ('Rob Lowe', 95), ('Carry on, bitches', 94), ('mean old lady', 90), ('Mama Topole', 85), ('Your turn', 84)]
+
+[Method B] Querying full corpus for non-Anonymous authors...
+  Full corpus non-Anonymous posts: None
+  Corpus too large to paginate fully — sampling first 50k non-anon posts
+  Non-anon corpus: fetched 10,000...
+  Corpus non-anon fetch failed at offset 14000: 500
+  Distinct handles in corpus fetch: 144
+  Top corpus handles: [('the talking hat', 601), ('Bored2', 601), ('9PM on TNT, holla!', 584), ('Zachary Quinto', 575), ('Your turn', 367), ('Fat frauen flattens family', 354), ('Sappho', 317), ('Office worker in a tizzy', 305), ("Simon Halls's Bag of Oranges", 284), ('Hal Rockland', 265)]
+
+[Method B] Searching post bodies for persona signatures...
+  Body search 'Helen Lawson': 18 hits
+  Body search 'Peg the': 1 hits
+  Body search 'as Peg,': 0 hits
+  Body search 'Dionne Warwick': 5 hits
+  Body search 'posting as': 3 hits
+  Body search 'Valley of the Dolls': 3 hits
+  Body search 'Freeper Madness': 0 hits
+
+[Method C] Checking voice scatter for top handles...
+  DL Icon Jane Sanders: 151 posts, 8 clusters, 50 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  Never going to Shitcouver: 147 posts, 12 clusters, 47 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  What's new, Pussycat? Whoa whoa whoa whoa oooh: 132 posts, 12 clusters, 85 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  Stella Kowalski: 110 posts, 8 clusters, 26 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  STREISAND''S HUMBLE SERVANT: 108 posts, 16 clusters, 72 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  Rob Lowe: 95 posts, 10 clusters, 79 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  Carry on, bitches: 94 posts, 11 clusters, 57 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  mean old lady: 90 posts, 11 clusters, 35 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  Mama Topole: 85 posts, 10 clusters, 60 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+  Your turn: 84 posts, 9 clusters, 40 noise — SCATTERED — voice phenomenon, not detectable by content embedding
+
+Verdict B: Sample: 2956 non-Anonymous posts across 154 distinct handles. Full corpus: None total non-Anonymous posts (fetched 14000). Top handles: ['DL Icon Jane Sanders', 'Never going to Shitcouver', "What's new, Pussycat? Whoa whoa whoa whoa oooh", 'Stella Kowalski', "STREISAND''S HUMBLE SERVANT"]. Body signature hits: {'Helen Lawson': 18, 'Peg the': 1, 'as Peg,': 0, 'Dionne Warwick': 5, 'posting as': 3, 'Valley of the Dolls': 3, 'Freeper Madness': 0}.
+Verdict C: 10/10 of top handles are scatter-distributed across clusters. Personas are a VOICE phenomenon — content embedding alone cannot surface them. Full build needs separate signature/stylometric detection.
+
+Saved: /Users/jcohen217@cable.comcast.com/datalounge-archive/output/handles_report.json

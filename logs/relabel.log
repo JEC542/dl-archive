@@ -1,0 +1,345 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 2.5 — Method A: Re-labeling 166 clusters
+Clusters to re-label: 166
+  [1/166] cluster 120 (size=2492) v1='Closeted Celebrities and Gay Identity'
+    → 'celebrity sexuality speculation threads' [dl-native]
+  [2/166] cluster 159 (size=759) v1='Oscar snubs and diva critiques'
+    → 'celebrity performance critique threads' [dl-native]
+  [3/166] cluster 9 (size=718) v1='Royal Family Drama Queens'
+    → 'Royal Family gossip and drama' [dl-native]
+  [4/166] cluster 100 (size=686) v1='Clinton Drama and Political Meltdown'
+    → 'Clinton and Obama election threads' [subject]
+  [5/166] cluster 103 (size=596) v1='Celebrity Plastic Surgery Roast'
+    → 'plastic surgery gossip threads' [dl-native]
+  [6/166] cluster 153 (size=583) v1='TV show critiques and gossip'
+    → 'TV show discussion threads' [subject]
+  [7/166] cluster 71 (size=453) v1='Celebrity Crime Conspiracies'
+    → 'murder mystery speculation threads' [subject]
+  [8/166] cluster 130 (size=430) v1='campy commentary and snarky banter'
+    → 'thread interactions and responses' [dl-native]
+  [9/166] cluster 64 (size=392) v1='Hollywood's Creepy Predators Club'
+    → 'discussions on celebrity predators' [subject]
+  [10/166] cluster 45 (size=358) v1='ghost stories and paranormal experiences'
+    → 'ghost stories and paranormal experiences' [dl-native]
+  [11/166] cluster 122 (size=299) v1='office food wars and potluck drama'
+    → 'potluck drama threads' [dl-native]
+  [12/166] cluster 89 (size=285) v1='nostalgic gay bar memories'
+    → 'nostalgic gay bar stories' [dl-native]
+  [13/166] cluster 99 (size=231) v1='Trump derangement syndrome threads'
+    → 'Trump obsession threads' [dl-native]
+  [14/166] cluster 117 (size=228) v1='Thread Resurrection and Nostalgia'
+    → 'thread resurrection and nostalgia threads' [dl-native]
+  [15/166] cluster 123 (size=210) v1='porn star gossip and critiques'
+    → 'porn actor discussions and critiques' [dl-native]
+  [16/166] cluster 1 (size=208) v1='wedding gift etiquette debates'
+    → 'wedding gift etiquette threads' [dl-native]
+  [17/166] cluster 6 (size=204) v1='Ryan and Simon's Campy Drama'
+    → 'Ryan Seacrest and Simon Cowell threads' [dl-native]
+  [18/166] cluster 129 (size=204) v1='Hollywood career trainwrecks'
+    → 'celebrity career decline discussions' [dl-native]
+  [19/166] cluster 73 (size=193) v1='COVID-19 Panic and Acceptance Threads'
+    → 'COVID-19 panic and response threads' [subject]
+  [20/166] cluster 150 (size=183) v1='rock star gaydar and rumors'
+    → 'gay rock star speculation threads' [dl-native]
+  [21/166] cluster 127 (size=182) v1='Troll Wars and Block Lists'
+    → 'troll call-out threads' [dl-native]
+  [22/166] cluster 31 (size=180) v1='Pet Rescue Drama and Neighbor Wars'
+    → 'pet adoption and neighbor drama threads' [dl-native]
+  [23/166] cluster 146 (size=179) v1='jockstrap obsession'
+    → 'jockstrap and body critique threads' [dl-native]
+  [24/166] cluster 83 (size=177) v1='9/11 chaos and confusion'
+    → 'September 11th attacks live updates' [subject]
+  [25/166] cluster 60 (size=172) v1='Top vs Bottom Debates'
+    → 'top and bottom discussions' [dl-native]
+  [26/166] cluster 3 (size=171) v1='figure skating shade and gossip'
+    → 'figure skating gossip and drama threads' [dl-native]
+  [27/166] cluster 113 (size=166) v1='Hollywood's Closet Cases and Camp'
+    → 'Tom Cruise and Hollywood gossip threads' [dl-native]
+  [28/166] cluster 142 (size=155) v1='Hottie Worship and Thirsty Praise'
+    → 'hot guy appreciation threads' [dl-native]
+  [29/166] cluster 61 (size=150) v1='Racist Rants and Woke Wars'
+    → 'racism and cultural commentary threads' [dl-native]
+  [30/166] cluster 33 (size=150) v1='SNL skit debates and critiques'
+    → 'SNL sketch critique threads' [dl-native]
+  [31/166] cluster 105 (size=146) v1='Housewives and Reality Trash Talk'
+    → 'Real Housewives and Drag Race drama' [dl-native]
+  [32/166] cluster 148 (size=146) v1='Wig and Hair Drama'
+    → 'wig and hair discussion threads' [dl-native]
+  [33/166] cluster 163 (size=144) v1='Oscar gossip and film critiques'
+    → 'Oscar discussion threads' [dl-native]
+  [34/166] cluster 154 (size=139) v1='Diversity in Film Discussions'
+    → 'diversity in film casting discussions' [dl-native]
+  [35/166] cluster 131 (size=138) v1='thank yous and acknowledgments'
+    → 'thank you and appreciation threads' [dl-native]
+  [36/166] cluster 67 (size=135) v1='Insufferable Celebrity Meltdowns'
+    → 'bitchy celebrity critique threads' [dl-native]
+  [37/166] cluster 145 (size=133) v1='cock size speculation'
+    → 'cock size speculation threads' [dl-native]
+  [38/166] cluster 79 (size=131) v1='Reagan and the Mental Health Crisis'
+    → 'Reagan presidency critique threads' [subject]
+  [39/166] cluster 141 (size=128) v1='Celebrity Aging Roast'
+    → 'celebrity aging discussions' [dl-native]
+  [40/166] cluster 72 (size=127) v1='Rachel Maddow and Media Meltdown'
+    → 'Rachel Maddow shade threads' [dl-native]
+  [41/166] cluster 59 (size=126) v1='Creepy true crime tales'
+    → 'scary true crime tales threads' [dl-native]
+  [42/166] cluster 93 (size=124) v1='Streetcar Named Desire debates'
+    → 'Streetcar Named Desire analysis threads' [subject]
+  [43/166] cluster 82 (size=122) v1='Accents and Pronunciation Drama'
+    → 'pronunciation and accent threads' [dl-native]
+  [44/166] cluster 135 (size=120) v1='John and Paul's Complicated Love Affair'
+    → 'John and Paul relationship speculation' [dl-native]
+  [45/166] cluster 76 (size=120) v1='Obamacare and Capitalism Rants'
+    → 'healthcare and capitalism discussions' [subject]
+  [46/166] cluster 68 (size=119) v1='Vancouver Real Estate and Racism Rants'
+    → 'Vancouver housing and cultural issues' [subject]
+  [47/166] cluster 85 (size=119) v1='Subway and City Transit Rants'
+    → 'subway system complaints and comparisons' [dl-native]
+  [48/166] cluster 164 (size=115) v1='film snobbery and camp critiques'
+    → 'movie critique and nostalgia threads' [dl-native]
+  [49/166] cluster 7 (size=115) v1='Hot Guys in Commercials'
+    → 'hot guys in commercials threads' [dl-native]
+  [50/166] cluster 138 (size=115) v1='teenage sexual escapades'
+    → 'teen sexual experiences threads' [subject]
+  [51/166] cluster 15 (size=114) v1='Rob and Anderson's Hot Mess'
+    → 'Anderson Cooper and Rob speculation threads' [dl-native]
+  [52/166] cluster 162 (size=113) v1='Madonna vs. Gaga Showdown'
+    → 'Madonna vs. Lady Gaga debates' [dl-native]
+  [53/166] cluster 70 (size=112) v1='Celebrity Death Conspiracies'
+    → 'celebrity death speculation threads' [dl-native]
+  [54/166] cluster 55 (size=108) v1='Renner's messy love life'
+    → 'Jeremy Renner divorce drama threads' [dl-native]
+  [55/166] cluster 75 (size=108) v1='Larry King and Celebrity Gossip'
+    → 'Larry King and celebrity talk threads' [subject]
+  [56/166] cluster 90 (size=107) v1='Incestuous Fantasies and Taboo Talks'
+    → 'incest discussion threads' [subject]
+  [57/166] cluster 63 (size=107) v1='Putin and the Russian Trolls'
+    → 'Russian politics and trolling threads' [subject]
+  [58/166] cluster 53 (size=106) v1='AIDS and promiscuity debates'
+    → 'AIDS discussion and prevention threads' [subject]
+  [59/166] cluster 116 (size=105) v1='Legendary DL Threads'
+    → 'classic DL thread discussions' [dl-native]
+  [60/166] cluster 160 (size=97) v1='Divas and their vocal legacies'
+    → 'vocal talent comparisons threads' [dl-native]
+  [61/166] cluster 16 (size=97) v1='Timothée vs Armie Showdown'
+    → 'Timothée and Armie threads' [dl-native]
+  [62/166] cluster 84 (size=96) v1='Middle East Meltdown'
+    → 'Middle East conflict discussions' [subject]
+  [63/166] cluster 132 (size=96) v1='Teacher-Student Scandals'
+    → 'teacher-student affair stories' [subject]
+  [64/166] cluster 147 (size=94) v1='Celebrity Face Critiques'
+    → 'celebrity appearance critique threads' [dl-native]
+  [65/166] cluster 47 (size=93) v1='pedophilia debates and moral outrage'
+    → 'pedophilia and sexual abuse discussions' [subject]
+  [66/166] cluster 58 (size=92) v1='Celebrity Baby Drama'
+    → 'celebrity baby gossip threads' [dl-native]
+  [67/166] cluster 21 (size=91) v1='Joe and Bash shipping wars'
+    → 'Joe and Bash shipping threads' [dl-native]
+  [68/166] cluster 29 (size=88) v1='Jensen vs Jared fan wars'
+    → 'Jensen and Jared fan wars' [dl-native]
+  [69/166] cluster 104 (size=84) v1='Andrew and Mike drama'
+    → 'Andrew and Mike relationship drama threads' [dl-native]
+  [70/166] cluster 155 (size=84) v1='Broadway ballads and tearjerkers'
+    → 'favorite musical songs threads' [dl-native]
+  [71/166] cluster 88 (size=84) v1='Brits vs Yanks smackdowns'
+    → 'American vs British travel threads' [dl-native]
+  [72/166] cluster 19 (size=84) v1='Gia Carangi worship and critique'
+    → 'Gia Carangi discussion threads' [subject]
+  [73/166] cluster 62 (size=83) v1='Gossip Queens and Twitter Trash'
+    → 'gossip site discussions and critiques' [dl-native]
+  [74/166] cluster 66 (size=83) v1='Made in China fashion rants'
+    → 'quality of clothing and brands' [subject]
+  [75/166] cluster 28 (size=83) v1='Menopause and Medical Misadventures'
+    → 'menopause and health advice threads' [dl-native]
+  [76/166] cluster 54 (size=83) v1='kissing culture and male intimacy'
+    → 'kissing customs and cultural differences' [dl-native]
+  [77/166] cluster 107 (size=82) v1='Smell the Stink'
+    → 'body odor and smells threads' [dl-native]
+  [78/166] cluster 24 (size=82) v1='Eye Color Obsessions'
+    → 'eye color discussions and trivia' [subject]
+  [79/166] cluster 25 (size=82) v1='ethnic taste and racial discourse'
+    → 'ethnicity and dating preferences threads' [dl-native]
+  [80/166] cluster 140 (size=82) v1='Anal Sex Debates and Asshole Anatomy'
+    → 'anal sex discussion threads' [dl-native]
+  [81/166] cluster 121 (size=81) v1='culinary confessions and kitchen disasters'
+    → 'cooking and food discussion threads' [dl-native]
+  [82/166] cluster 56 (size=81) v1='Datalounge culture and community vibes'
+    → 'Datalounge community reflections' [dl-native]
+  [83/166] cluster 38 (size=80) v1='Annoying News Voices Rant'
+    → 'most annoying news and radio voices' [dl-native]
+  [84/166] cluster 144 (size=80) v1='Dane Cook's Fisting Fantasy'
+    → 'Dane Cook sexual obsession threads' [dl-native]
+  [85/166] cluster 137 (size=80) v1='first time masturbation stories'
+    → 'first time masturbation stories' [dl-native]
+  [86/166] cluster 46 (size=79) v1='Cheyenne Jackson drama club'
+    → 'Cheyenne Jackson gossip threads' [dl-native]
+  [87/166] cluster 134 (size=79) v1='Marilyn Monroe conspiracy theories'
+    → 'Marilyn Monroe discussion threads' [subject]
+  [88/166] cluster 40 (size=79) v1='BPD and Narcissism Chronicles'
+    → 'BPD and Narcissism Discussion Threads' [subject]
+  [89/166] cluster 152 (size=79) v1='Bea Arthur's Golden Girls Legacy'
+    → 'Bea Arthur and Golden Girls discussions' [subject]
+  [90/166] cluster 69 (size=78) v1='Celebrity Addiction Gossip'
+    → 'celebrity addiction discussion threads' [subject]
+  [91/166] cluster 51 (size=75) v1='Leo and Andrew's Showmance Drama'
+    → 'Leo and Andrew gossip threads' [dl-native]
+  [92/166] cluster 23 (size=74) v1='Jewish Identity and Celebrity Gossip'
+    → 'Jewish identity and stereotypes threads' [dl-native]
+  [93/166] cluster 114 (size=74) v1='Celebrity Gay Rumors and Obsessions'
+    → 'Celebrity gossip and speculation threads' [dl-native]
+  [94/166] cluster 97 (size=73) v1='Department Store Nostalgia'
+    → 'nostalgic department store memories' [dl-native]
+  [95/166] cluster 101 (size=72) v1='Skyline Showdown'
+    → 'American city skyline debate threads' [dl-native]
+  [96/166] cluster 2 (size=71) v1='Tennis Trash Talk and Player Teams'
+    → 'tennis fandom and player commentary' [subject]
+  [97/166] cluster 94 (size=71) v1='Lindsey Graham's Closet Chronicles'
+    → 'Lindsey Graham gay speculation threads' [dl-native]
+  [98/166] cluster 0 (size=71) v1='NASCAR Gossip and Closet Cases'
+    → 'NASCAR gay speculation threads' [dl-native]
+  [99/166] cluster 151 (size=70) v1='Lucy Ball Bashing Bonanza'
+    → 'Lucille Ball critique threads' [dl-native]
+  [100/166] cluster 106 (size=69) v1='Link Troubles and Browser Drama'
+    → 'link troubleshooting threads' [dl-native]
+  [101/166] cluster 157 (size=67) v1='Suzanne Somers and the 3's Company Drama'
+    → 'Suzanne Somers drama threads' [dl-native]
+  [102/166] cluster 14 (size=67) v1='Kevin Spacey gossip and judgment'
+    → 'Kevin Spacey discussion threads' [subject]
+  [103/166] cluster 44 (size=66) v1='Michael Jackson's Creepy Legacy'
+    → 'Michael Jackson abuse discussion threads' [subject]
+  [104/166] cluster 109 (size=65) v1='Buffy cast drama and Joss Whedon tea'
+    → 'Buffy cast drama and gossip threads' [dl-native]
+  [105/166] cluster 133 (size=65) v1='Boy Band Talentless Wonders'
+    → 'Shawn Mendes career critique threads' [subject]
+  [106/166] cluster 43 (size=65) v1='Hollywood's Flawed Icons and Bitter Truths'
+    → 'Hollywood celebrity critique threads' [dl-native]
+  [107/166] cluster 165 (size=65) v1='movies that traumatized us'
+    → 'movies that fucked you up' [dl-native]
+  [108/166] cluster 49 (size=64) v1='Star Trek fandom and drama'
+    → 'Star Trek fan discussions and critiques' [subject]
+  [109/166] cluster 27 (size=63) v1='Kidney Stone Pain Olympics'
+    → 'kidney stone pain discussions' [subject]
+  [110/166] cluster 37 (size=62) v1='Southern Identity Debates'
+    → 'Southern geography debate threads' [subject]
+  [111/166] cluster 41 (size=61) v1='Kardashian vs Hilton drama'
+    → 'Kardashian and Hilton family drama threads' [dl-native]
+  [112/166] cluster 81 (size=61) v1='whore talk and escort banter'
+    → 'whore discussions and terminology' [dl-native]
+  [113/166] cluster 108 (size=61) v1='Domestic Drama and Dishwashing Disasters'
+    → 'household tips and product rants' [dl-native]
+  [114/166] cluster 92 (size=59) v1='hookup culture and rentboy tales'
+    → 'rentboy and hookup culture threads' [dl-native]
+  [115/166] cluster 39 (size=59) v1='Hayden vs Luke Gay Wars'
+    → 'Hayden Christensen and Luke McFarlane rumors' [dl-native]
+  [116/166] cluster 125 (size=58) v1='Autocorrect Follies and Tech Woes'
+    → 'autocorrect and typing mishaps threads' [dl-native]
+  [117/166] cluster 124 (size=57) v1='Oops, Wrong Thread Moments'
+    → 'oops, wrong thread apologies' [dl-native]
+  [118/166] cluster 118 (size=57) v1='Redford vs. Lemmon Showdown'
+    → 'Robert Redford and Barbra Streisand threads' [subject]
+  [119/166] cluster 95 (size=56) v1='Cunty Wives and Useless Husbands'
+    → 'women and men relationship dynamics' [subject]
+  [120/166] cluster 20 (size=55) v1='Sharon Stone and Sophia Loren gossip'
+    → 'Sharon Stone and Sophia Loren threads' [dl-native]
+  [121/166] cluster 96 (size=55) v1='mall nostalgia and disdain'
+    → 'mall nostalgia and commentary threads' [subject]
+  [122/166] cluster 4 (size=55) v1='Keanu Reeves gossip and speculation'
+    → 'Keanu Reeves gay rumors threads' [dl-native]
+  [123/166] cluster 156 (size=54) v1='Whitney's Wild Ride'
+    → 'Whitney Houston drug and sexuality discussions' [dl-native]
+  [124/166] cluster 13 (size=53) v1='Tyler's Love Life and Sexuality'
+    → 'Tyler and Wyatt relationship speculation' [dl-native]
+  [125/166] cluster 139 (size=53) v1='Debbie Reynolds and her entourage'
+    → 'Debbie Reynolds and celebrity looks threads' [subject]
+  [126/166] cluster 17 (size=52) v1='Archie and Jughead casting debates'
+    → 'Archie Comics TV adaptation threads' [subject]
+  [127/166] cluster 48 (size=52) v1='Soap Star Gossip and Blind Items'
+    → 'celebrity gossip and speculation threads' [dl-native]
+  [128/166] cluster 80 (size=52) v1='Trump and Epstein conspiracy theories'
+    → 'Trump and Epstein conspiracy threads' [dl-native]
+  [129/166] cluster 30 (size=51) v1='substance-fueled chaos'
+    → 'substance use and addiction threads' [dl-native]
+  [130/166] cluster 119 (size=51) v1='Gale Harold speculation threads'
+    → 'Gale Harold sexuality speculation threads' [dl-native]
+  [131/166] cluster 52 (size=51) v1='Dysfunctional Holiday Family Dramas'
+    → 'toxic family Christmas stories' [dl-native]
+  [132/166] cluster 12 (size=51) v1='Benzos and Booze Banter'
+    → 'benzodiazepine discussion threads' [subject]
+  [133/166] cluster 35 (size=50) v1='Dick Van Dyke vs Carol Burnett debates'
+    → 'Dick Van Dyke and Carol Burnett threads' [subject]
+  [134/166] cluster 136 (size=49) v1='Mammy and Scarlett debates'
+    → 'Gone with the Wind character debates' [subject]
+  [135/166] cluster 65 (size=49) v1='Frat Hazing and Cover-Up Culture'
+    → 'Penn State fraternity culture threads' [subject]
+  [136/166] cluster 34 (size=48) v1='Pics Please! Thirsty Threads'
+    → 'pics and photo requests threads' [dl-native]
+  [137/166] cluster 111 (size=48) v1='Madden and Froy drama'
+    → 'celebrity relationship speculation threads' [dl-native]
+  [138/166] cluster 158 (size=48) v1='Annie Lennox and the Christmas Catastrophe'
+    → 'Annie Lennox and Joni Mitchell threads' [subject]
+  [139/166] cluster 22 (size=48) v1='Lesbian Bar Economics'
+    → 'lesbian bar survival discussions' [dl-native]
+  [140/166] cluster 86 (size=47) v1='Flynn and Power fantasies'
+    → 'Errol Flynn and Tyrone Power threads' [dl-native]
+  [141/166] cluster 8 (size=47) v1='ghost hunting and library finds'
+    → 'book and media discussion threads' [subject]
+  [142/166] cluster 77 (size=47) v1='Libertarianism: The White Guy Delusion'
+    → 'libertarianism discussion threads' [subject]
+  [143/166] cluster 78 (size=46) v1='Fashion Police: The Dress Debacle'
+    → 'fashion critique threads' [dl-native]
+  [144/166] cluster 57 (size=46) v1='James Dean vs. Rob Lowe debates'
+    → 'James Dean vs. Rob Lowe threads' [dl-native]
+  [145/166] cluster 98 (size=46) v1='Hometown nostalgia and escape stories'
+    → 'hometown nostalgia and relocation stories' [subject]
+  [146/166] cluster 102 (size=46) v1='Shithole Town Showdown'
+    → 'shady city critiques and comparisons' [dl-native]
+  [147/166] cluster 87 (size=46) v1='Nordic Happiness vs. American Realities'
+    → 'Nordic happiness vs. American prosperity debates' [subject]
+  [148/166] cluster 74 (size=46) v1='Ben Platt ticket drama'
+    → 'Ben Platt concert ticket drama' [dl-native]
+  [149/166] cluster 149 (size=46) v1='Judy Garland and her legacy'
+    → 'Judy Garland discussion threads' [subject]
+  [150/166] cluster 161 (size=45) v1='Janet vs Madonna smackdowns'
+    → 'Madonna vs. Janet Jackson stan wars' [dl-native]
+  [151/166] cluster 110 (size=45) v1='Delivery Drama in NYC'
+    → 'delivery drama threads' [dl-native]
+  [152/166] cluster 112 (size=45) v1='Carly Simon family drama'
+    → 'Carly Simon and James Taylor threads' [subject]
+  [153/166] cluster 115 (size=44) v1='DL's Laugh Riot Classics'
+    → 'hilarious thread reactions' [dl-native]
+  [154/166] cluster 11 (size=43) v1='Mr. Rogers Love-Hate Club'
+    → 'Mr. Rogers nostalgia and critique threads' [subject]
+  [155/166] cluster 126 (size=43) v1='Liza Minnelli worship'
+    → 'Liza Minnelli appreciation threads' [dl-native]
+  [156/166] cluster 36 (size=43) v1='Plus-Size Fashion Follies'
+    → 'plus-size fashion advice threads' [dl-native]
+  [157/166] cluster 18 (size=43) v1='Babs vs Nancita smackdowns'
+    → 'Barbara and Nancy Reagan shade threads' [dl-native]
+  [158/166] cluster 10 (size=43) v1='Mormon household help debates'
+    → 'Mormon household help discussions' [subject]
+  [159/166] cluster 5 (size=43) v1='Bonding Over Bond's Downfall'
+    → 'James Bond casting controversy threads' [dl-native]
+  [160/166] cluster 143 (size=42) v1='Streisand's Campy Career Critiques'
+    → 'Barbra Streisand discussion threads' [subject]
+  [161/166] cluster 128 (size=41) v1='Idiot Wars'
+    → 'stupid poster call-out threads' [dl-native]
+  [162/166] cluster 50 (size=41) v1='Garbo, Merman, and Hollywood Gossip'
+    → 'Garbo and Merman marriage gossip' [dl-native]
+  [163/166] cluster 32 (size=41) v1='Celebrity Stink Chronicles'
+    → 'celebrity body odor threads' [dl-native]
+  [164/166] cluster 26 (size=41) v1='Doctors and Medical Shenanigans'
+    → 'medical profession shade threads' [dl-native]
+  [165/166] cluster 42 (size=41) v1='Jon Hamm obsession and speculation'
+    → 'Jon Hamm obsession threads' [dl-native]
+  [166/166] cluster 91 (size=40) v1='Nipple Sensitivity Chronicles'
+    → 'nipple sensitivity discussion threads' [subject]
+
+── Re-label summary ──
+Kind distribution: {'subject': 52, 'dl-native': 114, 'bit-persona': 0, 'unknown': 0}
+bit-persona clusters found: 0
+Kind changes from v1: 71
+Labels flagged: 0
+
+Saved: /Users/jcohen217@cable.comcast.com/datalounge-archive/output/cluster_labels_v2.json
+Saved: /Users/jcohen217@cable.comcast.com/datalounge-archive/output/relabel_summary.json

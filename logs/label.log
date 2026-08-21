@@ -1,0 +1,390 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 2 — Labeling clusters
+Clusters to label: 166
+  [1/166] cluster 120 (size=2492)
+  Cluster 120 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 120 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 120 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 120 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+    → FAILED to label
+  [2/166] cluster 159 (size=759)
+  Cluster 159 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 159 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 159 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 159 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+    → FAILED to label
+  [3/166] cluster 9 (size=718)
+  Cluster 9 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 9 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 9 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 9 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+    → FAILED to label
+  [4/166] cluster 100 (size=686)
+  Cluster 100 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 100 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 100 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 100 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+    → FAILED to label
+  [5/166] cluster 103 (size=596)
+  Cluster 103 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 103 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 103 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 103 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+    → FAILED to label
+  [6/166] cluster 153 (size=583)
+  Cluster 153 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 153 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 153 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 153 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+    → FAILED to label
+  [7/166] cluster 71 (size=453)
+  Cluster 71 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 71 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 71 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 71 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+    → FAILED to label
+  [8/166] cluster 130 (size=430)
+  Cluster 130 attempt 1 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 10s
+  Cluster 130 attempt 2 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 20s
+  Cluster 130 attempt 3 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 30s
+  Cluster 130 attempt 4 error: "Could not resolve authentication method. Expected either api_key or auth_token to be set. Or for one of the `X-Api-Key` or `Authorization` headers to be explicitly omitted", waiting 40s
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Phase 2 — Labeling clusters
+Clusters to label: 166
+  [1/166] cluster 120 (size=2492)
+    → Closeted Celebrities and Gay Identity [subject]
+  [2/166] cluster 159 (size=759)
+    → Oscar snubs and diva critiques [dl-native]
+  [3/166] cluster 9 (size=718)
+    → Royal Family Drama Queens [subject]
+  [4/166] cluster 100 (size=686)
+    → Clinton Drama and Political Meltdown [subject]
+  [5/166] cluster 103 (size=596)
+    → Celebrity Plastic Surgery Roast [dl-native]
+  [6/166] cluster 153 (size=583)
+    → TV show critiques and gossip [subject]
+  [7/166] cluster 71 (size=453)
+    → Celebrity Crime Conspiracies [subject]
+  [8/166] cluster 130 (size=430)
+    → campy commentary and snarky banter [dl-native]
+  [9/166] cluster 64 (size=392)
+    → Hollywood's Creepy Predators Club [subject]
+  [10/166] cluster 45 (size=358)
+    → ghost stories and paranormal experiences [subject]
+  [11/166] cluster 122 (size=299)
+    → office food wars and potluck drama [dl-native]
+  [12/166] cluster 89 (size=285)
+    → nostalgic gay bar memories [subject]
+  [13/166] cluster 99 (size=231)
+    → Trump derangement syndrome threads [subject]
+  [14/166] cluster 117 (size=228)
+    → Thread Resurrection and Nostalgia [dl-native]
+  [15/166] cluster 123 (size=210)
+    → porn star gossip and critiques [subject]
+  [16/166] cluster 1 (size=208)
+    → wedding gift etiquette debates [subject]
+  [17/166] cluster 6 (size=204)
+    → Ryan and Simon's Campy Drama [dl-native]
+  [18/166] cluster 129 (size=204)
+    → Hollywood career trainwrecks [subject]
+  [19/166] cluster 73 (size=193)
+    → COVID-19 Panic and Acceptance Threads [subject]
+  [20/166] cluster 150 (size=183)
+    → rock star gaydar and rumors [dl-native]
+  [21/166] cluster 127 (size=182)
+    → Troll Wars and Block Lists [dl-native]
+  [22/166] cluster 31 (size=180)
+    → Pet Rescue Drama and Neighbor Wars [subject]
+  [23/166] cluster 146 (size=179)
+    → jockstrap obsession [dl-native]
+  [24/166] cluster 83 (size=177)
+    → 9/11 chaos and confusion [subject]
+  [25/166] cluster 60 (size=172)
+    → Top vs Bottom Debates [dl-native]
+  [26/166] cluster 3 (size=171)
+    → figure skating shade and gossip [subject]
+  [27/166] cluster 113 (size=166)
+    → Hollywood's Closet Cases and Camp [subject]
+  [28/166] cluster 142 (size=155)
+    → Hottie Worship and Thirsty Praise [dl-native]
+  [29/166] cluster 61 (size=150)
+    → Racist Rants and Woke Wars [subject]
+  [30/166] cluster 33 (size=150)
+    → SNL skit debates and critiques [subject]
+  [31/166] cluster 105 (size=146)
+    → Housewives and Reality Trash Talk [dl-native]
+  [32/166] cluster 148 (size=146)
+    → Wig and Hair Drama [subject]
+  [33/166] cluster 163 (size=144)
+    → Oscar gossip and film critiques [subject]
+  [34/166] cluster 154 (size=139)
+    → Diversity in Film Discussions [subject]
+  [35/166] cluster 131 (size=138)
+    → thank yous and acknowledgments [dl-native]
+  [36/166] cluster 67 (size=135)
+    → Insufferable Celebrity Meltdowns [dl-native]
+  [37/166] cluster 145 (size=133)
+    → cock size speculation [dl-native]
+  [38/166] cluster 79 (size=131)
+    → Reagan and the Mental Health Crisis [subject]
+  [39/166] cluster 141 (size=128)
+    → Celebrity Aging Roast [dl-native]
+  [40/166] cluster 72 (size=127)
+    → Rachel Maddow and Media Meltdown [dl-native]
+  [41/166] cluster 59 (size=126)
+    → Creepy true crime tales [subject]
+  [42/166] cluster 93 (size=124)
+    → Streetcar Named Desire debates [subject]
+  [43/166] cluster 82 (size=122)
+    → Accents and Pronunciation Drama [subject]
+  [44/166] cluster 135 (size=120)
+    → John and Paul's Complicated Love Affair [subject]
+  [45/166] cluster 76 (size=120)
+    → Obamacare and Capitalism Rants [subject]
+  [46/166] cluster 68 (size=119)
+    → Vancouver Real Estate and Racism Rants [subject]
+  [47/166] cluster 85 (size=119)
+    → Subway and City Transit Rants [subject]
+  [48/166] cluster 164 (size=115)
+    → film snobbery and camp critiques [dl-native]
+  [49/166] cluster 7 (size=115)
+    → Hot Guys in Commercials [dl-native]
+  [50/166] cluster 138 (size=115)
+    → teenage sexual escapades [subject]
+  [51/166] cluster 15 (size=114)
+    → Rob and Anderson's Hot Mess [subject]
+  [52/166] cluster 162 (size=113)
+    → Madonna vs. Gaga Showdown [subject]
+  [53/166] cluster 70 (size=112)
+    → Celebrity Death Conspiracies [subject]
+  [54/166] cluster 55 (size=108)
+    → Renner's messy love life [subject]
+  [55/166] cluster 75 (size=108)
+    → Larry King and Celebrity Gossip [subject]
+  [56/166] cluster 90 (size=107)
+    → Incestuous Fantasies and Taboo Talks [subject]
+  [57/166] cluster 63 (size=107)
+    → Putin and the Russian Trolls [subject]
+  [58/166] cluster 53 (size=106)
+    → AIDS and promiscuity debates [subject]
+  [59/166] cluster 116 (size=105)
+    → Legendary DL Threads [dl-native]
+  [60/166] cluster 160 (size=97)
+    → Divas and their vocal legacies [subject]
+  [61/166] cluster 16 (size=97)
+    → Timothée vs Armie Showdown [dl-native]
+  [62/166] cluster 84 (size=96)
+    → Middle East Meltdown [subject]
+  [63/166] cluster 132 (size=96)
+    → Teacher-Student Scandals [subject]
+  [64/166] cluster 147 (size=94)
+    → Celebrity Face Critiques [subject]
+  [65/166] cluster 47 (size=93)
+    → pedophilia debates and moral outrage [subject]
+  [66/166] cluster 58 (size=92)
+    → Celebrity Baby Drama [subject]
+  [67/166] cluster 21 (size=91)
+    → Joe and Bash shipping wars [dl-native]
+  [68/166] cluster 29 (size=88)
+    → Jensen vs Jared fan wars [dl-native]
+  [69/166] cluster 104 (size=84)
+    → Andrew and Mike drama [subject]
+  [70/166] cluster 155 (size=84)
+    → Broadway ballads and tearjerkers [subject]
+  [71/166] cluster 88 (size=84)
+    → Brits vs Yanks smackdowns [dl-native]
+  [72/166] cluster 19 (size=84)
+    → Gia Carangi worship and critique [subject]
+  [73/166] cluster 62 (size=83)
+    → Gossip Queens and Twitter Trash [dl-native]
+  [74/166] cluster 66 (size=83)
+    → Made in China fashion rants [subject]
+  [75/166] cluster 28 (size=83)
+    → Menopause and Medical Misadventures [subject]
+  [76/166] cluster 54 (size=83)
+    → kissing culture and male intimacy [subject]
+  [77/166] cluster 107 (size=82)
+    → Smell the Stink [dl-native]
+  [78/166] cluster 24 (size=82)
+    → Eye Color Obsessions [subject]
+  [79/166] cluster 25 (size=82)
+    → ethnic taste and racial discourse [subject]
+  [80/166] cluster 140 (size=82)
+    → Anal Sex Debates and Asshole Anatomy [subject]
+  [81/166] cluster 121 (size=81)
+    → culinary confessions and kitchen disasters [dl-native]
+  [82/166] cluster 56 (size=81)
+    → Datalounge culture and community vibes [dl-native]
+  [83/166] cluster 38 (size=80)
+    → Annoying News Voices Rant [subject]
+  [84/166] cluster 144 (size=80)
+    → Dane Cook's Fisting Fantasy [dl-native]
+  [85/166] cluster 137 (size=80)
+    → first time masturbation stories [subject]
+  [86/166] cluster 46 (size=79)
+    → Cheyenne Jackson drama club [subject]
+  [87/166] cluster 134 (size=79)
+    → Marilyn Monroe conspiracy theories [subject]
+  [88/166] cluster 40 (size=79)
+    → BPD and Narcissism Chronicles [subject]
+  [89/166] cluster 152 (size=79)
+    → Bea Arthur's Golden Girls Legacy [subject]
+  [90/166] cluster 69 (size=78)
+    → Celebrity Addiction Gossip [subject]
+  [91/166] cluster 51 (size=75)
+    → Leo and Andrew's Showmance Drama [subject]
+  [92/166] cluster 23 (size=74)
+    → Jewish Identity and Celebrity Gossip [subject]
+  [93/166] cluster 114 (size=74)
+    → Celebrity Gay Rumors and Obsessions [dl-native]
+  [94/166] cluster 97 (size=73)
+    → Department Store Nostalgia [subject]
+  [95/166] cluster 101 (size=72)
+    → Skyline Showdown [subject]
+  [96/166] cluster 2 (size=71)
+    → Tennis Trash Talk and Player Teams [dl-native]
+  [97/166] cluster 94 (size=71)
+    → Lindsey Graham's Closet Chronicles [subject]
+  [98/166] cluster 0 (size=71)
+    → NASCAR Gossip and Closet Cases [subject]
+  [99/166] cluster 151 (size=70)
+    → Lucy Ball Bashing Bonanza [dl-native]
+  [100/166] cluster 106 (size=69)
+    → Link Troubles and Browser Drama [dl-native]
+  [101/166] cluster 157 (size=67)
+    → Suzanne Somers and the 3's Company Drama [subject]
+  [102/166] cluster 14 (size=67)
+    → Kevin Spacey gossip and judgment [subject]
+  [103/166] cluster 44 (size=66)
+    → Michael Jackson's Creepy Legacy [subject]
+  [104/166] cluster 109 (size=65)
+    → Buffy cast drama and Joss Whedon tea [dl-native]
+  [105/166] cluster 133 (size=65)
+    → Boy Band Talentless Wonders [subject]
+  [106/166] cluster 43 (size=65)
+    → Hollywood's Flawed Icons and Bitter Truths [subject]
+  [107/166] cluster 165 (size=65)
+    → movies that traumatized us [subject]
+  [108/166] cluster 49 (size=64)
+    → Star Trek fandom and drama [subject]
+  [109/166] cluster 27 (size=63)
+    → Kidney Stone Pain Olympics [dl-native]
+  [110/166] cluster 37 (size=62)
+    → Southern Identity Debates [subject]
+  [111/166] cluster 41 (size=61)
+    → Kardashian vs Hilton drama [subject]
+  [112/166] cluster 81 (size=61)
+    → whore talk and escort banter [dl-native]
+  [113/166] cluster 108 (size=61)
+    → Domestic Drama and Dishwashing Disasters [subject]
+  [114/166] cluster 92 (size=59)
+    → hookup culture and rentboy tales [subject]
+  [115/166] cluster 39 (size=59)
+    → Hayden vs Luke Gay Wars [subject]
+  [116/166] cluster 125 (size=58)
+    → Autocorrect Follies and Tech Woes [dl-native]
+  [117/166] cluster 124 (size=57)
+    → Oops, Wrong Thread Moments [dl-native]
+  [118/166] cluster 118 (size=57)
+    → Redford vs. Lemmon Showdown [subject]
+  [119/166] cluster 95 (size=56)
+    → Cunty Wives and Useless Husbands [subject]
+  [120/166] cluster 20 (size=55)
+    → Sharon Stone and Sophia Loren gossip [subject]
+  [121/166] cluster 96 (size=55)
+    → mall nostalgia and disdain [subject]
+  [122/166] cluster 4 (size=55)
+    → Keanu Reeves gossip and speculation [subject]
+  [123/166] cluster 156 (size=54)
+    → Whitney's Wild Ride [subject]
+  [124/166] cluster 13 (size=53)
+    → Tyler's Love Life and Sexuality [subject]
+  [125/166] cluster 139 (size=53)
+    → Debbie Reynolds and her entourage [subject]
+  [126/166] cluster 17 (size=52)
+    → Archie and Jughead casting debates [subject]
+  [127/166] cluster 48 (size=52)
+    → Soap Star Gossip and Blind Items [dl-native]
+  [128/166] cluster 80 (size=52)
+    → Trump and Epstein conspiracy theories [subject]
+  [129/166] cluster 30 (size=51)
+    → substance-fueled chaos [dl-native]
+  [130/166] cluster 119 (size=51)
+    → Gale Harold speculation threads [subject]
+  [131/166] cluster 52 (size=51)
+    → Dysfunctional Holiday Family Dramas [subject]
+  [132/166] cluster 12 (size=51)
+    → Benzos and Booze Banter [dl-native]
+  [133/166] cluster 35 (size=50)
+    → Dick Van Dyke vs Carol Burnett debates [subject]
+  [134/166] cluster 136 (size=49)
+    → Mammy and Scarlett debates [subject]
+  [135/166] cluster 65 (size=49)
+    → Frat Hazing and Cover-Up Culture [subject]
+  [136/166] cluster 34 (size=48)
+    → Pics Please! Thirsty Threads [dl-native]
+  [137/166] cluster 111 (size=48)
+    → Madden and Froy drama [subject]
+  [138/166] cluster 158 (size=48)
+    → Annie Lennox and the Christmas Catastrophe [subject]
+  [139/166] cluster 22 (size=48)
+    → Lesbian Bar Economics [subject]
+  [140/166] cluster 86 (size=47)
+    → Flynn and Power fantasies [dl-native]
+  [141/166] cluster 8 (size=47)
+    → ghost hunting and library finds [subject]
+  [142/166] cluster 77 (size=47)
+    → Libertarianism: The White Guy Delusion [subject]
+  [143/166] cluster 78 (size=46)
+    → Fashion Police: The Dress Debacle [subject]
+  [144/166] cluster 57 (size=46)
+    → James Dean vs. Rob Lowe debates [subject]
+  [145/166] cluster 98 (size=46)
+    → Hometown nostalgia and escape stories [subject]
+  [146/166] cluster 102 (size=46)
+    → Shithole Town Showdown [subject]
+  [147/166] cluster 87 (size=46)
+    → Nordic Happiness vs. American Realities [subject]
+  [148/166] cluster 74 (size=46)
+    → Ben Platt ticket drama [subject]
+  [149/166] cluster 149 (size=46)
+    → Judy Garland and her legacy [subject]
+  [150/166] cluster 161 (size=45)
+    → Janet vs Madonna smackdowns [subject]
+  [151/166] cluster 110 (size=45)
+    → Delivery Drama in NYC [subject]
+  [152/166] cluster 112 (size=45)
+    → Carly Simon family drama [subject]
+  [153/166] cluster 115 (size=44)
+    → DL's Laugh Riot Classics [dl-native]
+  [154/166] cluster 11 (size=43)
+    → Mr. Rogers Love-Hate Club [subject]
+  [155/166] cluster 126 (size=43)
+    → Liza Minnelli worship [subject]
+  [156/166] cluster 36 (size=43)
+    → Plus-Size Fashion Follies [dl-native]
+  [157/166] cluster 18 (size=43)
+    → Babs vs Nancita smackdowns [dl-native]
+  [158/166] cluster 10 (size=43)
+    → Mormon household help debates [subject]
+  [159/166] cluster 5 (size=43)
+    → Bonding Over Bond's Downfall [subject]
+  [160/166] cluster 143 (size=42)
+    → Streisand's Campy Career Critiques [dl-native]
+  [161/166] cluster 128 (size=41)
+    → Idiot Wars [dl-native]
+  [162/166] cluster 50 (size=41)
+    → Garbo, Merman, and Hollywood Gossip [subject]
+  [163/166] cluster 32 (size=41)
+    → Celebrity Stink Chronicles [dl-native]
+  [164/166] cluster 26 (size=41)
+    → Doctors and Medical Shenanigans [dl-native]
+  [165/166] cluster 42 (size=41)
+    → Jon Hamm obsession and speculation [dl-native]
+  [166/166] cluster 91 (size=40)
+    → Nipple Sensitivity Chronicles [subject]
+
+Done. 166 clusters labeled.
+Saved to /Users/jcohen217@cable.comcast.com/datalounge-archive/output/cluster_labels.json

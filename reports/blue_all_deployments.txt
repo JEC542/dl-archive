@@ -1,0 +1,2104 @@
+"I LIKE BLUE" — ALL DEPLOYMENTS
+matched_term == "i_like_blue" from spike_blue_pull.json (reading_queue i_like_blue).
+182 dated hits, chronological: 2011-03-25 → 2026-07-27.
+Bodies verbatim and complete. PRECEDING = the immediately prior post in the thread,
+included for every hit; tagged "explicit reply/quote" when the hit itself contains an
+R-number or [quote] marker, "no explicit ref" otherwise.
+REGISTER tags are heuristic and may be multiple or wrong — re-judge while reading.
+
+============================================================================
+
+2011-03-25  [R87]  thread 10281755  record 10287950  Maria Burton
+  TITLE: THE EXCLUSIVE ELIZABETH TAYLOR MEMORIAL CONDOLENCE AND MEMORY THREAD - VIPS ONLY, PLEASE
+  REGISTER: PLAIN
+  PRECEDING [R86] record 10287896 (no explicit ref):
+    | [quote]living on the dessicated tails of dead rats
+    | 
+    | Nice touch.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2012-01-09  [R2]  thread 11190334  record 11190750  Anonymous
+  TITLE: Frank Gumm, Judy Garland's Father Made Sexual Advances Towards Male Ushers And They Had To Flee The State
+  REGISTER: PLAIN
+  PRECEDING [R1] record 11190336 (no explicit ref):
+    | Judy Garland's father was gay...but never 'out'. There were several instances in a few different cities they lived in where he was caught either giving or receiving oral from one or more high school boys. See, he would open up theaters everywhere they moved--it was all he knew--the rumor was that he would let boys from the high school in for free, or let them come during closed hours and have sex. He loved his girls though so he stayed with his wife (who was also having an affair..with his best friend who's wife very ill and eventually died). Everyone overlooked what was going on because he was loved and admired throughout the town....and baby was going to be a star.
+    | 
+    | Source(s):
+    | 
+    | "Get Happy"-biography of Judy Garland
+    | 
+    | Long time Judy Garland fan
+    | 
+    | Offsite Link
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2012-02-24  [R39]  thread 11331040  record 11332248  Mrs. Johnstone
+  TITLE: Did Marilyn Monroe really say all those philosophical quotes?
+  REGISTER: FAKE-ATTRIBUTION
+  PRECEDING [R38] record 11332219 (no explicit ref):
+    | All thought must, directly or indirectly, by way of certain characters, relate ultimately to intuitions, and therefore, with us, to sensibility, because in no other way can an object be given to us.
+    | 
+    | - Marilyn Monroe
+
+I like blue.
+
+-Marilyn Monroe
+
+----------------------------------------------------------------------------
+
+2013-08-31  [R38]  thread 9886465  record 13117556  Anonymous
+  TITLE: Barbara Mandrell''s Son Goes Public About Being An Alcoholic!
+  REGISTER: RESHAPED
+  PRECEDING [R36] record 13117546 (no explicit ref):
+    | It appears he has also gone public about being his mental delusions that some invisible sky-fairy magically impregnated a virgin and then killed his grown offspring.
+
+Does he like blue? I like blue.
+
+----------------------------------------------------------------------------
+
+2014-10-04  [R243]  thread 14424021  record 14457332  Anonymous
+  TITLE: What Is The Funniest Post On DL That You Have Ever Read?
+  REGISTER: PLAIN
+  PRECEDING [R242] record 14457292 (no explicit ref):
+    | [quote]"Lizha" has never been funny. Talk about a one-note chord.
+    | 
+    | They are when she and Lorna are posting from Lorna's breakfast nook.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-14  [R12]  thread 15470868  record 15471025  Anonymous
+  TITLE: Best picture of Judy Garland and family... Evah!
+  REGISTER: PLAIN
+  PRECEDING [R11] record 15471002 (no explicit ref):
+    | R3 My thought exactly.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-20  [R3]  thread 15488874  record 15489065  Anonymous
+  TITLE: When I was five, i used the GREEN crayon to draw myself.
+  REGISTER: PLAIN
+  PRECEDING [R2] record 15488942 (no explicit ref):
+    | I used the orange crayon and now I identify as an old Braniff Airlines 747. I still haven't decided my favourite pronouns.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-23  [R29]  thread 15494746  record 15497066  Anonymous
+  TITLE: June 22,1969 -The day JUDY died.
+  REGISTER: PLAIN
+  PRECEDING [R28] record 15497065 (no explicit ref):
+    | I was molested.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-06-23  [R3]  thread 15497084  record 15497142  anonymous
+  TITLE: New Fad---Colouring Books For Adults
+  REGISTER: PLAIN
+  PRECEDING [R2] record 15497120 (no explicit ref):
+    | Who cares? They found an inexpensive hobby that reduces stress, good for them.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-07-20  [R13]  thread 15593963  record 15595154  Anonymous
+  TITLE: Tim & Tyne Daly
+  REGISTER: UNTAGGED
+  PRECEDING [R12] record 15595141 (explicit reply/quote):
+    | Wasn't their father James bisexual and sued by a male lover?
+
+[quote] Tyne loves Norway. It's shaped like a spoon.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2015-07-25  [R39]  thread 15557125  record 15618146  David
+  TITLE: Liza Minnelli's recording career
+  REGISTER: RESHAPED
+  PRECEDING [R38] record 15618022 (no explicit ref):
+    | Barbra was funny in an intentional way (before she started being so fucking GRAND)
+
+I like blues.
+
+----------------------------------------------------------------------------
+
+2015-07-25  [R40]  thread 15557125  record 15618149  David
+  TITLE: Liza Minnelli's recording career
+  REGISTER: META
+  PRECEDING [R39] record 15618146 (no explicit ref):
+    | I like blues.
+
+I like blue.  It doesn't repeat over and over again.
+
+----------------------------------------------------------------------------
+
+2015-07-31  [R24]  thread 15639302  record 15641445  Anonymous
+  TITLE: If Datalounge had its own furtune cookies
+  REGISTER: ORIGIN-REGISTER
+  PRECEDING [R23] record 15641444 (no explicit ref):
+    | Be kind and generous. Present your hole to one who weeps.
+
+I like blue - Joey Luft
+
+----------------------------------------------------------------------------
+
+2015-09-15  [R32]  thread 15823279  record 15823821  Anonymous
+  TITLE: Why did Caroline and John John wear blue to their father's funeral?
+  REGISTER: PLAIN
+  PRECEDING [R31] record 15823811 (no explicit ref):
+    | The average woman didn't remember it as a long, drawn out, dreary funeral. The " average " American woman, and even the average man, loved the Kennedy's. They admired Jackie for choosing to walk the distance behind her husband's horse drawn casket rather than riding in a car. After the funeral, she hosted a birthday party for one of her children. She wanted life for her kids to go on as normally as possible, under those particular circumstances. At that moment in time, she was considered a strong and courageous woman who put her own grief aside,  and carried on, for the sake of her children.
+
+I like blue!
+
+----------------------------------------------------------------------------
+
+2015-10-06  [R5]  thread 15904805  record 15904988  Anonymous
+  TITLE: Columbo. It still holds up. I adore it.
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R4] record 15904972 (explicit reply/quote):
+    | The episode with Ruth Gordon as the killer still stands out, two very unusual and unique acting styles and talents playing off of each other.
+
+[quote] He had a much younger wife named, Shera. Apparently they fought all the time and he admitted that they didn't have much in common but that they both like the color blue.
+
+OOOOOHHHH! I like blue!
+
+----------------------------------------------------------------------------
+
+2015-11-09  [R377]  thread 15804938  record 16038350  Anonymous
+  TITLE: I'm in lust with my cousin, part two
+  REGISTER: PLAIN
+  PRECEDING [R376] record 16036630 (no explicit ref):
+    | eating ass is hot
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2015-12-07  [R9]  thread 16154213  record 16154780  Anonymous
+  TITLE: Lowe's vs. Home Depot
+  REGISTER: ORIGIN-REGISTER
+  PRECEDING [R8] record 16154477 (no explicit ref):
+    | Lowe’s staff are always willing to help you.  Good luck in even FINDING someone to help you at Home Depot.  I also think the selection at Lowe’s is better.
+
+I prefer Lowe's because, like Joey Luft, I like blue.
+
+----------------------------------------------------------------------------
+
+2016-08-03  [R5]  thread 17372960  record 17373151  Anonymous
+  TITLE: Maria Carey gave her kids Fetal Alcohol Syndrome
+  REGISTER: UNTAGGED
+  PRECEDING [R4] record 17373142 (no explicit ref):
+    | Explain how Josh Henderson is so hot then?
+
+Me too!  Me too! And I like blue!
+
+----------------------------------------------------------------------------
+
+2016-08-03  [R10]  thread 17372960  record 17373212  Anonymous
+  TITLE: Maria Carey gave her kids Fetal Alcohol Syndrome
+  REGISTER: RESHAPED   [NOISE-FLAG]
+  PRECEDING [R9] record 17373204 (explicit reply/quote):
+    | The little girl is pretty.
+    | 
+    | The boy--well, one out of two is even odds isn't it?
+
+r5 I like blue too! I still have no idea what color my mommy is.
+
+----------------------------------------------------------------------------
+
+2016-08-30  [R18]  thread 17513333  record 17515086  Anonymous
+  TITLE: Aspergers in the work place
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R17] record 17514563 (explicit reply/quote):
+    | Many cause acrimony in the office
+
+[quote] In other shocking news, the sky is blue.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2016-12-18  [R65]  thread 18061698  record 18079117  Anonymous
+  TITLE: What's your favorite cheese?
+  REGISTER: RESHAPED
+  PRECEDING [R64] record 18078989 (no explicit ref):
+    | Sharp provolone, the really good one imported from Italy and next smoked Gouda. But every now and then I get a craving for plain old American, not the plastic one but like Land O Lake. I'm not even sure if American cheese is really cheese but nothing beats it for an old fashioned grilled cheese on white of course.
+
+I hated cheese as a child, but developed a taste for it as an adult. For snacking, I like cheddar. On a sandwich, I like provolone or muenster or cheddar. And I like blue cheese on beef like a hamburger or steak or on salads that have a sweet component like apples or pears.
+
+----------------------------------------------------------------------------
+
+2017-01-18  [R36]  thread 18245680  record 18245912  Anonymous
+  TITLE: ***BREAKING**** George HW Bush and Barbara Bush BOTH Hospitalized
+  REGISTER: PLAIN
+  PRECEDING [R35] record 18245911 (no explicit ref):
+    | This is their excuse to get out of going to the inauguration
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2017-03-02  [R180]  thread 18459543  record 18490618  Anonymous
+  TITLE: Victorian Era Datalounge
+  REGISTER: PLAIN
+  PRECEDING [R179] record 18490221 (no explicit ref):
+    | I just got a raise! 5 pounds a month! I'm rich!
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2017-04-08  [R109]  thread 18683434  record 18685966  Anonymous
+  TITLE: (title not captured)
+  REGISTER: PLAIN
+  PRECEDING [R108] record 18685911 (no explicit ref):
+    | R106, Are you saying that a baby was never produced? That it was all a lie?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2017-04-17  [R168]  thread 18061698  record 18725249  Anonymous
+  TITLE: What's your favorite cheese?
+  REGISTER: RESHAPED
+  PRECEDING [R167] record 18725192 (explicit reply/quote):
+    | [quote]How is this anything like how cilantro tastes like soap to some?!?
+    | 
+    | It's science. Parmesan and vomit both contain butyric and isovaleric fatty acids in the way that cilantro and soap both contain aldehyde chemicals, which is why they taste the same for some people.
+
+R166, I like blue cheese melted on pasta, but I use the less expensive Danish blue cheese for that.  I also sometimes like a bit of Danish blue on a steak.  For something like Roquefort or Stilton, though, I used to eat it with red wine, but now tend to have it with some kind of fruit. Bit of cheese and bites of fruit are a class combination.
+
+----------------------------------------------------------------------------
+
+2017-08-07  [R352]  thread 19252990  record 19408141  Anonymous
+  TITLE: Henry Cavill Part XVI: The Durrell Creatures Write Copy for The Daily Mail
+  REGISTER: PLAIN
+  PRECEDING [R351] record 19408100 (no explicit ref):
+    | The new costume is really blue.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2017-08-16  [R453]  thread 19367920  record 19455911  Anonymous
+  TITLE: Call Me By Your Name has a Trailer (Part 9)
+  REGISTER: PLAIN
+  PRECEDING [R452] record 19455562 (no explicit ref):
+    | I'm totally loving the blue poster. I post it again since apparently OP's link doesn't work anymore.  This is 'put it on the wall' level material here.
+    | 
+    | I don't have time to read the whole thread so maybe it was posted earlier again already. In any case I only now watched the trailer and it's so very sweet.
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2017-11-21  [R11]  thread 20014356  record 20049353  Anonymous
+  TITLE: Judy Garland was sexually abused by Louis B Mayer, per her autobiography manuscript
+  REGISTER: PLAIN
+  PRECEDING [R10] record 20049346 (no explicit ref):
+    | I was molested.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2018-01-17  [R2]  thread 20432773  record 20432819  Anonymous
+  TITLE: Barron Trump
+  REGISTER: RESHAPED
+  PRECEDING [R1] record 20432801 (no explicit ref):
+    | Dis tread ees cyber-bullying. I heet you vit bag, OP!
+    | 
+    | Offsite Link
+
+I like blue states.
+
+NO DADDY NO HIT NO HIT!!!!!
+
+----------------------------------------------------------------------------
+
+2018-03-04  [R214]  thread 20733507  record 20743839  Anonymous
+  TITLE: Joni Mitchell Detests Judy Collins
+  REGISTER: PLAIN
+  PRECEDING [R213] record 20743793 (no explicit ref):
+    | I hate "River."
+
+I like Blue
+
+----------------------------------------------------------------------------
+
+2018-08-30  [R24]  thread 21944253  record 21960695  Anonymous
+  TITLE: What's the difference between baby blue and powder blue?
+  REGISTER: PLAIN
+  PRECEDING [R23] record 21960626 (no explicit ref):
+    | R20 I am guessing Feng Shui is grey brown.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2019-03-12  [R167]  thread 23349435  record 23356684  Anonymous
+  TITLE: DL's peculiar obsessions
+  REGISTER: META
+  PRECEDING [R166] record 23356672 (no explicit ref):
+    | Other men's asses does not strike me as a peculiar obsession for gay men to have.
+
+I wish DL had a kite obsession. I like kites. I have a blue kite. I like blue.
+
+----------------------------------------------------------------------------
+
+2019-04-04  [R42]  thread 23542087  record 23542730  Anonymous
+  TITLE: Datalounge--The Novel
+  REGISTER: RESHAPED
+  PRECEDING [R41] record 23542663 (no explicit ref):
+    | Datalounge was dead, to begin with.
+
+“I like blue” he said innocently and, if her nerves held, for the very last time, as she rose from the comfort of her breakfast nook steadily holding the bedazzling gun in her cool right hand.
+
+----------------------------------------------------------------------------
+
+2019-04-04  [R58]  thread 23542087  record 23543131  Anonymous
+  TITLE: Datalounge--The Novel
+  REGISTER: RESHAPED, ORIGIN-REGISTER   [GARLAND-XREF, NOISE-FLAG]
+  PRECEDING [R57] record 23543105 (no explicit ref):
+    | The sky was so blue that day...
+
+Years ago there was thread about an interview Joey Luft gave for some show he was in and some fucking genius here rewrote it, using JOey's unique voice, I died, and I copied and pasted it in my notes: Joey Luft remembers it well: appearing on the 1963 Christmas episode of his mother Judy Garland's CBS musical-variety series with his two older sisters, Lorna Luft and Liza Minnelli. On a recent afternoon, Luft was rewatching the show, his eyes wide and a smile dancing across his face as his younger self broke into "Where Is Love?" on the classic yuletide show. "I like blue,'" said the 59-year-old Luft, a slight man who is a bundle of energy. "I like blue." Though half-sister Minnelli, who is an Oscar, Tony, Emmy and Grammy award-winner, and Lorna Luft, who has never won a single award, have followed in their mother's footsteps, their baby brother has largely lived out of the public eye. "I like blue," said Luft, who has studied photography and sound and has worked as a kind of editor-runner. Though he may not be famous, "I like blue," said Luft, who appeared with his siblings at the Oscars this past March for a 75th anniversary tribute to "The Wizard of Oz," the 1939 classic that made Garland a star. "I like blue." He's finally getting the opportunity to tell people he likes blue in "A Judy Garland Concert With Joey Luft," which opens Friday and continues through Sunday at the Pasadena Playhouse. The evening features colorized footage from "The Judy Garland Show" of the legend performing such standards as "Stormy Weather," "Come Rain or Come Shine" and of course "Over the Rainbow." In between clips, Luft and the show's producer, John Kimble, his childhood friend and longtime associate of his late father, producer Sid Luft, will talk about blue and liking blue. "I like blue,'" said Luft in a recent interview at Kimble's Culver City home. "I like blue," said Luft, who was 14 in 1969 when his mother died of an overdose of barbiturates. "I like blue." Luft stood up to imitate his mother when she guest-starred on NBC's "The Jack Paar Show." "Mama likes blue," said Luft, as he mimes sweeping the floor. "Mama likes blue and so does little Joey." The story lead to another memory of watching a hockey game with Lorna and Garland in his mother's bedroom. "My mom liked blue," said Luft. "I said '"Does Mama like blue?" And she goes, 'yes Mama likes blue you little fucking tard." And she walks off. Then we started laughing." His father was Garland's third husband and is credited with resurrecting her career after she was fired from MGM in 1950. He colorized the black-and-white "Judy Garland Show" before his death in 2005 at the age of 89. One of the colors was blue, a favorite of Luft's. "I like blue," said Luft. "Mama's TV show didn't have any blue, so I made them put blue in it." "We have cleaned up all the audio and made it look like it was shot yesterday," added Kimble. Kimble said that they have booked a fall tour of the show in Canada, invited theaters to a workshop production of the show a few weeks ago in Culver City and currently are making tweaks to the evening before they open in Pasadena. The playhouse will also have an exhibit of rare photos from Garland's life and career as well as Michael Siewert's collection of costumes from many of her classic films. Luft's siblings won't be attending the show. Lorna lives in Palm Springs and is awaiting the birth of a grandchild that Joey hopes is blue. "Drunk Sissy is in New York," said Luft. "She wore blue at the Oscars. I was there." Luft hopes his show will keep the memory of his mother and her talent alive for years to come. "They know Mama, but they don't know that she liked blue," said Luft, who added that he also likes blue. "The color that I like the most is blue."
+
+----------------------------------------------------------------------------
+
+2019-04-28  [R61]  thread 23733079  record 23736630  Anonymous
+  TITLE: Famous people's kids who led sad, strange and/or tragic lives
+  REGISTER: PLAIN
+  PRECEDING [R60] record 23736591 (no explicit ref):
+    | Huh, R59?  He did drugs with his daughter and had sex with her.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2019-05-24  [R366]  thread 23887590  record 23951830  Anonymous
+  TITLE: Keanu Reeves, the riddle
+  REGISTER: PLAIN
+  PRECEDING [R365] record 23951724 (no explicit ref):
+    | He has sad eyes.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2019-06-16  [R124]  thread 24091270  record 24133163  Anonymous
+  TITLE: Judy Garland - Fifty Years Since Her Death
+  REGISTER: PLAIN
+  PRECEDING [R123] record 24133114 (no explicit ref):
+    | I think this clip sums her up.  They worked her to the bone and got rich off of her.  She had nothing left to give at the end.
+    | 
+    | Offsite Link
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2019-06-21  [R346]  thread 24091270  record 24168390  Anonymous
+  TITLE: Judy Garland - Fifty Years Since Her Death
+  REGISTER: PLAIN
+  PRECEDING [R345] record 24168050 (no explicit ref):
+    | Sid is definitely not the sole authority on Judy.  The various biographies of her paint wildly different pictures of Sid himself.   Some say he was a tough guy with a heart of gold, others that he was an abusive grifter.  The truth surely lies somewhere in-between.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2019-09-28  [R1]  thread 24732889  record 24732907  Anonymous
+  TITLE: Why'd Judy Garland and Sid Luft's marriage fail?
+  REGISTER: PLAIN
+  PRECEDING [R20] record 24732889 (no explicit ref):
+    | He comes across as pretty reasonable in the new film.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2019-10-07  [R32]  thread 24728399  record 24783392  Anonymous
+  TITLE: WEHT:  Rafael Alencar
+  REGISTER: RESHAPED
+  PRECEDING [R31] record 24783368 (no explicit ref):
+    | Well Rafael isn't making his money in porn, because porn doesn't pay that much but he has been a highly booked escort so the guy certainly isn't poor.
+    | 
+    | But yeah, I've never bought the dentist story.  It just comes from the mouth of Alencar without any proof.
+
+I went to doctor school! I like blue too!
+
+----------------------------------------------------------------------------
+
+2020-02-10  [R125]  thread 25500868  record 25517833  Anonymous
+  TITLE: Jordan Peterson GOES PUBLIC as Drug Addict
+  REGISTER: RESHAPED
+  PRECEDING [R124] record 25517825 (no explicit ref):
+    | The lobster thing was about how being dominated by another male "literally" dissolves and reforms the male brain. Unfortunately for Jordan Peterson, quite aside from his ridiculous analogy between lobster and human biology, the scientific article he cited as his source didn't say that, and also it was about crayfish, not lobsters.
+
+I like blue lobster.
+
+----------------------------------------------------------------------------
+
+2020-04-05  [R32]  thread 15927084  record 25872816  Anonymous
+  TITLE: JERRY BROWN SIGNS BILL THAT COULD LET ILLEGAL ALIENS VOTE
+  REGISTER: UNTAGGED
+  PRECEDING [R31] record 25872806 (explicit reply/quote):
+    | R30 If you let illegal aliens get drivers licenses, and you register everyone who has a drivers license to vote, then how are you not ending up with illegals voting?
+
+R29, but who are you? What are the credentials for “your mind”?  I mean that seriously.   You have this notion, but why should I care?
+
+Trump does this all the time, and people need to ask him, “what is your evidence?”.  He should be told to his face, “provide evidence, or we’ll ignore you, because you are known to be a cereal liar.”  R29, I don’t know you, but you’ve made a strong statement, what’s your evidence?  Without evidence, your statement is as useful as saying “I like blue.”  It’s just an opinion.
+
+----------------------------------------------------------------------------
+
+2020-07-04  [R12]  thread 25945302  record 26444771  And you?
+  TITLE: I want to be underwhelmed, quarantine edition
+  REGISTER: PLAIN
+  PRECEDING [R11] record 26444551 (no explicit ref):
+    | My mini mauvette hydrangea isn't doing well, OP. The oak leaf hydrangea shows new growth all around and the wedding bell hydrangea only has one pale stalk up against the side of the house, but my mini mauvette hydrangea may not make it through the summer.
+    | 
+    | I treated them all with Hollytone to lower the pH of the soil, but then I read that mini mauvettes take rose food instead.
+    | 
+    | WHAT HAVE I DONE!
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-07-22  [R150]  thread 24347469  record 26575969  Anonymous
+  TITLE: What are your family secrets?
+  REGISTER: UNTAGGED
+  PRECEDING [R149] record 26575926 (no explicit ref):
+    | R147 no.  we had a very complicated relationship and were rarely close, but we turned a corner the last time we saw each other and I looked forward to getting closer to him.  Then...fate.
+
+When she got looped on boozed and pills, Mama made my sisters and me perform "You Gotta Have a Gimmick" from Gypsy, and would beat us if we got the words or choreography wrong.
+
+Also, I like blue.
+
+----------------------------------------------------------------------------
+
+2020-09-15  [R53]  thread 26377461  record 26964848  Anonymous
+  TITLE: Could Liza Minnelli be a lesbian?
+  REGISTER: PLAIN
+  PRECEDING [R52] record 26964844 (no explicit ref):
+    | She can be anything she wants to be
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-09-16  [R267]  thread 26958066  record 26966473  Anonymous
+  TITLE: What are some good Data Lounge Categories for Jeopardy?
+  REGISTER: UNTAGGED
+  PRECEDING [R266] record 26966470 (no explicit ref):
+    | I'll take Commas, Colons and Illiterates for $1,000, Alex.
+    | 
+    | IT'S THE DAILY DOUBLE!
+    | 
+    | Offsite Link
+
+Blue, Alex.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-10-17  [R1]  thread 27178119  record 27178124  Anonymous
+  TITLE: Lorna Luft: I Was Molested
+  REGISTER: PLAIN
+  PRECEDING [R22] record 27178119 (no explicit ref):
+    | What is this joke all about? Did she actually claim that?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-10-17  [R10]  thread 27178119  record 27178183  Anonymous
+  TITLE: Lorna Luft: I Was Molested
+  REGISTER: ORIGIN-REGISTER
+  PRECEDING [R9] record 27178176 (explicit reply/quote):
+    | No, on a toilet.
+
+[quote] I like blue.
+
+[quote] I like the shapes that aren't circles.
+
+Joey, get away from the computer or I'll bedazzle your ass!
+
+----------------------------------------------------------------------------
+
+2020-11-16  [R44]  thread 27389815  record 27391878  Anonymous
+  TITLE: Datalounge-isms that make you chuckle
+  REGISTER: PLAIN
+  PRECEDING [R43] record 27391724 (no explicit ref):
+    | The Vivian Vance option makes me chuckle.
+    | 
+    | Chris Burrous's disco light rig & massage table.
+    | 
+    | Tasteful friends
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2020-11-17  [R66]  thread 27389815  record 27392872  Anonymous
+  TITLE: Datalounge-isms that make you chuckle
+  REGISTER: RESHAPED, ORIGIN-REGISTER
+  PRECEDING [R65] record 27392854 (no explicit ref):
+    | r64 No. Because the expression is "I have sufficient."
+
+Mine have been mentioned, but I’ll give my reasons.
+
+You FAT WHORE!! cracks me up every time. I think that someone fat and a whore is hilarious.
+
+Present hole gets me too. The absurdity of it usually has me in stitches.
+
+I like blue, signed by Joey Luft. It’s so out of left field usually and I picture this cute, but dumb as a stump guy sitting there thinking he’s adding something to the conversation and everyone does a Bea Arthur double-take.
+
+One that hasn’t been mentioned, the SJW who is “got her eye on you” for something innocuous that could be interpreted another way.
+
+----------------------------------------------------------------------------
+
+2020-11-17  [R82]  thread 27389815  record 27395183  Anonymous
+  TITLE: Datalounge-isms that make you chuckle
+  REGISTER: UNTAGGED
+  PRECEDING [R81] record 27395165 (explicit reply/quote):
+    | Just the fact that users can write in any name they wish when they sign their posts cracks me up a lot of the time; just imagining that this place really is filled with celebrities, politicians etc all talking about some really niche topics when done well can be really funny. As a couple of posters say above, when these jokes come out of the blue and feel sort of surreal, those are the best ones.
+
+[quote] As a couple of posters say above, when these jokes come out of the blue
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-11-20  [R16]  thread 27420332  record 27420557  Anonymous
+  TITLE: DataLounge in The Olden Days
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R15] record 27420548 (explicit reply/quote):
+    | the sky was so blue
+
+[quote] the sky was so blue
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2020-12-29  [R25]  thread 27609497  record 27669739  Anonymous
+  TITLE: I love Dr Rick from the Progressive ads, trying to save us from becoming our parents
+  REGISTER: RESHAPED
+  PRECEDING [R24] record 27669732 (no explicit ref):
+    | "You don't know him."
+
+I like blue hair.
+
+----------------------------------------------------------------------------
+
+2021-01-27  [R75]  thread 27836768  record 27837094  Anonymous
+  TITLE: Cloris Leachman is DEAD to me
+  REGISTER: UNTAGGED
+  PRECEDING [R74] record 27837091 (no explicit ref):
+    | R28 at this moment I'm watching Joyce Bulifant in a 1964 "Perry Mason" on Family Entertainment TV. She's been accuses of murder, but didn't do it.
+
+I like blue.
+
+And Cloris.
+
+----------------------------------------------------------------------------
+
+2021-01-29  [R4]  thread 27847113  record 27847170  Anonymous
+  TITLE: Subway tuna is not tuna, lawsuit alleges
+  REGISTER: PLAIN
+  PRECEDING [R3] record 27847168 (no explicit ref):
+    | I hate tuna.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-02-19  [R9]  thread 27985213  record 27988668  Anonymous
+  TITLE: What is the nerdiest thing about you?
+  REGISTER: PLAIN
+  PRECEDING [R8] record 27988659 (no explicit ref):
+    | I play Stellaris with the Star Trek mod. Maybe .0000001% people know what that means.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-03-06  [R169]  thread 28083619  record 28087369  Anonymous
+  TITLE: Now being sold in the Datalounge Gift Shop
+  REGISTER: RESHAPED   [NOISE-FLAG]
+  PRECEDING [R168] record 28087345 (no explicit ref):
+    | "The [bold]Oh, Dear[/bold] Guide to Pre-Remedial English for the Illiterate, Stupid &/Or Lazy"
+
+White belts in honor of White Belt Man
+
+“Who’ll stop the rain” King Kong embroidered throw pillows.
+
+Giant Duke’s Mayonnaise pop art posters.
+
+“I like blue” t-shirts
+
+----------------------------------------------------------------------------
+
+2021-04-30  [R20]  thread 28417567  record 28437221  Anonymous
+  TITLE: Movie Stars' Descendants
+  REGISTER: PLAIN
+  PRECEDING [R19] record 28437198 (no explicit ref):
+    | It looks like Daria died in 2010.
+    | 
+    | Offsite Link
+
+I like blue!
+
+----------------------------------------------------------------------------
+
+2021-05-03  [R16]  thread 28458405  record 28458512  Anonymous
+  TITLE: My poop was blue
+  REGISTER: PLAIN
+  PRECEDING [R15] record 28458508 (no explicit ref):
+    | and I still see blue velvet...
+    | 
+    | Offsite Link
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-05-27  [R45]  thread 28601216  record 28606001  Anonymous
+  TITLE: Were we unfair to Armie Hammer? THR asks questions other  journalists are too smart to ask
+  REGISTER: RESHAPED
+  PRECEDING [R44] record 28605925 (explicit reply/quote):
+    | Isn’t this the same bitch that recently wrote an article implying Kevin Spacey had three people killed with no evidence whatsoever?
+
+R41 I am always on guard around people who are not close friends or family now. I like blue and gallows humor and the the potential HR/social media shaming i.e loss of income I could receive is just not worth being friendly with a lot of people. Social media has certainly made people less friendly and open with each over.
+
+----------------------------------------------------------------------------
+
+2021-06-05  [R41]  thread 28620979  record 28660155  Anonymous
+  TITLE: Datalounge is dead to me!!
+  REGISTER: PLAIN
+  PRECEDING [R40] record 28660150 (no explicit ref):
+    | The sky was so blue.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-07-02  [R190]  thread 28830852  record 28835741  Anonymous
+  TITLE: The Datalounge Dictionary
+  REGISTER: RESHAPED, ORIGIN-REGISTER
+  PRECEDING [R189] record 28835728 (no explicit ref):
+    | [quote] The sky was so blue that day….
+    | 
+    | [quote]I think this came about from a recollection told about 9/11
+    | 
+    | Yes, but more than one recollection. It seems everyone who was interviewed about that day always commented on how blue the sky was that day.
+
+Where did 'I like blue' originate from?  I know it's Joey Luft, but that's where it ends.
+
+----------------------------------------------------------------------------
+
+2021-07-16  [R261]  thread 28918351  record 28932378  Dolly de Puyster
+  TITLE: Obscure movie prop you wished you owned
+  REGISTER: PLAIN
+  PRECEDING [R260] record 28932283 (no explicit ref):
+    | [quote]Please don’t let us devolve into Norwegian Catholic style arguments about definitions of props/costume/set
+    | 
+    | We won't. However, the OP didn't ask about costumes or sets, just props. It would like OP asking which shade of blue is your favorite and having someone reply - Butterscotch or Crimson.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-09-11  [R124]  thread 29305196  record 29325812  Anonymous
+  TITLE: Swingin' 60s Datalounge
+  REGISTER: RESHAPED
+  PRECEDING [R123] record 29324338 (no explicit ref):
+    | [quote]Which soap opera has the most confirmed bachelors... Edge Of Night or Dark Shadows?
+    | 
+    | I think at this point Dark Shadows wins the prize for most confirmed bachelors.
+    | 
+    | Maybe in a few more years when we get into the 70s and 80s, Edge will gain a few more.
+    | 
+    | Personally, I'm hoping that dreamy Joel Crothers will go to Edge when he finished on Dark Shadows. He seems like the confirmed bachelor type if you know what  I mean.
+
+I like blue crayons!
+
+----------------------------------------------------------------------------
+
+2021-10-05  [R47]  thread 29456815  record 29457589  Anonymous
+  TITLE: Jazz Jennings' neovagina surgeon admits the trans thing is getting out of hand
+  REGISTER: UNTAGGED
+  PRECEDING [R46] record 29457587 (no explicit ref):
+    | This shit was not around to the degree it is today 5-10 years ago.
+
+We've discussed the autism trans connection before.  It's because both groups have trouble with abstract thinking.  As in:  Boys like blue.  I like blue.  Therefore I am a boy.
+
+But it could be:  Boys like blue.  I like blue, but I am a girl.  So clearly, some girls like blue.
+
+----------------------------------------------------------------------------
+
+2021-10-05  [R48]  thread 29456815  record 29457616  Anonymous
+  TITLE: Jazz Jennings' neovagina surgeon admits the trans thing is getting out of hand
+  REGISTER: PLAIN
+  PRECEDING [R47] record 29457589 (no explicit ref):
+    | We've discussed the autism trans connection before.  It's because both groups have trouble with abstract thinking.  As in:  Boys like blue.  I like blue.  Therefore I am a boy.
+    | 
+    | But it could be:  Boys like blue.  I like blue, but I am a girl.  So clearly, some girls like blue.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-10-07  [R22]  thread 29469752  record 29470192  Anonymous
+  TITLE: DL inside jokes you don't get, understand or know their meaning.
+  REGISTER: RESHAPED, ORIGIN-REGISTER
+  PRECEDING [R21] record 29470142 (no explicit ref):
+    | That’s the stuff on football fields.
+
+I don't understand how the Joey Luft " I like blue" posts started.
+
+----------------------------------------------------------------------------
+
+2021-10-07  [R39]  thread 29469752  record 29471341  Anonymous
+  TITLE: DL inside jokes you don't get, understand or know their meaning.
+  REGISTER: RESHAPED, ORIGIN-REGISTER, META
+  PRECEDING [R38] record 29471205 (no explicit ref):
+    | I want to be underwhelmed threads….?????
+
+I've been on Datalounge for nearly twenty years and I've never understood the Joey Luft "I like blue" joke either.
+
+----------------------------------------------------------------------------
+
+2021-10-08  [R63]  thread 29469752  record 29474820  Anonymous
+  TITLE: DL inside jokes you don't get, understand or know their meaning.
+  REGISTER: RESHAPED, ORIGIN-REGISTER, META   [NOISE-FLAG]
+  PRECEDING [R62] record 29474114 (no explicit ref):
+    | Okay, this was years ago, but I didn't really get the Tony Stewart threads.  I'd read them hoping to catch the joke, but it never happened.
+
+Didn't the "I like blue" thing come from one or the very first 9/11 thread? Somebody commented "the sky was so blue that day" or something and another poster answered with "I like blue" and signed with Joey Luft.
+
+----------------------------------------------------------------------------
+
+2021-10-08  [R64]  thread 29469752  record 29474971  Anonymous
+  TITLE: DL inside jokes you don't get, understand or know their meaning.
+  REGISTER: RESHAPED, META
+  PRECEDING [R63] record 29474820 (no explicit ref):
+    | Didn't the "I like blue" thing come from one or the very first 9/11 thread? Somebody commented "the sky was so blue that day" or something and another poster answered with "I like blue" and signed with Joey Luft.
+
+The I like blue thing goes beyond datalounge.
+
+I've seen it on other sites
+
+(although maybe they got it from here.)
+
+----------------------------------------------------------------------------
+
+2021-10-11  [R8]  thread 29489761  record 29489854  Anonymous
+  TITLE: Judy Garland & Barbra Streisand singing together..
+  REGISTER: UNTAGGED
+  PRECEDING [R7] record 29489838 (explicit reply/quote):
+    | In the beginning, God created Judy.  Then Barbra.
+
+[quote] A part of her was a mom
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-10-11  [R17]  thread 29489761  record 29490040  Anonymous
+  TITLE: Judy Garland & Barbra Streisand singing together..
+  REGISTER: PLAIN
+  PRECEDING [R16] record 29490021 (no explicit ref):
+    | It was filmed before they invented color. The world was so gray back then.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-10-22  [R17]  thread 29556655  record 29559038  Anonymous
+  TITLE: Liza Loves The Piano
+  REGISTER: PLAIN
+  PRECEDING [R16] record 29558899 (no explicit ref):
+    | OP- In your photo Liza looks like a SPECIAL NEEDS person.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-10-23  [R11]  thread 29560883  record 29565603  Anonymous
+  TITLE: Welcome Aboard Datalounge Airlines
+  REGISTER: UNTAGGED
+  PRECEDING [R10] record 29565385 (explicit reply/quote):
+    | "I'm sorry, Miss Minnelli, but you already polished off all 30 of our Jack Daniel's mini-bottles! What more can we do?!?"
+
+[quote] Please note the blue water do not dissolve a hair weave.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-11-22  [R69]  thread 29755469  record 29755858  Anonymous
+  TITLE: This just happened
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R68] record 29755856 (explicit reply/quote):
+    | Who.
+
+[quote] The sky was so blue that day...
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-11-22  [R16]  thread 29755535  record 29757072  Anonymous
+  TITLE: Alexander Skarsgard - Something is definitely amiss with him
+  REGISTER: PLAIN
+  PRECEDING [R15] record 29757062 (no explicit ref):
+    | Perhaps he was molested.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-11-23  [R10]  thread 29764770  record 29765321  Anonymous
+  TITLE: Miss Gulch
+  REGISTER: PLAIN
+  PRECEDING [R9] record 29765316 (no explicit ref):
+    | King Vidor was the director for the Kansas sepia scenes at the beginning and the end of OZ, after Victor Fleming left to take over GWTW.
+    | 
+    | The camera moves differently with him at the helm. That bicycle tracking shot, along with Over The Rainbow with its long lensed, soft focus background and slight movement for added warmth, are my favorites. Just lovely.
+    | 
+    | Yes, I know, Mary!
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2021-11-24  [R6]  thread 29770908  record 29771225  Anonymous
+  TITLE: Jason Gould Gonna Drop His New Single...
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R5] record 29771135 (no explicit ref):
+    | He´s the  nephew of Roslyn Kind!
+
+He's my nephew too!
+
+His album is called "Dark Grey Skies," but as far as colors for skies go, I like blue!
+
+----------------------------------------------------------------------------
+
+2022-01-11  [R6]  thread 30061587  record 30061795  Anonymous
+  TITLE: Tyler Posey SILENT On Death Of Bob Saget
+  REGISTER: PLAIN
+  PRECEDING [R5] record 30061792 (no explicit ref):
+    | Has Susan Dey commented?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2022-01-12  [R47]  thread 30049519  record 30071319  Anonymous
+  TITLE: Greer Garson
+  REGISTER: PLAIN
+  PRECEDING [R46] record 30071287 (no explicit ref):
+    | I've never heard of her.
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2022-01-29  [R10]  thread 30181766  record 30182178  Anonymous
+  TITLE: Liza Minnelli and Lorna Luft Share Memories From Their Home Life With Mom Judy Garland (Exclusive)
+  REGISTER: UNTAGGED
+  PRECEDING [R9] record 30182079 (explicit reply/quote):
+    | Does Liza support Joey?
+    | 
+    | I doubt if Sid Luft left much of an estate behind.
+
+R6  I like blue!
+
+----------------------------------------------------------------------------
+
+2022-05-30  [R294]  thread 30288220  record 30939914  Anonymous
+  TITLE: Has there ever been a better-looking guy than Colton Haynes?
+  REGISTER: PLAIN
+  PRECEDING [R293] record 30939911 (no explicit ref):
+    | I was abused.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2022-06-04  [R11]  thread 30966290  record 30972886  Anonymous
+  TITLE: Judy Garland was born 100 years ago!
+  REGISTER: UNTAGGED
+  PRECEDING [R10] record 30972885 (no explicit ref):
+    | I like.....
+    | 
+    | Offsite Link
+
+And I like blue.
+
+----------------------------------------------------------------------------
+
+2022-06-04  [R12]  thread 30966290  record 30972890  Anonymous
+  TITLE: Judy Garland was born 100 years ago!
+  REGISTER: RESHAPED
+  PRECEDING [R11] record 30972886 (no explicit ref):
+    | And I like blue.
+
+I like blue face.
+
+----------------------------------------------------------------------------
+
+2022-06-16  [R3]  thread 31042368  record 31042405  Anonymous
+  TITLE: Judy Garland says she's watching the House Committee's January 6 hearings. Seconals, Insurrection, and Treason Thread #69.
+  REGISTER: PLAIN
+  PRECEDING [R2] record 31042402 (no explicit ref):
+    | This is bearking news!
+
+I like blue!
+
+----------------------------------------------------------------------------
+
+2022-06-19  [R21]  thread 31042368  record 31064180  Anonymous
+  TITLE: Judy Garland says she's watching the House Committee's January 6 hearings. Seconals, Insurrection, and Treason Thread #69.
+  REGISTER: RESHAPED
+  PRECEDING [R20] record 31063748 (no explicit ref):
+    | HA HA HA I'LL SAY!
+
+I like Blue States.
+
+----------------------------------------------------------------------------
+
+2022-06-20  [R73]  thread 31013729  record 31066536  Anonymous
+  TITLE: Dolly Parton and Judy Ogle
+  REGISTER: PLAIN
+  PRECEDING [R72] record 31057056 (no explicit ref):
+    | R66 Billie Holiday was bi, not gay. And if you are going to mention relatively unknown musicians like Brandi Carlie, you can name hundreds of straight female musicians.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2022-11-20  [R112]  thread 32024787  record 32037138  Anonymous
+  TITLE: Dylan covers the latest issue of UK magazine “Man About Town”
+  REGISTER: UNTAGGED
+  PRECEDING [R111] record 32036991 (explicit reply/quote):
+    | The Holy Trinity
+
+[quote]What does that triangle tattoo near his left pec mean?
+
+I like blue.
+
+He likes triangles.
+
+----------------------------------------------------------------------------
+
+2022-11-23  [R71]  thread 32044445  record 32056257  Anonymous
+  TITLE: Goodbye to my Friends (corrected) at DL. CODA!
+  REGISTER: PLAIN
+  PRECEDING [R70] record 32056239 (no explicit ref):
+    | We’re here to the end with you, Joe!
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2022-11-25  [R25]  thread 32046274  record 32071922  Anonymous
+  TITLE: Lorna Luft turns 70 today!
+  REGISTER: PLAIN
+  PRECEDING [R24] record 32071899 (no explicit ref):
+    | [quote]It's just one person who posts it.
+    | 
+    | Definitely NOT.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2022-11-25  [R29]  thread 32046274  record 32072104  Anonymous
+  TITLE: Lorna Luft turns 70 today!
+  REGISTER: PLAIN
+  PRECEDING [R28] record 32072094 (no explicit ref):
+    | I don't like it when Lorna and Liza fight.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2022-12-13  [R21]  thread 32158463  record 32170329  Anonymous
+  TITLE: American Twink Goes Missing In France
+  REGISTER: PLAIN
+  PRECEDING [R20] record 32170324 (no explicit ref):
+    | The New York Post article said he was last seen wearing blue plants.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2022-12-18  [R96]  thread 32190571  record 32200182  Anonymous
+  TITLE: Avatar 2 opening slightly lower than tracking
+  REGISTER: PLAIN
+  PRECEDING [R95] record 32200158 (no explicit ref):
+    | Until we see how well it did internationally, we won't know whether it's a complete flop.
+    | 
+    | For Dec 16, it did $50mm domestic and another $50mm internationally.
+    | 
+    | Traditionally, "blockbusters" do about 1/3 US and 2/3 internationally. That falters when China bans it and one some very specific topics. Wakanda Forever underperformed internationally and did less than half it's $774mm box office internationally ($415mm vs. $359mm), whereas Spider Man No Way Home did  $814mm domestic and $1.1b internationally, much closer to the standard split.
+    | 
+    | Avatar seems like the type of movie that will do much better internationally.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-01-17  [R35]  thread 32317459  record 32330275  Anonymous
+  TITLE: Why are sober people so insufferable?
+  REGISTER: PLAIN
+  PRECEDING [R34] record 32321418 (no explicit ref):
+    | Blue sky, white poofy clouds, sunshine, stars, snow covered trees co-sign with r33.
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2023-01-28  [R45]  thread 32367164  record 32370872  Anonymous
+  TITLE: How do you feel about ranch dressing?
+  REGISTER: RESHAPED   [NOISE-FLAG]
+  PRECEDING [R44] record 32370858 (no explicit ref):
+    | I ONLY have it from a bottle. From the Whole Foods refrigerated salad dressing section. Maybe it’s fresher that way? It’s fine. I dip carrots in it. Sometimes pretzels or even chips if feeling like a glutton.
+
+For Buffalo chicken wings, I like blue cheese dressing better than ranch.
+
+In the early days of salad bars (e.g., Sizzlers), I went nuts trying the blue cheese dressing. My mom never bought blue cheese dressing (we had 1,000 Island) and I thought this was really special (blue cheese dressing).
+
+----------------------------------------------------------------------------
+
+2023-02-09  [R73]  thread 32425029  record 32425785  Anonymous
+  TITLE: Burt Bacharach is DEAD to me!
+  REGISTER: PLAIN
+  PRECEDING [R72] record 32425736 (no explicit ref):
+    | How can you help someone who comes to work under the influence?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-02-16  [R61]  thread 32446286  record 32461221  Anonymous
+  TITLE: Why are gossip communities so toxic?
+  REGISTER: UNTAGGED
+  PRECEDING [R60] record 32461218 (no explicit ref):
+    | LSA is just filled with too many outright homophobic Qanon type of women.
+
+I like blue.
+
+But I don't like any of you cunts.
+
+----------------------------------------------------------------------------
+
+2023-02-16  [R127]  thread 32444522  record 32460864  Anonymous
+  TITLE: Leading Men Who Didn't Quite Work Out
+  REGISTER: PLAIN
+  PRECEDING [R126] record 32458879 (no explicit ref):
+    | I like Tony Goldwyn
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-02-27  [R123]  thread 32505360  record 32529891  Anonymous
+  TITLE: Actor Julian Sands Missing — Part Three
+  REGISTER: PLAIN
+  PRECEDING [R122] record 32529775 (no explicit ref):
+    | R120 Ain't that the truth!
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-02-28  [R45]  thread 32533798  record 32534376  Anonymous
+  TITLE: What things, concepts or people exist only in Dataloungeland?
+  REGISTER: PLAIN
+  PRECEDING [R44] record 32534297 (no explicit ref):
+    | Brendad Ickson
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-03-17  [R37]  thread 32634467  record 32635285  Anonymous
+  TITLE: Dark green feces and unexplained bruises that appear out of nowhere
+  REGISTER: RESHAPED
+  PRECEDING [R36] record 32635245 (no explicit ref):
+    | When I was a kid Boo Berry cereal would turn my shits  a deep blue-green color.
+
+I like blue (feces)
+
+----------------------------------------------------------------------------
+
+2023-03-18  [R16]  thread 32591453  record 32638831  Anonymous
+  TITLE: ***The Way We Wore*** a thread about threads
+  REGISTER: PLAIN
+  PRECEDING [R15] record 32638800 (no explicit ref):
+    | there ever an actress with less sex appeal than Jessica Harper? She's in 2 of my fave movies ever but unsexy is thy name.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-03-19  [R90]  thread 32635175  record 32646906  Anonymous
+  TITLE: Data Lounge is My Family
+  REGISTER: RESHAPED
+  PRECEDING [R89] record 32646843 (no explicit ref):
+    | r87 is a sophisticunt
+
+I like blue better.
+
+----------------------------------------------------------------------------
+
+2023-05-22  [R43]  thread 32962452  record 32963166  Anonymous
+  TITLE: Anti-vaxxer Novak Djokovic's cock
+  REGISTER: RESHAPED
+  PRECEDING [R42] record 32963152 (explicit reply/quote):
+    | Really non-existent ass. Many tennis players have nice asses.
+
+I like blue, R41.
+
+----------------------------------------------------------------------------
+
+2023-07-10  [R7]  thread 33187531  record 33187596  Anonymous
+  TITLE: (title not captured)
+  REGISTER: PLAIN
+  PRECEDING [R6] record 33187594 (no explicit ref):
+    | He's a real asshole.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-10-11  [R6]  thread 33542363  record 33542803  Anonymous
+  TITLE: Who molested Lorna Luft?
+  REGISTER: PLAIN
+  PRECEDING [R5] record 33542795 (no explicit ref):
+    | OMG!  IT WASN'T LORNA!!!!
+    | 
+    | Offsite Link
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-10-11  [R7]  thread 33542363  record 33542804  Anonymous
+  TITLE: Who molested Lorna Luft?
+  REGISTER: RESHAPED
+  PRECEDING [R6] record 33542803 (no explicit ref):
+    | I like blue.
+
+I like blue and wasn't molested.
+
+----------------------------------------------------------------------------
+
+2023-11-20  [R1]  thread 33683831  record 33683844  Anonymous
+  TITLE: Code words
+  REGISTER: PLAIN
+  PRECEDING [R3] record 33683831 (no explicit ref):
+    | Ok. Orange means sex.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-11-20  [R21]  thread 33683166  record 33684275  Anonymous
+  TITLE: What was your best sexual experience?
+  REGISTER: RESHAPED
+  PRECEDING [R20] record 33684265 (no explicit ref):
+    | r17 "He was four years older than me. And I’m older."
+    | 
+    | What?
+
+I like blue balls.
+
+----------------------------------------------------------------------------
+
+2023-12-01  [R44]  thread 33720120  record 33723602  Anonymous
+  TITLE: Gay icon, Clay Aiken, turns 45 today!
+  REGISTER: UNTAGGED
+  PRECEDING [R43] record 33723518 (explicit reply/quote):
+    | Has any Top 2 killed it after Idol other than Kelly Clarkson and Carrie Underwood?
+
+[quote]I like Clay.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2023-12-04  [R4]  thread 33731846  record 33731902  Anonymous
+  TITLE: Minor miracles
+  REGISTER: PLAIN
+  PRECEDING [R3] record 33731895 (no explicit ref):
+    | I fart and people leave.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-01-29  [R9]  thread 33941502  record 33941588  Anonymous
+  TITLE: Tired of Vivian Vance - Retire Reference
+  REGISTER: RESHAPED, ORIGIN-REGISTER, META   [GARLAND-XREF]
+  PRECEDING [R8] record 33941585 (explicit reply/quote):
+    | Offsite Link
+
+[quote]Can she take the unfunny Liza speech impediment trolls with her?
+
+And the "I like blue" troll/s?
+
+And the "but I've never been to me" troll/s?
+
+----------------------------------------------------------------------------
+
+2024-01-29  [R13]  thread 33941502  record 33941600  Anonymous
+  TITLE: Tired of Vivian Vance - Retire Reference
+  REGISTER: RESHAPED, META
+  PRECEDING [R12] record 33941595 (explicit reply/quote):
+    | And the geniuses who think "Oh, dear" is even remotely funny or clever, and it's neither.
+
+[quote]And the "I like blue" troll/s?
+
+If I go, my sister goes, too, and you'll never hear about her molestation again!
+
+----------------------------------------------------------------------------
+
+2024-02-05  [R93]  thread 33960603  record 33967410  Anonymous
+  TITLE: Do you think Maggie Smith resents Bette Midler's career?
+  REGISTER: PLAIN
+  PRECEDING [R92] record 33967373 (no explicit ref):
+    | Snooki’s has a career? R84?
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2024-02-05  [R143]  thread 33966175  record 33967980  Anonymous
+  TITLE: Jay-Z Eviscerates Grammys Over Snubbing Beyonce in Years Past While Onstage Accepting an Award
+  REGISTER: UNTAGGED
+  PRECEDING [R142] record 33967958 (explicit reply/quote):
+    | [quote]Jay Z: "You know I - thug em, f**k em, love em, leave em / Cause I don't f**kin need em / Take em out the hood, keep em lookin good / But I don't f**kin feed em / First time they fuss I'm breezin / Talkin bout, 'What's the reasons?' / I'm a pimp in every sense of the word, bitch."
+    | 
+    | Don't you just love the beauty of the English language?
+
+[quote]They can throw all the best stylists, trendy costumes, and glam photoshoots they can afford at Blue, it won't stop folks from seeing that she has zero star quality.
+
+I like Blue.
+
+----------------------------------------------------------------------------
+
+2024-03-14  [R60]  thread 34112148  record 34120319  Anonymous
+  TITLE: I don't think the other members of the What's My Line panel liked Dorothy Kilgallen, Part 3
+  REGISTER: PLAIN
+  PRECEDING [R59] record 34119538 (no explicit ref):
+    | I liked Joey Bishop
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-03-31  [R3]  thread 34185072  record 34186520  Anonymous
+  TITLE: Happy Eashter, Bishes!
+  REGISTER: PLAIN
+  PRECEDING [R2] record 34186513 (no explicit ref):
+    | Ok, kids, we're going on a Easter pill hunt to help mommy find her stash 🤪
+    | 
+    | Your new daddy, the fag, will help
+    | 
+    | Offsite Link
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2024-04-02  [R4]  thread 34191853  record 34191943  Anonymous
+  TITLE: I like my balls held
+  REGISTER: PLAIN
+  PRECEDING [R3] record 34191935 (no explicit ref):
+    | I like Crystal Light Concord Grape 🍇
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-04-13  [R82]  thread 33863765  record 34230903  Anonymous
+  TITLE: Are there any kayaking or canoeing enthusiasts here?
+  REGISTER: UNTAGGED
+  PRECEDING [R81] record 34230742 (no explicit ref):
+    | I like river kayaking.
+
+I like blue. Water.
+
+----------------------------------------------------------------------------
+
+2024-05-23  [R114]  thread 34348049  record 34366834  Anonymous
+  TITLE: Post a random fact that you enjoy, that people may not know
+  REGISTER: PLAIN
+  PRECEDING [R113] record 34366832 (no explicit ref):
+    | My recovery time is halved by the presence of large heavy balls on my face.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-05-28  [R16]  thread 34384127  record 34384765  Anonymous
+  TITLE: Exclusive: Kim Cattrall is crawling back to SJP with her tail between her legs
+  REGISTER: RESHAPED
+  PRECEDING [R15] record 34384748 (no explicit ref):
+    | I was molested.
+
+I like Blue Waffles
+
+----------------------------------------------------------------------------
+
+2024-06-08  [R6]  thread 34419322  record 34419354  Anonymous
+  TITLE: Is this supposed to be shocking, wagging one's pussy at every good-Iooking stud who walks by?
+  REGISTER: PLAIN
+  PRECEDING [R5] record 34419351 (no explicit ref):
+    | Is this an UN elaborate EST?
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2024-06-11  [R17]  thread 34425228  record 34426910  Anonymous
+  TITLE: They used to be called purple onions
+  REGISTER: RESHAPED
+  PRECEDING [R16] record 34426838 (explicit reply/quote):
+    | Offsite Link
+
+I like blue, r5.
+
+----------------------------------------------------------------------------
+
+2024-07-01  [R23]  thread 34499416  record 34500222  Anonymous
+  TITLE: DL phrases that always make you laugh
+  REGISTER: PLAIN
+  PRECEDING [R22] record 34500191 (no explicit ref):
+    | What are straight me so stupid?
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2024-07-09  [R4]  thread 34525149  record 34527447  Anonymous
+  TITLE: Lorna Luft was in the running to play Iola Boylan in “Mama’s Family”
+  REGISTER: UNTAGGED
+  PRECEDING [R3] record 34527408 (no explicit ref):
+    | Thank God we were spared the “Iola was molested” subplot.
+
+“Iola liked green, but I like blue!”
+
+----------------------------------------------------------------------------
+
+2024-08-15  [R48]  thread 34675112  record 34675348  Anonymous
+  TITLE: Gena Rowlands is DEAD TO ME
+  REGISTER: PLAIN
+  PRECEDING [R47] record 34675337 (no explicit ref):
+    | [quote]I work with retarded children...
+    | 
+    | My brother is...oh, never mind.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-08-18  [R69]  thread 34687376  record 34687918  Anonymous
+  TITLE: Alain Delon is dead to me!
+  REGISTER: UNTAGGED
+  PRECEDING [R68] record 34687917 (no explicit ref):
+    | One of the most beautiful men that ever lived.
+    | 
+    | But also not exactly one of its finest human beings, if his family's opinions and his support for Marine Le Pen are indicators.
+
+"Didn't he molest underage girls?"
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-10-23  [R67]  thread 34866127  record 34906685  Anonymous
+  TITLE: I'll be protesting outside of 45's rally at Madison Square Garden.
+  REGISTER: UNTAGGED
+  PRECEDING [R66] record 34906616 (no explicit ref):
+    | Circus clown, there should be three rings. The NY Magats going to this will arrive on the LIRR.
+
+I Like Blue
+
+With Kamala's face peeking out of the "e" and waving
+
+----------------------------------------------------------------------------
+
+2024-10-30  [R10]  thread 34927136  record 34927291  Anonymous
+  TITLE: Muriel! You fixted my Datalounge!
+  REGISTER: PLAIN
+  PRECEDING [R9] record 34927277 (no explicit ref):
+    | I actually had to work today!
+
+I like BLUE!
+
+----------------------------------------------------------------------------
+
+2024-11-21  [R162]  thread 35004585  record 35007653  Anonymous
+  TITLE: What would your DL-inspired rock band be called?
+  REGISTER: UNTAGGED
+  PRECEDING [R161] record 35007652 (no explicit ref):
+    | Europe Isn't a Country?
+    | 
+    | No Passport But I Know it all Anyway.
+
+I Like Blue
+
+From North
+
+Go Dilate
+
+The Mug Cradlers
+
+----------------------------------------------------------------------------
+
+2024-11-27  [R282]  thread 35004585  record 35024942  Anonymous
+  TITLE: What would your DL-inspired rock band be called?
+  REGISTER: PLAIN
+  PRECEDING [R281] record 35024936 (no explicit ref):
+    | We're Not Russian Trolls!
+
+I Like Blue
+
+----------------------------------------------------------------------------
+
+2024-12-08  [R3]  thread 35058517  record 35058533  Anonymous
+  TITLE: "Me and My Shadows: A Family Memoir"
+  REGISTER: RESHAPED
+  PRECEDING [R2] record 35058530 (no explicit ref):
+    | omg.  are you saying Lorna was molested?
+
+I like blue eye shadow.
+
+----------------------------------------------------------------------------
+
+2024-12-23  [R17]  thread 35108110  record 35108463  Anonymous
+  TITLE: Luigi serves preppy realness in Manhattan Criminal Court
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R16] record 35108452 (explicit reply/quote):
+    | If he’s fit, you must acquit!
+
+[quote] Burgundy/Maroon is my favorite color
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2024-12-27  [R40]  thread 35116392  record 35120472  Anonymous
+  TITLE: Which DL obsessions leave you bemused?
+  REGISTER: PLAIN
+  PRECEDING [R39] record 35120043 (no explicit ref):
+    | YIKES
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-01-02  [R11]  thread 35136087  record 35139147  Anonymous
+  TITLE: I enjoy male satisfaction
+  REGISTER: PLAIN
+  PRECEDING [R10] record 35139144 (no explicit ref):
+    | Then you have come to the right place, OP.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-01-04  [R55]  thread 35143976  record 35145920  Anonymous
+  TITLE: Datalounge turns 30 this year!
+  REGISTER: ORIGIN-REGISTER
+  PRECEDING [R54] record 35145919 (explicit reply/quote):
+    | And a fat baby and adult. We’re still talking about Muriel right? Right!
+
+[quote] She was a FAS baby
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-01-05  [R36]  thread 35145660  record 35150617  Anonymous
+  TITLE: Premonitions
+  REGISTER: UNTAGGED
+  PRECEDING [R35] record 35150527 (explicit reply/quote):
+    | I knew the second I heard the phone ring that my father was dead. He had not been ill, it was a freak accident in his own driveway. He was crushed by a driverless tow truck.
+
+[quote]A famous actors son showed up for a new job and told a new co worker that he , the son, was going to die that day. The co worker told him that was just nerves.
+
+[quote]By the end of the day he was dead
+
+I like blue. And I foresee your DEATH!
+
+----------------------------------------------------------------------------
+
+2025-01-14  [R134]  thread 35176820  record 35181538  Anonymous
+  TITLE: Los Angeles Fires pt 4 (formerly “Palisades” in pts 1 &2)
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R133] record 35181506 (explicit reply/quote):
+    | R131 that’s the paradox of California —in many high-income neighborhoods all the houses are cheek by jowl, few neighborhoods with gracious spreading landscaping. Well, maybe on the SF Peninsula in places like Atherton where the Silicon Valley billionaires live. But otherwise no.
+    | 
+    | If you’re used to how older neighborhoods on the east coast developed, it’s surprising to see all these California areas filled with huge houses, plastered right next to each other. Especially if your idea of the West as being wide-open spaces.
+
+R132, can you get it in other colors?  I like blue.
+
+----------------------------------------------------------------------------
+
+2025-02-21  [R84]  thread 35217842  record 35304564  Anonymous
+  TITLE: What are the secrets of The Datalounge?
+  REGISTER: PLAIN
+  PRECEDING [R83] record 35304546 (no explicit ref):
+    | ^^^ Shocked, I am, Lorna. Next thing you're going to tell me that Joey likes blue!
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-03-09  [R82]  thread 35352828  record 35358050  Anonymous
+  TITLE: Ione Skye says she dated Anthony Kiedis when she was 16 and he was 24
+  REGISTER: UNTAGGED
+  PRECEDING [R81] record 35357883 (explicit reply/quote):
+    | [quote] Okay, pedo
+    | 
+    | Typical loser frau cunt.
+
+R80 I like blue
+
+----------------------------------------------------------------------------
+
+2025-05-11  [R69]  thread 35533558  record 35534526  Anonymous
+  TITLE: Why won't Cher help her son?  What a bitch.
+  REGISTER: PLAIN
+  PRECEDING [R68] record 35534515 (no explicit ref):
+    | Cher's son is a tranny, too?
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2025-05-18  [R39]  thread 35549604  record 35551809  Anonymous
+  TITLE: Did Mikey Marinara just come out?
+  REGISTER: PLAIN
+  PRECEDING [R38] record 35551800 (no explicit ref):
+    | Does he leave the bush natural, trim it, or shave it bald?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-06-08  [R41]  thread 35607373  record 35609320  Anonymous
+  TITLE: Who are the most obsessive and/or disturbing posters?
+  REGISTER: RESHAPED, ORIGIN-REGISTER, META   [GARLAND-XREF]
+  PRECEDING [R40] record 35608905 (no explicit ref):
+    | The troll who keeps posting "Who are the most obsessive and/or disturbing posters?" threads.
+
+Recently I've been annoyed with the "Wasn't X the most beautiful or most talented ever in X?" threads.  Seemed like there were a lot of those in the past month.
+
+I'm also tired of the ubiquitous Liza troll adding an inane comment with a lot of sh's.
+
+Or the Lorna Luft/Joey Luft - "I was molested" or "I like blue" comments.  Seriously?  So tired and not funny.   Same with Vivian Vance.  It's dead.
+
+----------------------------------------------------------------------------
+
+2025-06-08  [R46]  thread 35607373  record 35609406  Anonymous
+  TITLE: Who are the most obsessive and/or disturbing posters?
+  REGISTER: RESHAPED
+  PRECEDING [R45] record 35609403 (no explicit ref):
+    | R44 - I think the obsessive grammar queens and the 'oh dear' posts.  It's a message board - there are typos, incorrect autocorrects, etc.   One out of 10 are good and need to be pointed out - the rest are unnecessary.
+
+I agree about Vivian Vance, but "I like blue" will always be evergreen with me.
+
+----------------------------------------------------------------------------
+
+2025-06-13  [R2]  thread 35623427  record 35624474  Anonymous
+  TITLE: Toilet Bowl Tablets
+  REGISTER: RESHAPED
+  PRECEDING [R1] record 35624471 (no explicit ref):
+    | Bleach tablets?
+
+I like blue toilet water.
+
+----------------------------------------------------------------------------
+
+2025-06-19  [R5]  thread 35639793  record 35640032  Anonymous
+  TITLE: Bananas baseball
+  REGISTER: UNTAGGED
+  PRECEDING [R3] record 35639901 (explicit reply/quote):
+    | r1 Not funny even in jest, plus that's tired and worn out at this point. Give it a rest.
+
+[quote] turn blue.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-06-30  [R321]  thread 35652123  record 35672356  Anonymous
+  TITLE: THEATRE GOSSIP #594: "THE NEW CABARET WAS A HORRENDOUS IDEA INEPTLY EXECUTED" EDITION
+  REGISTER: UNTAGGED
+  PRECEDING [R320] record 35672288 (explicit reply/quote):
+    | R315: "Bonnie Milligan gave a very... credible I'm Still Here..."
+    | 
+    | Oh, dear.
+
+R299 I like blue
+
+----------------------------------------------------------------------------
+
+2025-07-30  [R14]  thread 35757601  record 35758483  Anonymous
+  TITLE: For Crissakes, do NOT answer the question!
+  REGISTER: PLAIN
+  PRECEDING [R13] record 35758477 (no explicit ref):
+    | But if you talk about those of whom we do not speak, have you not spoken of that about which we do not talk?
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-07-31  [R58]  thread 35740706  record 35761511  Anonymous
+  TITLE: Sydney Sweeney the new face of American Eagle
+  REGISTER: RESHAPED
+  PRECEDING [R57] record 35761484 (no explicit ref):
+    | An elderly woman is firebombed in the streets and it's crickets from the left. Sydney Sweeny makes a dumb pun about jeans and all of a sudden they're clutching their pearls. Give me a fucking break.
+
+“Schidney Schweeney?” “I like blue…. JEANS!”
+
+----------------------------------------------------------------------------
+
+2025-08-01  [R145]  thread 35753503  record 35765595  Anonymous
+  TITLE: The Gays and Tennis, Part 189 -- The ASSphalt Season
+  REGISTER: PLAIN
+  PRECEDING [R144] record 35765593 (no explicit ref):
+    | powder blue
+    | 
+    | Offsite Link
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2025-08-19  [R26]  thread 35812571  record 35815350  Anonymous
+  TITLE: What things are extremely funny to dataloungers
+  REGISTER: PLAIN
+  PRECEDING [R25] record 35815331 (no explicit ref):
+    | Mia is bitch.
+
+I like blue
+
+----------------------------------------------------------------------------
+
+2025-08-31  [R3]  thread 35846054  record 35846092  Anonymous
+  TITLE: Lorna Luft and family at The Wizard of Oz at the Sphere
+  REGISTER: UNTAGGED
+  PRECEDING [R2] record 35846074 (no explicit ref):
+    | Judy deserves to have representation there. X
+
+Mean Sissy wore blue! Family wore blue! I like blue.
+
+----------------------------------------------------------------------------
+
+2025-09-26  [R334]  thread 35889191  record 35917909  Anonymous
+  TITLE: (title not captured)
+  REGISTER: RESHAPED
+  PRECEDING [R333] record 35917744 (no explicit ref):
+    | Now, now, now Lorna, we all know you're OLDER than Barry... perhaps you were the predator?  H'mmm?  Lusting after Johnny Bravo, really!
+
+I like blue balls.   Like those on grandpa smurf
+
+----------------------------------------------------------------------------
+
+2025-10-03  [R95]  thread 35933710  record 35935840  Anonymous
+  TITLE: THEATRE GOSSIP #602: The "Let's Irritate People Sick of Barry Williams" Edition
+  REGISTER: META   [NOISE-FLAG]
+  PRECEDING [R94] record 35935825 (explicit reply/quote):
+    | Just announced! Barry Williams in The Patricia Routledge Story!
+
+Dead horse beating is Datalounge's favorite sport, R93.
+
+Li-sha
+
+I like blue
+
+So young
+
+Let's be
+
+----------------------------------------------------------------------------
+
+2025-10-06  [R63]  thread 35934359  record 35940706  Anonymous
+  TITLE: Do you live in a blue state or a red state?
+  REGISTER: RESHAPED
+  PRECEDING [R62] record 35940184 (no explicit ref):
+    | I'm going to say Purple because Michigan tends to waffle, and I think my area went blue but there's a lot of red nearby
+
+I like blue states.
+
+----------------------------------------------------------------------------
+
+2025-12-06  [R12]  thread 36090238  record 36090508  Anonymous
+  TITLE: The Datalounge Awards 2026
+  REGISTER: RESHAPED
+  PRECEDING [R11] record 36090507 (no explicit ref):
+    | Most infuriating twink.
+
+Best "Let's Be..." Thread
+
+Best Ubiquitous Insertion of "I Like Blue"
+
+Media Personality Most in Need of a Kick to the Cuntbone
+
+Best Long-Running Thread
+
+Bitchiest Comment of the Year
+
+Longest Thread Without Mentioning Trump, Trans, or Royals
+
+----------------------------------------------------------------------------
+
+2025-12-09  [R36]  thread 36096334  record 36098229  Anonymous
+  TITLE: The 10th Official Post of Naked Men - Kick-Off to 2026
+  REGISTER: PLAIN
+  PRECEDING [R35] record 36098157 (no explicit ref):
+    | [quote] r/ladyboners
+    | 
+    | A truly disgusting name for a subreddit.
+
+I like blue!
+
+----------------------------------------------------------------------------
+
+2025-12-30  [R44]  thread 36150149  record 36153680  Anonymous
+  TITLE: Surprising celebrity liberals/Democrats?
+  REGISTER: RESHAPED
+  PRECEDING [R43] record 36153360 (no explicit ref):
+    | Carroll O'Connor
+
+I like blue states.
+
+----------------------------------------------------------------------------
+
+2026-01-01  [R65]  thread 36157485  record 36158189  Anonymous
+  TITLE: MTV IS DEAD TO ME!!!
+  REGISTER: RESHAPED
+  PRECEDING [R64] record 36158042 (explicit reply/quote):
+    | r24 True. But MTV was at its most popular in the late 90s-mid 2000s because of millenials.
+
+[quote]Spoken like a true dumbass who voted for Trump
+
+You dipshits need to learn to disagree without bringing Trump into everything.
+
+"I like blue "
+
+"YOU FUCKING MAGAT!"
+
+----------------------------------------------------------------------------
+
+2026-02-06  [R2]  thread 36251504  record 36251512  Anonymous
+  TITLE: I need clarification on some Datalounge 'running gags'
+  REGISTER: PLAIN
+  PRECEDING [R1] record 36251509 (no explicit ref):
+    | Don't forget Cane Face and Poo Shoes! Also, graxy.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2026-02-07  [R168]  thread 36251504  record 36253873  Anonymous
+  TITLE: I need clarification on some Datalounge 'running gags'
+  REGISTER: META
+  PRECEDING [R167] record 36253867 (no explicit ref):
+    | Has anyone seen Sherri Papini, with her signature long, blonde hair?
+
+This thread is another stroll down memory lane -complete with laughter and tears. Might I humbly add:
+
+So young!
+
+I like blue.
+
+A kick in the cunt bone.
+
+... and so many others that have made me laugh out loud over the years! Say what you will about it, THE Datalounge has personality!
+
+----------------------------------------------------------------------------
+
+2026-03-14  [R401]  thread 36327761  record 36336378  Anonymous
+  TITLE: Liza's book out today: the wildest revelations in it from the Guardian
+  REGISTER: UNTAGGED   [NOISE-FLAG]
+  PRECEDING [R400] record 36336368 (explicit reply/quote):
+    | Poor Lorna.
+
+[quote]How...colorful, [R385].
+
+Must be why I like blue.
+
+----------------------------------------------------------------------------
+
+2026-06-23  [R1]  thread 36555256  record 36555482  Anonymous
+  TITLE: DL phrases you use in real life
+  REGISTER: RESHAPED
+  PRECEDING [R31] record 36555256 (no explicit ref):
+    | I use “He sounds exhausting” and “I hate him with the heat of 1000 suns.”
+    | 
+    | I also use Eldergay constantly
+
+I tell random people that I like blue, and I call people cunts under my breath.
+
+I'm so ashamed.
+
+----------------------------------------------------------------------------
+
+2026-06-24  [R160]  thread 36548157  record 36561305  Anonymous
+  TITLE: Piss Poor Lying Excuse:  Trump claims Reflecting Pool was vandalized and says law enforcement is investigating
+  REGISTER: RESHAPED
+  PRECEDING [R159] record 36561157 (no explicit ref):
+    | They need to get the algae out of there FAST.  There's a link between it and ALS.
+
+I like blue (reflecting pools)
+
+----------------------------------------------------------------------------
+
+2026-06-25  [R57]  thread 36563707  record 36565151  Anonymous
+  TITLE: DLConfessions
+  REGISTER: PLAIN
+  PRECEDING [R56] record 36565149 (no explicit ref):
+    | I was molested.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2026-06-27  [R8]  thread 36569736  record 36569860  Anonymous
+  TITLE: "Liza! at 80: A Celebration in Song and Dance"
+  REGISTER: PLAIN
+  PRECEDING [R7] record 36569855 (no explicit ref):
+    | No, she was too busy working with clay.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2026-06-27  [R9]  thread 36569743  record 36569904  Anonymous
+  TITLE: Judy Garland - Talk show host?
+  REGISTER: PLAIN
+  PRECEDING [R8] record 36569898 (no explicit ref):
+    | ^Moms
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2026-06-29  [R57]  thread 36575306  record 36577781  Anonymous
+  TITLE: (title not captured)
+  REGISTER: UNTAGGED
+  PRECEDING [R56] record 36577773 (no explicit ref):
+    | R53, my point exactly, thanks.
+
+I was molested!
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2026-07-04  [R2]  thread 36594766  record 36594785  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED, ORIGIN-REGISTER   [GARLAND-XREF]
+  PRECEDING [R1] record 36594770 (no explicit ref):
+    | Those are the two I don't get!
+
+"I was molested" would show up in confessional/victim threads in the way that Darfour orphan shows up in food threads. It's meant to be ironic, taking the seriousness and oversharing of the thread down a notch.
+
+As far as I know Lorna wasn't molested although she says in her book she and joey had a pervy doctor when they were little. She never used the word molested though. I dunno what the I like blue is from.
+
+----------------------------------------------------------------------------
+
+2026-07-04  [R3]  thread 36594766  record 36594793  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED, ORIGIN-REGISTER
+  PRECEDING [R2] record 36594785 (no explicit ref):
+    | "I was molested" would show up in confessional/victim threads in the way that Darfour orphan shows up in food threads. It's meant to be ironic, taking the seriousness and oversharing of the thread down a notch.
+    | 
+    | As far as I know Lorna wasn't molested although she says in her book she and joey had a pervy doctor when they were little. She never used the word molested though. I dunno what the I like blue is from.
+
+Is the "I like blue" supposed to suggest Joey is retarded?
+
+----------------------------------------------------------------------------
+
+2026-07-04  [R9]  thread 36594766  record 36594904  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED   [NOISE-FLAG]
+  PRECEDING [R8] record 36594901 (no explicit ref):
+    | r2 But people use the “I was molested” in all type of threads to the point of overkill. It’s really moronic. Generally, sexual assault is not funny.
+
+"I like blue" is perhaps my all time favorite DLism.
+
+The joke is about wanting to join in on the bitching, complaining, whatever, but not having the skill to do effectively.
+
+It's the awkward kid at the high school dance trying to impress the hot girl by saying something he thinks is clever but is so inane, so random, that it becomes accidentally hysterical.
+
+When delivered at just the right time, in just the right thread, it always made me smile.
+
+----------------------------------------------------------------------------
+
+2026-07-04  [R24]  thread 36594766  record 36596062  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED, ORIGIN-REGISTER
+  PRECEDING [R23] record 36596051 (explicit reply/quote):
+    | Wow, did R9 get the origins of Me Yike Blue wrong.
+    | 
+    | But I gotta hand it to you, you owned that stupidity like no one I've ever encountered here.
+
+[quote] Is the "I like blue" supposed to suggest Joey is retarded?
+
+Well, slow and/or a simpleton perhaps having suffered fetal alcohol syndrome.
+
+----------------------------------------------------------------------------
+
+2026-07-05  [R40]  thread 36594766  record 36597663  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED   [NOISE-FLAG]
+  PRECEDING [R39] record 36597562 (no explicit ref):
+    | I never understood the thing about Carly Simon giving her son a blowjob.
+
+Didn't I like blue originate in the first 9/11 thread? Someone said  "the sky was so blue that day"  and the I like blue response was born?
+
+----------------------------------------------------------------------------
+
+2026-07-06  [R46]  thread 36594766  record 36601939  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED, ORIGIN-REGISTER, META   [GARLAND-XREF]
+  PRECEDING [R45] record 36601935 (no explicit ref):
+    | Lucy had played a bitch rather successfully in "The Big Street", so she certainly could have done it well.
+
+I like blue was an actual quote from Joey.  A very little boy Joey.  He was on Judy's show and some question led to the answer.   Smell her or a variant as been around for decades.   I personally like "Well smell you Princess Grace."  I first hear that from Selma Diamond on Night Court when I was a kid.  It never left me and I use it whenever I can.  The Lorna Luft molested it just a way to be a little funny while pissing off so many of the upper crust of Datalounge.  Sort of like Jane Jackson asking where the donuts are.
+
+----------------------------------------------------------------------------
+
+2026-07-07  [R50]  thread 36594766  record 36603249  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED, ORIGIN-REGISTER
+  PRECEDING [R49] record 36602386 (explicit reply/quote):
+    | I wish Gary Morton had talked Lucy out of Mame.
+
+[quote] I like blue was an actual quote from Joey. A very little boy Joey.
+
+Wait, Joey is a boy? I always thought she was a redheaded girl.
+
+----------------------------------------------------------------------------
+
+2026-07-12  [R170]  thread 36619373  record 36620439  Anonymous
+  TITLE: Lindsay Graham is DEAD TO ME!
+  REGISTER: UNTAGGED
+  PRECEDING [R169] record 36620436 (explicit reply/quote):
+    | R163, don’t you realize what a pulmonary embolism is? It’s a clot in another part of the body (like those developed in legs that have not been active for hours) that has traveled to the lungs or heart. Geez.
+    | 
+    | Even young people have to worry about blood clots in the legs when on a long flight with no activity. But seniors are especially susceptible to clots.
+
+R167, me, mom. I like blue
+
+----------------------------------------------------------------------------
+
+2026-07-15  [R17]  thread 36628472  record 36628703  Anonymous
+  TITLE: Bisexuals are actually a wonderful proof that same sex attraction is pretty common, and normal.
+  REGISTER: PLAIN
+  PRECEDING [R16] record 36628678 (no explicit ref):
+    | I agree that 3 on the Kinsey scale or 50/50 is probably quite rare. Most are 1,2 or 4,5.
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2026-07-17  [R58]  thread 36594766  record 36635037  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED
+  PRECEDING [R57] record 36635005 (no explicit ref):
+    | I think it's to prevent old litigious Brenda from seeing her name in search.
+
+I’ve used I Like Blue in real life when some dunce says something so stupid it’s the only way I can reply without ripping them a new one.
+
+----------------------------------------------------------------------------
+
+2026-07-17  [R63]  thread 36594766  record 36635559  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED, ORIGIN-REGISTER
+  PRECEDING [R62] record 36635550 (no explicit ref):
+    | Gary Morton was quite good in Postcards from the Edge as Meryl Streep's agent. He only appeared in one other movie, Lenny.
+    | 
+    | Shirley MacLaine is desperately stealing focus making faces, but it is pretty funny.
+    | 
+    | Offsite Link
+
+To make "I like blue" more explicit in suggesting simplemindedness, I coined "I like the shapes that aren't circles."
+
+----------------------------------------------------------------------------
+
+2026-07-20  [R125]  thread 36594766  record 36594766  Anonymous
+  TITLE: Long-running Datalounge jokes you never understood during all your time here
+  REGISTER: RESHAPED, ORIGIN-REGISTER   [GARLAND-XREF]
+
+"I like blue" attributed to Joey Luft and "I was molested" attributed to Lorna Luft.
+
+Why were those ever supposed to be funny? Could someone please explain?
+
+----------------------------------------------------------------------------
+
+2026-07-26  [R11]  thread 36662196  record 36662420  Anonymous
+  TITLE: The final Liza! Thread
+  REGISTER: PLAIN
+  PRECEDING [R10] record 36662350 (no explicit ref):
+    | One more time Liza!
+    | 
+    | Offsite Link
+
+I like blue.
+
+----------------------------------------------------------------------------
+
+2026-07-27  [R39]  thread 36663480  record 36665205  Anonymous
+  TITLE: Why don’t people where colors anymore?
+  REGISTER: PLAIN
+  PRECEDING [R38] record 36665202 (no explicit ref):
+    | r28 I used to hate the bland interiors. But they actually have a certain Song dynasty aesthetic (likely not deliberate) that I have come to appreciate.
+    | 
+    | Offsite Link
+
+I like Blue
+
+----------------------------------------------------------------------------
+
+============================================================================
+APPENDIX — 1 hit(s) of this term with no recoverable date
+============================================================================
+
+UNDATED  [R13]  thread 26632885  record 26633624  Anonymous
+  TITLE: Tell Me Why On Earth Anyone Would Want To Go "'Round The Mulberry Bush"?
+  REGISTER: RESHAPED
+  PRECEDING [R12] record 26633572 (no explicit ref):
+    | Fuck all of you...I grew up with 30 siblings, and we lived in a damn SHOE!  Our mother never knew what to do.
+
+I like blueberries.
+
+----------------------------------------------------------------------------
+

@@ -1,0 +1,137 @@
+/Users/jcohen217@cable.comcast.com/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Peg — lesbian-venue probe
+Project: https://kcyzvdrtjjshcckosjeb.supabase.co
+Streaming from record_id 19,653,498 (500,000 rows done)
+  550,000 rows | peg_hits=80 nutloaf=28
+[heartbeat] 15:22:08 rows=550000 rpm=inf retries=0 eta~0min
+  600,000 rows | peg_hits=87 nutloaf=29
+[heartbeat] 15:24:10 rows=600000 rpm=24595 retries=0 eta~118min
+  650,000 rows | peg_hits=90 nutloaf=30
+[heartbeat] 15:26:12 rows=650000 rpm=24559 retries=0 eta~116min
+  700,000 rows | peg_hits=101 nutloaf=34
+[heartbeat] 15:28:10 rows=700000 rpm=24985 retries=0 eta~112min
+  750,000 rows | peg_hits=112 nutloaf=43
+[heartbeat] 15:30:11 rows=750000 rpm=25163 retries=0 eta~109min
+  800,000 rows | peg_hits=121 nutloaf=44
+[heartbeat] 15:32:16 rows=800000 rpm=24432 retries=0 eta~111min
+  850,000 rows | peg_hits=131 nutloaf=44
+[heartbeat] 15:34:18 rows=850000 rpm=24266 retries=0 eta~109min
+  900,000 rows | peg_hits=138 nutloaf=45
+[heartbeat] 15:36:10 rows=900000 rpm=25681 retries=0 eta~101min
+  950,000 rows | peg_hits=143 nutloaf=45
+[heartbeat] 15:38:13 rows=950000 rpm=25506 retries=0 eta~100min
+  1,000,000 rows | peg_hits=145 nutloaf=45
+[heartbeat] 15:40:06 rows=1000000 rpm=25356 retries=0 eta~99min
+  1,050,000 rows | peg_hits=154 nutloaf=49
+[heartbeat] 15:41:55 rows=1050000 rpm=27047 retries=0 eta~91min
+  1,100,000 rows | peg_hits=159 nutloaf=59
+[heartbeat] 15:43:50 rows=1100000 rpm=26800 retries=0 eta~90min
+  1,150,000 rows | peg_hits=166 nutloaf=60
+[heartbeat] 15:45:44 rows=1150000 rpm=26181 retries=0 eta~90min
+  1,200,000 rows | peg_hits=169 nutloaf=61
+[heartbeat] 15:47:45 rows=1200000 rpm=25502 retries=0 eta~90min
+  1,250,000 rows | peg_hits=177 nutloaf=63
+[heartbeat] 15:49:54 rows=1250000 rpm=24060 retries=0 eta~94min
+  1,300,000 rows | peg_hits=183 nutloaf=70
+[heartbeat] 15:51:48 rows=1300000 rpm=24707 retries=0 eta~89min
+  1,350,000 rows | peg_hits=195 nutloaf=73
+[heartbeat] 15:53:43 rows=1350000 rpm=26132 retries=0 eta~82min
+  1,400,000 rows | peg_hits=201 nutloaf=74
+[heartbeat] 15:55:46 rows=1400000 rpm=25263 retries=0 eta~83min
+  1,450,000 rows | peg_hits=206 nutloaf=76
+[heartbeat] 15:57:47 rows=1450000 rpm=24671 retries=0 eta~83min
+  1,500,000 rows | peg_hits=212 nutloaf=77
+[heartbeat] 15:59:36 rows=1500000 rpm=25993 retries=0 eta~77min
+  1,550,000 rows | peg_hits=233 nutloaf=82
+[heartbeat] 16:01:27 rows=1550000 rpm=27185 retries=0 eta~72min
+  1,600,000 rows | peg_hits=243 nutloaf=82
+[heartbeat] 16:03:21 rows=1600000 rpm=26698 retries=0 eta~71min
+  1,650,000 rows | peg_hits=245 nutloaf=83
+[heartbeat] 16:05:16 rows=1650000 rpm=26291 retries=0 eta~70min
+  1,700,000 rows | peg_hits=254 nutloaf=89
+[heartbeat] 16:07:06 rows=1700000 rpm=26673 retries=0 eta~67min
+  1,750,000 rows | peg_hits=261 nutloaf=91
+[heartbeat] 16:09:05 rows=1750000 rpm=26171 retries=0 eta~67min
+  1,800,000 rows | peg_hits=267 nutloaf=93
+[heartbeat] 16:11:02 rows=1800000 rpm=25423 retries=0 eta~67min
+  1,850,000 rows | peg_hits=273 nutloaf=95
+[heartbeat] 16:12:52 rows=1850000 rpm=26369 retries=0 eta~63min
+  1,900,000 rows | peg_hits=279 nutloaf=100
+[heartbeat] 16:14:45 rows=1900000 rpm=26967 retries=0 eta~59min
+  1,950,000 rows | peg_hits=282 nutloaf=100
+[heartbeat] 16:16:43 rows=1950000 rpm=25999 retries=0 eta~60min
+  2,000,000 rows | peg_hits=287 nutloaf=102
+[heartbeat] 16:18:43 rows=2000000 rpm=25141 retries=0 eta~60min
+  2,050,000 rows | peg_hits=295 nutloaf=105
+[heartbeat] 16:20:48 rows=2050000 rpm=24543 retries=0 eta~59min
+  2,100,000 rows | peg_hits=300 nutloaf=105
+[heartbeat] 16:22:50 rows=2100000 rpm=24303 retries=0 eta~58min
+  2,150,000 rows | peg_hits=310 nutloaf=109
+[heartbeat] 16:24:43 rows=2150000 rpm=25493 retries=0 eta~53min
+  2,200,000 rows | peg_hits=315 nutloaf=112
+[heartbeat] 16:26:34 rows=2200000 rpm=26778 retries=0 eta~49min
+  2,250,000 rows | peg_hits=319 nutloaf=120
+[heartbeat] 16:28:27 rows=2250000 rpm=26750 retries=0 eta~47min
+  2,300,000 rows | peg_hits=326 nutloaf=121
+[heartbeat] 16:30:23 rows=2300000 rpm=26267 retries=0 eta~46min
+  2,350,000 rows | peg_hits=335 nutloaf=127
+[heartbeat] 16:32:17 rows=2350000 rpm=26104 retries=0 eta~44min
+  2,400,000 rows | peg_hits=347 nutloaf=130
+[heartbeat] 16:34:11 rows=2400000 rpm=26320 retries=0 eta~42min
+  2,450,000 rows | peg_hits=354 nutloaf=133
+[heartbeat] 16:36:08 rows=2450000 rpm=25992 retries=0 eta~40min
+  2,500,000 rows | peg_hits=358 nutloaf=134
+[heartbeat] 16:38:01 rows=2500000 rpm=26084 retries=0 eta~38min
+  2,550,000 rows | peg_hits=364 nutloaf=135
+[heartbeat] 16:39:50 rows=2550000 rpm=27018 retries=0 eta~35min
+  2,600,000 rows | peg_hits=367 nutloaf=137
+[heartbeat] 16:41:37 rows=2600000 rpm=27745 retries=0 eta~32min
+  2,650,000 rows | peg_hits=369 nutloaf=141
+[heartbeat] 16:43:24 rows=2650000 rpm=28001 retries=0 eta~30min
+  2,700,000 rows | peg_hits=375 nutloaf=141
+[heartbeat] 16:45:09 rows=2700000 rpm=28278 retries=0 eta~28min
+  2,750,000 rows | peg_hits=386 nutloaf=143
+[heartbeat] 16:47:07 rows=2750000 rpm=26985 retries=0 eta~28min
+  2,800,000 rows | peg_hits=396 nutloaf=146
+[heartbeat] 16:48:52 rows=2800000 rpm=26951 retries=0 eta~26min
+  2,850,000 rows | peg_hits=405 nutloaf=146
+[heartbeat] 16:50:36 rows=2850000 rpm=28635 retries=0 eta~23min
+  2,900,000 rows | peg_hits=408 nutloaf=148
+[heartbeat] 16:52:32 rows=2900000 rpm=27288 retries=0 eta~22min
+  2,950,000 rows | peg_hits=418 nutloaf=149
+[heartbeat] 16:54:24 rows=2950000 rpm=26308 retries=0 eta~21min
+  3,000,000 rows | peg_hits=421 nutloaf=152
+[heartbeat] 16:56:15 rows=3000000 rpm=26815 retries=0 eta~19min
+  3,050,000 rows | peg_hits=425 nutloaf=153
+[heartbeat] 16:58:05 rows=3050000 rpm=27208 retries=0 eta~17min
+  3,100,000 rows | peg_hits=426 nutloaf=156
+[heartbeat] 16:59:54 rows=3100000 rpm=27427 retries=0 eta~15min
+  3,150,000 rows | peg_hits=431 nutloaf=165
+[heartbeat] 17:01:46 rows=3150000 rpm=27148 retries=0 eta~13min
+  3,200,000 rows | peg_hits=433 nutloaf=167
+[heartbeat] 17:03:35 rows=3200000 rpm=27169 retries=0 eta~11min
+  3,250,000 rows | peg_hits=436 nutloaf=170
+[heartbeat] 17:05:24 rows=3250000 rpm=27557 retries=0 eta~9min
+  3,300,000 rows | peg_hits=441 nutloaf=174
+[heartbeat] 17:07:05 rows=3300000 rpm=28562 retries=0 eta~7min
+  3,350,000 rows | peg_hits=443 nutloaf=177
+[heartbeat] 17:08:50 rows=3350000 rpm=29112 retries=0 eta~5min
+  3,400,000 rows | peg_hits=454 nutloaf=179
+[heartbeat] 17:10:32 rows=3400000 rpm=29040 retries=0 eta~3min
+  3,450,000 rows | peg_hits=462 nutloaf=187
+[heartbeat] 17:12:23 rows=3450000 rpm=28184 retries=0 eta~2min
+
+Stream complete: 3,485,711 rows | peg_hits=467 nutloaf=195
+
+Backfilling titles for 14 threads…
+Traceback (most recent call last):
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/spike_peg_venue.py", line 561, in <module>
+    main()
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/spike_peg_venue.py", line 555, in main
+    venue_hits, _ = write_report_and_verdict(peg_hits, nutloaf_hits, cache)
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/spike_peg_venue.py", line 389, in write_report_and_verdict
+    vh_rows = "\n".join(
+  File "/Users/jcohen217@cable.comcast.com/datalounge-archive/spike_peg_venue.py", line 390, in <genexpr>
+    f"| {h.get('create_timestamp','')[:10] or '—'} | {h['thread_id']} | "
+TypeError: 'NoneType' object is not subscriptable

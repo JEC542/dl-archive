@@ -1,0 +1,3423 @@
+[
+  {
+    "scaffold": "The",
+    "kind": "prefix",
+    "n_fills": 42,
+    "fills": [
+      {
+        "fill": "Voice of the Night",
+        "full_author": "The Voice of the Night",
+        "post_count": 224,
+        "distinct_threads": 3,
+        "sample_ids": [
+          8472132,
+          8472143,
+          8472148,
+          8472157,
+          8472182
+        ]
+      },
+      {
+        "fill": "Ghost of Great Hollywood",
+        "full_author": "The Ghost of Great Hollywood",
+        "post_count": 26,
+        "distinct_threads": 1,
+        "sample_ids": [
+          9924411,
+          9924466,
+          9932117,
+          9932123,
+          9932126
+        ]
+      },
+      {
+        "fill": "Ghost of Walter Matthau",
+        "full_author": "The Ghost of Walter Matthau",
+        "post_count": 55,
+        "distinct_threads": 1,
+        "sample_ids": [
+          10589577,
+          10589712,
+          10589716,
+          10589729,
+          10589949
+        ]
+      },
+      {
+        "fill": "Pig in Knickers",
+        "full_author": "The Pig in Knickers",
+        "post_count": 90,
+        "distinct_threads": 1,
+        "sample_ids": [
+          12737815,
+          12737822,
+          12737825,
+          12737829,
+          12737831
+        ]
+      },
+      {
+        "fill": "run in Jerry Hall's nylons",
+        "full_author": "The run in Jerry Hall's nylons",
+        "post_count": 138,
+        "distinct_threads": 1,
+        "sample_ids": [
+          12981645,
+          12981681,
+          12981735,
+          12981887,
+          12981905
+        ]
+      },
+      {
+        "fill": "Southern Belles",
+        "full_author": "The Southern Belles",
+        "post_count": 26,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15469894,
+          15469926,
+          15469953,
+          15469968,
+          15470035
+        ]
+      },
+      {
+        "fill": "Jane Jackson Institute for Islamic Insomnia",
+        "full_author": "The Jane Jackson Institute for Islamic Insomnia",
+        "post_count": 8,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15494639,
+          15494749,
+          15494757,
+          15494768,
+          15494880
+        ]
+      },
+      {
+        "fill": "Secret Society",
+        "full_author": "The Secret Society",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15526274
+        ]
+      },
+      {
+        "fill": "Tal Shiar",
+        "full_author": "The Tal Shiar",
+        "post_count": 405,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15536836,
+          15536855,
+          15536955,
+          15537006,
+          15537023
+        ]
+      },
+      {
+        "fill": "Evening Punctuationist",
+        "full_author": "The Evening Punctuationist",
+        "post_count": 7,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15564695,
+          15571446,
+          15571464,
+          15571625,
+          15575127
+        ]
+      },
+      {
+        "fill": "Jewish Science",
+        "full_author": "The Jewish Science",
+        "post_count": 16,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15579480,
+          15579507,
+          15580971,
+          15581874,
+          15581886
+        ]
+      },
+      {
+        "fill": "Donald",
+        "full_author": "The Donald",
+        "post_count": 2,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15604995,
+          15640759
+        ]
+      },
+      {
+        "fill": "Nick Baga Troll",
+        "full_author": "The Nick Baga Troll",
+        "post_count": 16,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15656748,
+          15656885,
+          15658197,
+          15658247,
+          15659062
+        ]
+      },
+      {
+        "fill": "Trick Was Not Calling From Inside The House",
+        "full_author": "The Trick Was Not Calling From Inside The House",
+        "post_count": 23,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15703019,
+          15703054,
+          15705442,
+          15705556,
+          15705666
+        ]
+      },
+      {
+        "fill": "Good News Fairy",
+        "full_author": "The Good News Fairy",
+        "post_count": 6,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15774439,
+          15774443,
+          15774508,
+          15774511,
+          15775740
+        ]
+      },
+      {
+        "fill": "Watcher",
+        "full_author": "The Watcher",
+        "post_count": 42,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15946321,
+          15949510,
+          15950370,
+          15950385,
+          15950610
+        ]
+      },
+      {
+        "fill": "Dirty Dozen",
+        "full_author": "The Dirty Dozen",
+        "post_count": 601,
+        "distinct_threads": 1,
+        "sample_ids": [
+          16656569,
+          16656735,
+          16657471,
+          16657503,
+          16657528
+        ]
+      },
+      {
+        "fill": "Ghost of Dr Fredric Brandt",
+        "full_author": "The Ghost of Dr Fredric Brandt",
+        "post_count": 155,
+        "distinct_threads": 1,
+        "sample_ids": [
+          16920878,
+          16920881,
+          16920885,
+          16920892,
+          16920901
+        ]
+      },
+      {
+        "fill": "Ghost of Geraldine Pag",
+        "full_author": "The Ghost of Geraldine Pag",
+        "post_count": 226,
+        "distinct_threads": 1,
+        "sample_ids": [
+          16981814,
+          16981818,
+          16981820,
+          16981826,
+          16981828
+        ]
+      },
+      {
+        "fill": "Hills Have Eyes",
+        "full_author": "The Hills Have Eyes",
+        "post_count": 47,
+        "distinct_threads": 1,
+        "sample_ids": [
+          18713913,
+          18714053,
+          18714541,
+          18714809,
+          18714815
+        ]
+      },
+      {
+        "fill": "Bold amp The Beautiful Insider",
+        "full_author": "The Bold &amp; The Beautiful Insider",
+        "post_count": 541,
+        "distinct_threads": 1,
+        "sample_ids": [
+          19030308,
+          19030375,
+          19030498,
+          19030527,
+          19031297
+        ]
+      },
+      {
+        "fill": "B",
+        "full_author": "The B",
+        "post_count": 601,
+        "distinct_threads": 1,
+        "sample_ids": [
+          19420680,
+          19420690,
+          19420707,
+          19420717,
+          19420720
+        ]
+      },
+      {
+        "fill": "Christmas Mouse",
+        "full_author": "The Christmas Mouse",
+        "post_count": 45,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20174378,
+          20174403,
+          20174428,
+          20174444,
+          20174475
+        ]
+      },
+      {
+        "fill": "best part of waking up",
+        "full_author": "The best part of waking up",
+        "post_count": 16,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20218810,
+          20218843,
+          20218850,
+          20218858,
+          20218863
+        ]
+      },
+      {
+        "fill": "Watcher Vol 3",
+        "full_author": "The Watcher Vol. 3",
+        "post_count": 604,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23046964,
+          23046967,
+          23046991,
+          23047049,
+          23047062
+        ]
+      },
+      {
+        "fill": "usual suspect",
+        "full_author": "The usual suspect",
+        "post_count": 603,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23186908,
+          23186943,
+          23187199,
+          23187318,
+          23187340
+        ]
+      },
+      {
+        "fill": "Colonel",
+        "full_author": "The Colonel",
+        "post_count": 604,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23250404,
+          23250426,
+          23250689,
+          23250700,
+          23251107
+        ]
+      },
+      {
+        "fill": "usual suspect Title credit R69 Pt 12 Special thanks TVBrad",
+        "full_author": "The usual suspect. Title credit: R69 Pt 12. Special thanks: @TVBrad",
+        "post_count": 603,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23256388,
+          23256397,
+          23256503,
+          23256822,
+          23257047
+        ]
+      },
+      {
+        "fill": "usual suspect Title credit R568 Part 14",
+        "full_author": "The usual suspect. Title credit: R568 Part 14.",
+        "post_count": 603,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23371197,
+          23371199,
+          23371217,
+          23372151,
+          23372194
+        ]
+      },
+      {
+        "fill": "usual suspect Title credit R564 Part 12",
+        "full_author": "The usual suspect. Title credit: R564 Part 12",
+        "post_count": 460,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23491768,
+          23491787,
+          23491814,
+          23491870,
+          23491906
+        ]
+      },
+      {
+        "fill": "OP Bracing Himself For A Litany of Ridicule",
+        "full_author": "The OP Bracing Himself For A Litany of Ridicule",
+        "post_count": 25,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23526760,
+          23526771,
+          23531314,
+          23532152,
+          23532195
+        ]
+      },
+      {
+        "fill": "future Mr Torres",
+        "full_author": "The future Mr. Torres \u2764\ufe0f",
+        "post_count": 92,
+        "distinct_threads": 1,
+        "sample_ids": [
+          25083506,
+          25083511,
+          25083514,
+          25083525,
+          25083529
+        ]
+      },
+      {
+        "fill": "Rosebud Theatre",
+        "full_author": "The Rosebud Theatre",
+        "post_count": 52,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26678986,
+          26679000,
+          26679127,
+          26679145,
+          26679174
+        ]
+      },
+      {
+        "fill": "DataLounge Social Research Center",
+        "full_author": "The DataLounge Social Research Center",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26971237
+        ]
+      },
+      {
+        "fill": "Rats Are Fleeing",
+        "full_author": "The Rats Are Fleeing",
+        "post_count": 180,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27161883,
+          27161912,
+          27161919,
+          27161922,
+          27161940
+        ]
+      },
+      {
+        "fill": "ICU Nurse",
+        "full_author": "The ICU Nurse",
+        "post_count": 170,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27167043,
+          27167126,
+          27167140,
+          27167183,
+          27167190
+        ]
+      },
+      {
+        "fill": "nursing home on Third Avenue",
+        "full_author": "The nursing home on Third Avenue",
+        "post_count": 326,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27201166,
+          27201176,
+          27201178,
+          27201181,
+          27201182
+        ]
+      },
+      {
+        "fill": "more you know",
+        "full_author": "The more you know!",
+        "post_count": 3,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27393226,
+          27393464,
+          27420591
+        ]
+      },
+      {
+        "fill": "Joyful Ghost of RBG",
+        "full_author": "The Joyful Ghost of RBG",
+        "post_count": 93,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28006415,
+          28006433,
+          28006441,
+          28006444,
+          28006445
+        ]
+      },
+      {
+        "fill": "old ways were best",
+        "full_author": "The old ways were best",
+        "post_count": 26,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28015134,
+          28015147,
+          28015174,
+          28015203,
+          28015371
+        ]
+      },
+      {
+        "fill": "Usual Suspect",
+        "full_author": "The Usual Suspect",
+        "post_count": 444,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28538447,
+          28538463,
+          28538574,
+          28538588,
+          28538600
+        ]
+      },
+      {
+        "fill": "Duchess of Cornhole",
+        "full_author": "The Duchess of Cornhole",
+        "post_count": 32,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28682813,
+          28682825,
+          28682827,
+          28682832,
+          28682838
+        ]
+      }
+    ],
+    "total_post_count": 8238,
+    "total_distinct_threads": 44,
+    "first_seen": "2009-10-28T00:00:00+00:00",
+    "last_seen": "2021-06-11T00:00:00+00:00"
+  },
+  {
+    "scaffold": "I",
+    "kind": "prefix",
+    "n_fills": 29,
+    "fills": [
+      {
+        "fill": "have never joined Facebook maybe that is why it bores me",
+        "full_author": "I have never joined Facebook, maybe that is why it bores me",
+        "post_count": 96,
+        "distinct_threads": 1,
+        "sample_ids": [
+          10269672,
+          10269689,
+          10269701,
+          10269749,
+          10269767
+        ]
+      },
+      {
+        "fill": "don't wheeze anymore",
+        "full_author": "I don't wheeze anymore!",
+        "post_count": 109,
+        "distinct_threads": 1,
+        "sample_ids": [
+          12479961,
+          12479983,
+          12480028,
+          12480033,
+          12480036
+        ]
+      },
+      {
+        "fill": "can't even",
+        "full_author": "I can't even!",
+        "post_count": 40,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15520539,
+          15520562,
+          15520575,
+          15520580,
+          15520582
+        ]
+      },
+      {
+        "fill": "weep for the future",
+        "full_author": "I weep for the future",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15584744
+        ]
+      },
+      {
+        "fill": "know boo hiss e1derghey",
+        "full_author": "I know, boo hiss e1derghey",
+        "post_count": 20,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15607767,
+          15607798,
+          15607835,
+          15607840,
+          15607852
+        ]
+      },
+      {
+        "fill": "am thin and gorgeous",
+        "full_author": "I am thin and gorgeous!",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15608617,
+          15608721,
+          15608853,
+          15608953
+        ]
+      },
+      {
+        "fill": "don't quite buy it buy anyway",
+        "full_author": "I don't quite buy it, buy anyway...",
+        "post_count": 3,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15689621,
+          15689683,
+          15689701
+        ]
+      },
+      {
+        "fill": "know Mary",
+        "full_author": "I know: Mary!",
+        "post_count": 22,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15707387,
+          15707392,
+          15707423,
+          15707436,
+          15707445
+        ]
+      },
+      {
+        "fill": "like to watch",
+        "full_author": "I like to watch",
+        "post_count": 49,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15747307,
+          15856551,
+          15856565,
+          15856566,
+          15856575
+        ]
+      },
+      {
+        "fill": "hate vegans",
+        "full_author": "I hate vegans.",
+        "post_count": 120,
+        "distinct_threads": 1,
+        "sample_ids": [
+          17212719,
+          17212727,
+          17212751,
+          17212760,
+          17212762
+        ]
+      },
+      {
+        "fill": "was 9",
+        "full_author": "I was 9",
+        "post_count": 205,
+        "distinct_threads": 1,
+        "sample_ids": [
+          17494425,
+          17494432,
+          17494434,
+          17494435,
+          17494460
+        ]
+      },
+      {
+        "fill": "mean what the hell",
+        "full_author": "I mean, what the hell.",
+        "post_count": 51,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20112451,
+          20112552,
+          20112798,
+          20112993,
+          20113008
+        ]
+      },
+      {
+        "fill": "m calling it now she ll be the first female president in 2024",
+        "full_author": "I\u2019m calling it now...she\u2019ll be the first female president in 2024",
+        "post_count": 112,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23585554,
+          23585566,
+          23585577,
+          23585578,
+          23585596
+        ]
+      },
+      {
+        "fill": "STAN",
+        "full_author": "I STAN",
+        "post_count": 253,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26184305,
+          26184326,
+          26184328,
+          26184333,
+          26184352
+        ]
+      },
+      {
+        "fill": "Got Them in My Yard Gardening",
+        "full_author": "I Got Them in My Yard, Gardening",
+        "post_count": 44,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26290589,
+          26290615,
+          26290623,
+          26290630,
+          26290674
+        ]
+      },
+      {
+        "fill": "think that seppo Oprah lives in me",
+        "full_author": "I think that seppo Oprah lives in me?",
+        "post_count": 162,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26845374,
+          26845378,
+          26845384,
+          26845392,
+          26845425
+        ]
+      },
+      {
+        "fill": "type fat",
+        "full_author": "I type fat",
+        "post_count": 45,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27140128,
+          27140137,
+          27140141,
+          27140152,
+          27140155
+        ]
+      },
+      {
+        "fill": "thought he was handsome at least",
+        "full_author": "I thought he was handsome, at least.",
+        "post_count": 7,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27427162,
+          27427545,
+          27427573,
+          27427881,
+          27427884
+        ]
+      },
+      {
+        "fill": "think I'll search the Parler database for her info",
+        "full_author": "I think I'll search the Parler database for her info",
+        "post_count": 5,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27754827,
+          27754846,
+          27754878,
+          27755037,
+          27755054
+        ]
+      },
+      {
+        "fill": "created this for the laughs",
+        "full_author": "I created this for the laughs.",
+        "post_count": 27,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27760596,
+          27760601,
+          27760618,
+          27760641,
+          27760646
+        ]
+      },
+      {
+        "fill": "lahked it",
+        "full_author": "I lahked it!",
+        "post_count": 27,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27760674,
+          27760705,
+          27760851,
+          27760893,
+          27761228
+        ]
+      },
+      {
+        "fill": "am concerned",
+        "full_author": "I am concerned",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27764197,
+          27764201,
+          27764253,
+          27764404
+        ]
+      },
+      {
+        "fill": "am a guy and my ass isn't that great",
+        "full_author": "I am a guy and my ass isn't that great.",
+        "post_count": 56,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28277519,
+          28277529,
+          28277531,
+          28277547,
+          28277557
+        ]
+      },
+      {
+        "fill": "don't just sell homes I sell a lifestyle",
+        "full_author": "I don't just sell homes, I sell a lifestyle!",
+        "post_count": 44,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28460911,
+          28460965,
+          28460986,
+          28460992,
+          28461009
+        ]
+      },
+      {
+        "fill": "hate my spouse",
+        "full_author": "I hate my spouse",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28461343,
+          28461369,
+          28463053,
+          28463302
+        ]
+      },
+      {
+        "fill": "need to know I need it",
+        "full_author": "I need to know. I need it.",
+        "post_count": 20,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28462827,
+          28462883,
+          28462922,
+          28462939,
+          28463047
+        ]
+      },
+      {
+        "fill": "know you're out there",
+        "full_author": "I know you're out there.",
+        "post_count": 19,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28590181,
+          28590191,
+          28590197,
+          28590208,
+          28590231
+        ]
+      },
+      {
+        "fill": "Thailand",
+        "full_author": "I \ud83d\udc95Thailand \ud83c\uddf9\ud83c\udded",
+        "post_count": 60,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28674696,
+          28674699,
+          28674700,
+          28674702,
+          28674703
+        ]
+      },
+      {
+        "fill": "love Val Demings",
+        "full_author": "I love Val Demings!",
+        "post_count": 10,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28686506,
+          28686934,
+          28698524,
+          28698562,
+          28698571
+        ]
+      }
+    ],
+    "total_post_count": 1619,
+    "total_distinct_threads": 29,
+    "first_seen": "2011-03-19T00:00:00+00:00",
+    "last_seen": "2021-06-11T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Not",
+    "kind": "prefix",
+    "n_fills": 15,
+    "fills": [
+      {
+        "fill": "even kidding",
+        "full_author": "Not even kidding",
+        "post_count": 87,
+        "distinct_threads": 2,
+        "sample_ids": [
+          20217950,
+          20217957,
+          20217958,
+          20217959,
+          20217993
+        ]
+      },
+      {
+        "fill": "sure if this is gossip or politics",
+        "full_author": "Not sure if this is gossip or politics...",
+        "post_count": 61,
+        "distinct_threads": 1,
+        "sample_ids": [
+          6572940,
+          6572949,
+          6572954,
+          6572965,
+          6572973
+        ]
+      },
+      {
+        "fill": "gay Republican",
+        "full_author": "Not-gay Republican",
+        "post_count": 27,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15516683,
+          15516692,
+          15516719,
+          15516724,
+          15516736
+        ]
+      },
+      {
+        "fill": "Emily post",
+        "full_author": "Not Emily post",
+        "post_count": 34,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15593308,
+          15593337,
+          15593371,
+          15593381,
+          15593390
+        ]
+      },
+      {
+        "fill": "a confused teen and happy too",
+        "full_author": "Not a confused teen, and happy too",
+        "post_count": 5,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15643642,
+          15643653,
+          15643838,
+          15643895,
+          15643900
+        ]
+      },
+      {
+        "fill": "me in the pic but my future",
+        "full_author": "Not me in the pic, but my future?",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15657825
+        ]
+      },
+      {
+        "fill": "Vin Diesel",
+        "full_author": "Not Vin Diesel",
+        "post_count": 44,
+        "distinct_threads": 1,
+        "sample_ids": [
+          16038247,
+          16038274,
+          16038278,
+          16038309,
+          16038315
+        ]
+      },
+      {
+        "fill": "the scat toll",
+        "full_author": "Not the scat toll",
+        "post_count": 52,
+        "distinct_threads": 1,
+        "sample_ids": [
+          24245163,
+          24245174,
+          24245181,
+          24245194,
+          24245211
+        ]
+      },
+      {
+        "fill": "Without My Daughter",
+        "full_author": "Not Without My Daughter",
+        "post_count": 133,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26122844,
+          26122870,
+          26122873,
+          26125128,
+          26128712
+        ]
+      },
+      {
+        "fill": "the anti AA troll but just bored",
+        "full_author": "Not the anti AA troll but just bored",
+        "post_count": 61,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26240911,
+          26240915,
+          26240946,
+          26240951,
+          26241001
+        ]
+      },
+      {
+        "fill": "talking about looting",
+        "full_author": "Not talking about looting",
+        "post_count": 40,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26242477,
+          26242487,
+          26242490,
+          26242502,
+          26242505
+        ]
+      },
+      {
+        "fill": "A Science Nerd",
+        "full_author": "Not A Science Nerd",
+        "post_count": 28,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26416690,
+          26416710,
+          26416730,
+          26416741,
+          26416779
+        ]
+      },
+      {
+        "fill": "Edwin",
+        "full_author": "Not Edwin",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26644906,
+          26645840,
+          26651021,
+          26651830
+        ]
+      },
+      {
+        "fill": "JBot",
+        "full_author": "Not JBot",
+        "post_count": 104,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27269403,
+          27269418,
+          27269421,
+          27269426,
+          27269457
+        ]
+      },
+      {
+        "fill": "into scat but can deal with dog poop",
+        "full_author": "Not into scat, but can deal with dog poop.",
+        "post_count": 17,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28616620,
+          28616639,
+          28616644,
+          28616653,
+          28616654
+        ]
+      }
+    ],
+    "total_post_count": 698,
+    "total_distinct_threads": 16,
+    "first_seen": "2008-06-11T00:00:00+00:00",
+    "last_seen": "2021-06-09T00:00:00+00:00"
+  },
+  {
+    "scaffold": "A",
+    "kind": "prefix",
+    "n_fills": 15,
+    "fills": [
+      {
+        "fill": "Jolie",
+        "full_author": "A. Jolie",
+        "post_count": 33,
+        "distinct_threads": 1,
+        "sample_ids": [
+          6053490,
+          6053557,
+          6053563,
+          6053575,
+          6053623
+        ]
+      },
+      {
+        "fill": "gay man",
+        "full_author": "A gay man",
+        "post_count": 55,
+        "distinct_threads": 1,
+        "sample_ids": [
+          6297440,
+          6297479,
+          6297481,
+          6297485,
+          6297494
+        ]
+      },
+      {
+        "fill": "horrible friend",
+        "full_author": "A horrible friend",
+        "post_count": 11,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15484022,
+          15484064,
+          15485129,
+          15485467,
+          15486717
+        ]
+      },
+      {
+        "fill": "N O N Y M O U S",
+        "full_author": "A . N. O. N. Y. M. O. U. S.",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15521371
+        ]
+      },
+      {
+        "fill": "Concerned Modern Citizen",
+        "full_author": "A Concerned Modern Citizen",
+        "post_count": 21,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15556436,
+          15556446,
+          15556506,
+          15556574,
+          15556602
+        ]
+      },
+      {
+        "fill": "Lister",
+        "full_author": "A Lister",
+        "post_count": 126,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15630241,
+          15630254,
+          15630265,
+          15630371,
+          15630376
+        ]
+      },
+      {
+        "fill": "gay guy",
+        "full_author": "A gay guy.",
+        "post_count": 58,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15740380,
+          15740405,
+          15740412,
+          15740470,
+          15740496
+        ]
+      },
+      {
+        "fill": "budget traveler",
+        "full_author": "A budget traveler",
+        "post_count": 9,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15780112,
+          15780162,
+          15780183,
+          15780184,
+          15780191
+        ]
+      },
+      {
+        "fill": "F Fowler",
+        "full_author": "A. F. Fowler",
+        "post_count": 47,
+        "distinct_threads": 1,
+        "sample_ids": [
+          19968008,
+          19968019,
+          19968039,
+          19968041,
+          19968042
+        ]
+      },
+      {
+        "fill": "perfect 10",
+        "full_author": "A perfect 10.",
+        "post_count": 7,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20214532,
+          20214603,
+          20214614,
+          20214636,
+          20214667
+        ]
+      },
+      {
+        "fill": "worried Jerreth Ludwig",
+        "full_author": "A worried Jerreth Ludwig",
+        "post_count": 110,
+        "distinct_threads": 1,
+        "sample_ids": [
+          25986848,
+          25986909,
+          25986933,
+          25986943,
+          25986962
+        ]
+      },
+      {
+        "fill": "simple serf",
+        "full_author": "A simple serf",
+        "post_count": 101,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26855487,
+          26855502,
+          26855508,
+          26855598,
+          26855622
+        ]
+      },
+      {
+        "fill": "pissed New Yorker",
+        "full_author": "A pissed New Yorker",
+        "post_count": 21,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27426304,
+          27426313,
+          27426324,
+          27426453,
+          27426585
+        ]
+      },
+      {
+        "fill": "Friendster",
+        "full_author": "\u201cA\u201d Friendster",
+        "post_count": 3,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27429499,
+          27429532,
+          27429753
+        ]
+      },
+      {
+        "fill": "little birdie",
+        "full_author": "A little birdie",
+        "post_count": 79,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28159946,
+          28159962,
+          28159964,
+          28159972,
+          28159983
+        ]
+      }
+    ],
+    "total_post_count": 682,
+    "total_distinct_threads": 15,
+    "first_seen": "2008-02-17T00:00:00+00:00",
+    "last_seen": "2021-05-04T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Troll",
+    "kind": "suffix",
+    "n_fills": 10,
+    "fills": [
+      {
+        "fill": "2015 Poll",
+        "full_author": "2015 Poll Troll",
+        "post_count": 158,
+        "distinct_threads": 4,
+        "sample_ids": [
+          15525119,
+          15525187,
+          15525207,
+          15525244,
+          15527856
+        ]
+      },
+      {
+        "fill": "2012 Poll",
+        "full_author": "2012 Poll Troll",
+        "post_count": 61,
+        "distinct_threads": 2,
+        "sample_ids": [
+          11573016,
+          11573061,
+          11573084,
+          11573198,
+          11573525
+        ]
+      },
+      {
+        "fill": "2013 Poll",
+        "full_author": "2013 Poll Troll",
+        "post_count": 50,
+        "distinct_threads": 1,
+        "sample_ids": [
+          12416451,
+          12416460,
+          12416466,
+          12416477,
+          12416482
+        ]
+      },
+      {
+        "fill": "Disaster",
+        "full_author": "Disaster Troll",
+        "post_count": 3,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15588629,
+          15588686,
+          15588831
+        ]
+      },
+      {
+        "fill": "Analyze His Ass",
+        "full_author": "Analyze His Ass Troll",
+        "post_count": 2,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15623677,
+          15625076
+        ]
+      },
+      {
+        "fill": "The Nick Baga",
+        "full_author": "The Nick Baga Troll",
+        "post_count": 16,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15656748,
+          15656885,
+          15658197,
+          15658247,
+          15659062
+        ]
+      },
+      {
+        "fill": "2018 Poll",
+        "full_author": "2018 Poll Troll",
+        "post_count": 39,
+        "distinct_threads": 1,
+        "sample_ids": [
+          21841638,
+          21841723,
+          21841928,
+          21842022,
+          21842030
+        ]
+      },
+      {
+        "fill": "Justin Trudeau Concern",
+        "full_author": "Justin Trudeau Concern Troll",
+        "post_count": 271,
+        "distinct_threads": 1,
+        "sample_ids": [
+          22682366,
+          22682371,
+          22682382,
+          22682394,
+          22928266
+        ]
+      },
+      {
+        "fill": "Inside Sources",
+        "full_author": "Inside Sources Troll",
+        "post_count": 216,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26164188,
+          26164342,
+          26164353,
+          26164359,
+          26165735
+        ]
+      },
+      {
+        "fill": "Pennsylsconsin Yard Sign",
+        "full_author": "Pennsylsconsin Yard Sign Troll",
+        "post_count": 85,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27005812,
+          27007122,
+          27007334,
+          27008910,
+          27009028
+        ]
+      }
+    ],
+    "total_post_count": 901,
+    "total_distinct_threads": 14,
+    "first_seen": "2012-05-09T00:00:00+00:00",
+    "last_seen": "2020-11-06T00:00:00+00:00"
+  },
+  {
+    "scaffold": "me",
+    "kind": "suffix",
+    "n_fills": 10,
+    "fills": [
+      {
+        "fill": "I have never joined Facebook maybe that is why it bores",
+        "full_author": "I have never joined Facebook, maybe that is why it bores me",
+        "post_count": 96,
+        "distinct_threads": 1,
+        "sample_ids": [
+          10269672,
+          10269689,
+          10269701,
+          10269749,
+          10269767
+        ]
+      },
+      {
+        "fill": "Would you fuck me I'd fuck",
+        "full_author": "Would you fuck me? I'd fuck me.",
+        "post_count": 51,
+        "distinct_threads": 1,
+        "sample_ids": [
+          12233984,
+          12233997,
+          12234006,
+          12234012,
+          12234031
+        ]
+      },
+      {
+        "fill": "Hold",
+        "full_author": "Hold me!",
+        "post_count": 52,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15561133,
+          15561252,
+          15561298,
+          15561383,
+          15561388
+        ]
+      },
+      {
+        "fill": "Come fly",
+        "full_author": "Come fly me!",
+        "post_count": 130,
+        "distinct_threads": 1,
+        "sample_ids": [
+          17175937,
+          17175950,
+          17175966,
+          17176026,
+          17176056
+        ]
+      },
+      {
+        "fill": "I'd stay here even if they didn't pay",
+        "full_author": "I'd stay here even if they didn't pay me",
+        "post_count": 30,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26177672,
+          26177689,
+          26177748,
+          26177798,
+          26177813
+        ]
+      },
+      {
+        "fill": "Who's with",
+        "full_author": "Who's with me?",
+        "post_count": 19,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26386752,
+          26386768,
+          26386805,
+          26386809,
+          26386816
+        ]
+      },
+      {
+        "fill": "I think that seppo Oprah lives in",
+        "full_author": "I think that seppo Oprah lives in me?",
+        "post_count": 162,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26845374,
+          26845378,
+          26845384,
+          26845392,
+          26845425
+        ]
+      },
+      {
+        "fill": "Jules St Elmo s Bloody Marys on",
+        "full_author": "Jules @ St. Elmo\u2019s - \u201cBloody Marys on me!\u201d",
+        "post_count": 30,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26961569,
+          26961606,
+          26961748,
+          26961871,
+          26961912
+        ]
+      },
+      {
+        "fill": "Regale",
+        "full_author": "Regale me!",
+        "post_count": 92,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27767550,
+          27767603,
+          27767630,
+          27767632,
+          27767650
+        ]
+      },
+      {
+        "fill": "Babycham on",
+        "full_author": "Babycham on me!",
+        "post_count": 11,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28420505,
+          28427789,
+          28427853,
+          28428311,
+          28428379
+        ]
+      }
+    ],
+    "total_post_count": 673,
+    "total_distinct_threads": 10,
+    "first_seen": "2011-03-19T00:00:00+00:00",
+    "last_seen": "2021-05-07T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Mrs",
+    "kind": "prefix",
+    "n_fills": 9,
+    "fills": [
+      {
+        "fill": "Johnstone",
+        "full_author": "Mrs. Johnstone",
+        "post_count": 218,
+        "distinct_threads": 1,
+        "sample_ids": [
+          11331040,
+          11331062,
+          11331161,
+          11331174,
+          11331188
+        ]
+      },
+      {
+        "fill": "Patrick Campbell",
+        "full_author": "Mrs Patrick Campbell",
+        "post_count": 2,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15521809,
+          15522465
+        ]
+      },
+      {
+        "fill": "Vale",
+        "full_author": "Mrs. Vale",
+        "post_count": 10,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15655046,
+          15655062,
+          15655109,
+          15655110,
+          15655148
+        ]
+      },
+      {
+        "fill": "Kurt Cobain",
+        "full_author": "Mrs. Kurt Cobain",
+        "post_count": 49,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15717971,
+          15717986,
+          15718007,
+          15718010,
+          15718051
+        ]
+      },
+      {
+        "fill": "Stephen Fry",
+        "full_author": "Mrs Stephen Fry",
+        "post_count": 105,
+        "distinct_threads": 1,
+        "sample_ids": [
+          16241528,
+          16241550,
+          16241589,
+          16241709,
+          16242051
+        ]
+      },
+      {
+        "fill": "Gordon MacRae Mrs William Holden Mrs Van Heflin Mrs Forrest Tucker",
+        "full_author": "Mrs. Gordon MacRae, Mrs. William Holden, Mrs. Van Heflin, Mrs. Forrest Tucker",
+        "post_count": 15,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20214921,
+          20214973,
+          20215035,
+          20215190,
+          20215598
+        ]
+      },
+      {
+        "fill": "Voorhees' sweater",
+        "full_author": "Mrs. Voorhees' sweater",
+        "post_count": 411,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26109175,
+          26109185,
+          26109189,
+          26109201,
+          26109209
+        ]
+      },
+      {
+        "fill": "Patsy Ramsey formerly of Boulder CO",
+        "full_author": "Mrs. Patsy Ramsey, formerly of Boulder, CO",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27754311
+        ]
+      },
+      {
+        "fill": "Fred Mertz Cynical in the UES",
+        "full_author": "Mrs. Fred Mertz, Cynical in the UES",
+        "post_count": 23,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28965210,
+          28965396,
+          28965429,
+          28965443,
+          28965482
+        ]
+      }
+    ],
+    "total_post_count": 834,
+    "total_distinct_threads": 9,
+    "first_seen": "2012-02-23T00:00:00+00:00",
+    "last_seen": "2021-07-22T08:32:00+00:00"
+  },
+  {
+    "scaffold": "No",
+    "kind": "prefix",
+    "n_fills": 9,
+    "fills": [
+      {
+        "fill": "not fat frau Just bake on Sundays for fun",
+        "full_author": "No, not fat/frau. Just bake on Sundays for fun.",
+        "post_count": 17,
+        "distinct_threads": 1,
+        "sample_ids": [
+          11544026,
+          11544056,
+          11544058,
+          11544065,
+          11544066
+        ]
+      },
+      {
+        "fill": "pee pee no justice",
+        "full_author": "No pee pee, no justice",
+        "post_count": 207,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15401075,
+          15401080,
+          15401106,
+          15401108,
+          15401113
+        ]
+      },
+      {
+        "fill": "I am not JanBot",
+        "full_author": "No, I am not JanBot",
+        "post_count": 333,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15494436,
+          15494456,
+          15494488,
+          15494509,
+          15494565
+        ]
+      },
+      {
+        "fill": "screaming",
+        "full_author": "No screaming",
+        "post_count": 42,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15517686,
+          15517687,
+          15517690,
+          15517733,
+          15517806
+        ]
+      },
+      {
+        "fill": "Link just the interview on MSNBC",
+        "full_author": "No Link, just the interview on MSNBC",
+        "post_count": 23,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15751830,
+          15751844,
+          15751863,
+          15751907,
+          15751945
+        ]
+      },
+      {
+        "fill": "12",
+        "full_author": "No. 12",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15777019,
+          15777035,
+          15777036,
+          15777044
+        ]
+      },
+      {
+        "fill": "I am not trolling genuinely curious",
+        "full_author": "No, I am not trolling , genuinely curious",
+        "post_count": 64,
+        "distinct_threads": 1,
+        "sample_ids": [
+          21596607,
+          21596832,
+          21596859,
+          21596917,
+          21596938
+        ]
+      },
+      {
+        "fill": "I don't know how to link to Related Datalonge Thread",
+        "full_author": "No, I don't know how to link to Related Datalonge Thread",
+        "post_count": 2,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26410129,
+          26410180
+        ]
+      },
+      {
+        "fill": "yard sign trolls please",
+        "full_author": "No yard sign trolls, please.",
+        "post_count": 373,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26865250,
+          26865257,
+          26865835,
+          26866466,
+          26866480
+        ]
+      }
+    ],
+    "total_post_count": 1065,
+    "total_distinct_threads": 9,
+    "first_seen": "2012-04-29T00:00:00+00:00",
+    "last_seen": "2020-09-14T00:00:00+00:00"
+  },
+  {
+    "scaffold": "it",
+    "kind": "suffix",
+    "n_fills": 9,
+    "fills": [
+      {
+        "fill": "If Keith Albow can do",
+        "full_author": "If Keith Albow can do it...",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15569808
+        ]
+      },
+      {
+        "fill": "think about",
+        "full_author": "think about it",
+        "post_count": 6,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15653545,
+          15653558,
+          15654319,
+          15654473,
+          15654484
+        ]
+      },
+      {
+        "fill": "He deserves",
+        "full_author": "He deserves it.",
+        "post_count": 22,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15658701,
+          15658720,
+          15658730,
+          15658757,
+          15658766
+        ]
+      },
+      {
+        "fill": "57 and lovin'",
+        "full_author": "57 and lovin' it",
+        "post_count": 560,
+        "distinct_threads": 1,
+        "sample_ids": [
+          22990503,
+          22990513,
+          22990585,
+          22990594,
+          22990605
+        ]
+      },
+      {
+        "fill": "i thought we'd have fun with",
+        "full_author": "i thought we'd have fun with it",
+        "post_count": 9,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27161207,
+          27161283,
+          27161306,
+          27162183,
+          27163739
+        ]
+      },
+      {
+        "fill": "I lahked",
+        "full_author": "I lahked it!",
+        "post_count": 27,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27760674,
+          27760705,
+          27760851,
+          27760893,
+          27761228
+        ]
+      },
+      {
+        "fill": "He deserved",
+        "full_author": "He deserved it",
+        "post_count": 33,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28014701,
+          28014732,
+          28014746,
+          28014749,
+          28014775
+        ]
+      },
+      {
+        "fill": "but I know you're proud of",
+        "full_author": "but I know you're proud of it.",
+        "post_count": 21,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28274641,
+          28274655,
+          28274674,
+          28274717,
+          28274719
+        ]
+      },
+      {
+        "fill": "I need to know I need",
+        "full_author": "I need to know. I need it.",
+        "post_count": 20,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28462827,
+          28462883,
+          28462922,
+          28462939,
+          28463047
+        ]
+      }
+    ],
+    "total_post_count": 699,
+    "total_distinct_threads": 9,
+    "first_seen": "2015-07-13T00:00:00+00:00",
+    "last_seen": "2021-05-04T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Just",
+    "kind": "prefix",
+    "n_fills": 7,
+    "fills": [
+      {
+        "fill": "Curious",
+        "full_author": "Just Curious",
+        "post_count": 9,
+        "distinct_threads": 2,
+        "sample_ids": [
+          15663544,
+          15663552,
+          15663566,
+          15663598,
+          15744490
+        ]
+      },
+      {
+        "fill": "wondering",
+        "full_author": "Just wondering",
+        "post_count": 11,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15546185,
+          15546218,
+          15546225,
+          15546232,
+          15546241
+        ]
+      },
+      {
+        "fill": "sounds nasty",
+        "full_author": "Just sounds nasty",
+        "post_count": 46,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20203594,
+          20203600,
+          20203637,
+          20203685,
+          20203742
+        ]
+      },
+      {
+        "fill": "guessing",
+        "full_author": "Just guessing",
+        "post_count": 6,
+        "distinct_threads": 1,
+        "sample_ids": [
+          25388989,
+          25388999,
+          25389016,
+          25499615,
+          28005082
+        ]
+      },
+      {
+        "fill": "Say quot No quot To Kamaltoe",
+        "full_author": "Just Say &quot;No&quot; To Kamaltoe",
+        "post_count": 8,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26406570,
+          26406611,
+          26406694,
+          26406704,
+          26406727
+        ]
+      },
+      {
+        "fill": "discovered this thing called Datalounge",
+        "full_author": "Just discovered this thing called Datalounge",
+        "post_count": 14,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26638649,
+          26638663,
+          26638665,
+          26638676,
+          26638685
+        ]
+      },
+      {
+        "fill": "asking",
+        "full_author": "Just asking",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28685529
+        ]
+      }
+    ],
+    "total_post_count": 95,
+    "total_distinct_threads": 8,
+    "first_seen": "2015-07-07T00:00:00+00:00",
+    "last_seen": "2021-06-09T00:00:00+00:00"
+  },
+  {
+    "scaffold": "And",
+    "kind": "prefix",
+    "n_fills": 7,
+    "fills": [
+      {
+        "fill": "he''s proud of admitting this",
+        "full_author": "And he''s proud of admitting this??",
+        "post_count": 6,
+        "distinct_threads": 1,
+        "sample_ids": [
+          8062673,
+          8063500,
+          8063513,
+          8063523,
+          8063524
+        ]
+      },
+      {
+        "fill": "the Pinga",
+        "full_author": "And the Pinga!",
+        "post_count": 9,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15477814,
+          15479213,
+          15479284,
+          15479333,
+          15479337
+        ]
+      },
+      {
+        "fill": "toilet water like a dog",
+        "full_author": "And toilet water, like a dog.",
+        "post_count": 51,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15493295,
+          15493313,
+          15493328,
+          15493338,
+          15493388
+        ]
+      },
+      {
+        "fill": "you thought you had it bad",
+        "full_author": "And you thought you had it bad.",
+        "post_count": 72,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15706919,
+          15707068,
+          15707099,
+          15707200,
+          15707203
+        ]
+      },
+      {
+        "fill": "you",
+        "full_author": "And you?",
+        "post_count": 30,
+        "distinct_threads": 1,
+        "sample_ids": [
+          25945302,
+          25945698,
+          25945817,
+          25946455,
+          25946461
+        ]
+      },
+      {
+        "fill": "now we return to coverage of the impeachment of Donald Trump Part 2",
+        "full_author": "And now we return to coverage of the impeachment of Donald Trump, Part 2",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27763601,
+          27763615,
+          27763622,
+          27763627
+        ]
+      },
+      {
+        "fill": "No I don't know Nickky at all",
+        "full_author": "And No, I don't know Nickky, at all",
+        "post_count": 59,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28245571,
+          28245578,
+          28245695,
+          28245750,
+          28245762
+        ]
+      }
+    ],
+    "total_post_count": 231,
+    "total_distinct_threads": 7,
+    "first_seen": "2009-07-07T00:00:00+00:00",
+    "last_seen": "2021-06-18T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Yes",
+    "kind": "prefix",
+    "n_fills": 7,
+    "fills": [
+      {
+        "fill": "I'm in California",
+        "full_author": "Yes, I'm in California",
+        "post_count": 48,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15464243,
+          15464294,
+          15464298,
+          15464313,
+          15464333
+        ]
+      },
+      {
+        "fill": "the Daily Fail",
+        "full_author": "Yes, the Daily Fail",
+        "post_count": 84,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15505357,
+          15505478,
+          15505492,
+          15505495,
+          15505509
+        ]
+      },
+      {
+        "fill": "it finally became a quot 5 degrees from Kevin Bacon quot game",
+        "full_author": "Yes, it finally became a &quot;5 degrees from Kevin Bacon&quot; game",
+        "post_count": 601,
+        "distinct_threads": 1,
+        "sample_ids": [
+          16739921,
+          16740475,
+          16740578,
+          16740616,
+          16740956
+        ]
+      },
+      {
+        "fill": "I searched for a thread first bitches",
+        "full_author": "Yes, I searched for a thread first, bitches.",
+        "post_count": 203,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23252675,
+          23252737,
+          23252747,
+          23252855,
+          23253210
+        ]
+      },
+      {
+        "fill": "I did a search",
+        "full_author": "Yes, I did a search.",
+        "post_count": 41,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26416744,
+          26416756,
+          26416768,
+          26416774,
+          26416784
+        ]
+      },
+      {
+        "fill": "this person voted for Trump twice",
+        "full_author": "Yes, this person voted for Trump, twice.",
+        "post_count": 8,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27427439,
+          27427451,
+          27427456,
+          27427502,
+          27427779
+        ]
+      },
+      {
+        "fill": "yes we know all the tired jokes about quot Marshall Law quot",
+        "full_author": "Yes, yes: we know all the tired jokes about &quot;Marshall Law&quot;...",
+        "post_count": 6,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27764430,
+          27764433,
+          27764441,
+          27764447,
+          27764499
+        ]
+      }
+    ],
+    "total_post_count": 991,
+    "total_distinct_threads": 7,
+    "first_seen": "2015-06-12T00:00:00+00:00",
+    "last_seen": "2021-01-13T00:00:00+00:00"
+  },
+  {
+    "scaffold": "bitches",
+    "kind": "suffix",
+    "n_fills": 7,
+    "fills": [
+      {
+        "fill": "start donating",
+        "full_author": "start donating, bitches!",
+        "post_count": 2,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15642352,
+          15642359
+        ]
+      },
+      {
+        "fill": "they're all fucking",
+        "full_author": "they're all fucking bitches.",
+        "post_count": 18,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15684203,
+          15684212,
+          15684216,
+          15684226,
+          15684357
+        ]
+      },
+      {
+        "fill": "Carry on",
+        "full_author": "Carry on, bitches",
+        "post_count": 601,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15988694,
+          15992738,
+          15993647,
+          15993683,
+          15993718
+        ]
+      },
+      {
+        "fill": "You knew it was coming",
+        "full_author": "You knew it was coming, bitches",
+        "post_count": 73,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23078896,
+          23078915,
+          23078924,
+          23078952,
+          23078953
+        ]
+      },
+      {
+        "fill": "Yes I searched for a thread first",
+        "full_author": "Yes, I searched for a thread first, bitches.",
+        "post_count": 203,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23252675,
+          23252737,
+          23252747,
+          23252855,
+          23253210
+        ]
+      },
+      {
+        "fill": "So proud of almost all of you",
+        "full_author": "So proud of (almost) all of you bitches!",
+        "post_count": 432,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23595790,
+          23595807,
+          23595909,
+          23596049,
+          23596080
+        ]
+      },
+      {
+        "fill": "Jealous",
+        "full_author": "Jealous, bitches?",
+        "post_count": 25,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27042883,
+          27043113,
+          27043120,
+          27043143,
+          27046626
+        ]
+      }
+    ],
+    "total_post_count": 1354,
+    "total_distinct_threads": 7,
+    "first_seen": "2015-07-31T00:00:00+00:00",
+    "last_seen": "2021-01-13T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Dr",
+    "kind": "prefix",
+    "n_fills": 6,
+    "fills": [
+      {
+        "fill": "Lulu Fong",
+        "full_author": "Dr Lulu Fong",
+        "post_count": 289,
+        "distinct_threads": 10,
+        "sample_ids": [
+          15597235,
+          15597304,
+          15597493,
+          15597536,
+          15597547
+        ]
+      },
+      {
+        "fill": "Lulu Fong",
+        "full_author": "Dr. Lulu Fong",
+        "post_count": 101,
+        "distinct_threads": 2,
+        "sample_ids": [
+          15679501,
+          15679519,
+          15679531,
+          15679543,
+          15679557
+        ]
+      },
+      {
+        "fill": "Ruthless",
+        "full_author": "Dr. Ruthless",
+        "post_count": 93,
+        "distinct_threads": 1,
+        "sample_ids": [
+          12387128,
+          12387146,
+          12387159,
+          12387184,
+          12387207
+        ]
+      },
+      {
+        "fill": "Reid's ghost",
+        "full_author": "Dr. Reid's ghost",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15534232,
+          15534238,
+          15534281,
+          15535729
+        ]
+      },
+      {
+        "fill": "O maintaining anti social distance",
+        "full_author": "Dr. O, maintaining anti-social distance",
+        "post_count": 246,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26118781,
+          26118845,
+          26118865,
+          26118901,
+          26119115
+        ]
+      },
+      {
+        "fill": "Bombay",
+        "full_author": "Dr. Bombay",
+        "post_count": 110,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28010760,
+          28010762,
+          28010780,
+          28010784,
+          28010786
+        ]
+      }
+    ],
+    "total_post_count": 843,
+    "total_distinct_threads": 16,
+    "first_seen": "2013-01-25T00:00:00+00:00",
+    "last_seen": "2020-09-16T00:00:00+00:00"
+  },
+  {
+    "scaffold": "I'm",
+    "kind": "prefix",
+    "n_fills": 6,
+    "fills": [
+      {
+        "fill": "Just Saying",
+        "full_author": "I'm Just Saying.",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15436843
+        ]
+      },
+      {
+        "fill": "here all week",
+        "full_author": "I'm here all week",
+        "post_count": 6,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15745637,
+          15745725,
+          15745792,
+          15776882,
+          15777005
+        ]
+      },
+      {
+        "fill": "home sick and bored",
+        "full_author": "I'm home sick and bored",
+        "post_count": 13,
+        "distinct_threads": 1,
+        "sample_ids": [
+          17402761,
+          17403182,
+          17403190,
+          17403249,
+          17403256
+        ]
+      },
+      {
+        "fill": "25 and want to know who DL likes the most",
+        "full_author": "I'm 25 and want to know who DL likes the most.",
+        "post_count": 78,
+        "distinct_threads": 1,
+        "sample_ids": [
+          17780699,
+          17781412,
+          17781486,
+          17781490,
+          17783314
+        ]
+      },
+      {
+        "fill": "everywhere",
+        "full_author": "I'm everywhere!",
+        "post_count": 345,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26835590,
+          26835593,
+          26835599,
+          26835603,
+          26835611
+        ]
+      },
+      {
+        "fill": "Starfish",
+        "full_author": "I'm Starfish",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27424999
+        ]
+      }
+    ],
+    "total_post_count": 444,
+    "total_distinct_threads": 6,
+    "first_seen": "2015-06-04T00:00:00+00:00",
+    "last_seen": "2020-11-22T00:24:00+00:00"
+  },
+  {
+    "scaffold": "Brought",
+    "kind": "prefix",
+    "n_fills": 6,
+    "fills": [
+      {
+        "fill": "to you by a gay man who shakes his head everyday at your foolishness",
+        "full_author": "Brought to you by a gay man who shakes his head everyday at your foolishness",
+        "post_count": 43,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15505171,
+          15505179,
+          15505302,
+          15505323,
+          15505333
+        ]
+      },
+      {
+        "fill": "to you in Living Stupid",
+        "full_author": "Brought to you....in Living Stupid!",
+        "post_count": 11,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15515181,
+          15515257,
+          15515447,
+          15515531,
+          15515545
+        ]
+      },
+      {
+        "fill": "to you by Maricio and Farrah's nooners",
+        "full_author": "Brought to you by: Maricio and Farrah's nooners",
+        "post_count": 601,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23337727,
+          23337755,
+          23347971,
+          23348425,
+          23348445
+        ]
+      },
+      {
+        "fill": "to you by the pissed off paps",
+        "full_author": "Brought to you by: the pissed off paps",
+        "post_count": 603,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23370617,
+          23370674,
+          23371310,
+          23371338,
+          23371513
+        ]
+      },
+      {
+        "fill": "to you each week by Red Dragon Cheese it's tasty",
+        "full_author": "Brought to you each week by Red Dragon Cheese \u2014\u00a0it's tasty!",
+        "post_count": 420,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26908918,
+          26908943,
+          26908952,
+          26908959,
+          26908986
+        ]
+      },
+      {
+        "fill": "to you by Juvederm",
+        "full_author": "Brought to you by Juvederm",
+        "post_count": 352,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27393543,
+          27396017,
+          27396573,
+          27397168,
+          27397449
+        ]
+      }
+    ],
+    "total_post_count": 2030,
+    "total_distinct_threads": 6,
+    "first_seen": "2015-06-25T00:00:00+00:00",
+    "last_seen": "2020-11-24T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Brought to",
+    "kind": "prefix",
+    "n_fills": 6,
+    "fills": [
+      {
+        "fill": "you by a gay man who shakes his head everyday at your foolishness",
+        "full_author": "Brought to you by a gay man who shakes his head everyday at your foolishness",
+        "post_count": 43,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15505171,
+          15505179,
+          15505302,
+          15505323,
+          15505333
+        ]
+      },
+      {
+        "fill": "you in Living Stupid",
+        "full_author": "Brought to you....in Living Stupid!",
+        "post_count": 11,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15515181,
+          15515257,
+          15515447,
+          15515531,
+          15515545
+        ]
+      },
+      {
+        "fill": "you by Maricio and Farrah's nooners",
+        "full_author": "Brought to you by: Maricio and Farrah's nooners",
+        "post_count": 601,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23337727,
+          23337755,
+          23347971,
+          23348425,
+          23348445
+        ]
+      },
+      {
+        "fill": "you by the pissed off paps",
+        "full_author": "Brought to you by: the pissed off paps",
+        "post_count": 603,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23370617,
+          23370674,
+          23371310,
+          23371338,
+          23371513
+        ]
+      },
+      {
+        "fill": "you each week by Red Dragon Cheese it's tasty",
+        "full_author": "Brought to you each week by Red Dragon Cheese \u2014\u00a0it's tasty!",
+        "post_count": 420,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26908918,
+          26908943,
+          26908952,
+          26908959,
+          26908986
+        ]
+      },
+      {
+        "fill": "you by Juvederm",
+        "full_author": "Brought to you by Juvederm",
+        "post_count": 352,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27393543,
+          27396017,
+          27396573,
+          27397168,
+          27397449
+        ]
+      }
+    ],
+    "total_post_count": 2030,
+    "total_distinct_threads": 6,
+    "first_seen": "2015-06-25T00:00:00+00:00",
+    "last_seen": "2020-11-24T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Brought to you",
+    "kind": "prefix",
+    "n_fills": 6,
+    "fills": [
+      {
+        "fill": "by a gay man who shakes his head everyday at your foolishness",
+        "full_author": "Brought to you by a gay man who shakes his head everyday at your foolishness",
+        "post_count": 43,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15505171,
+          15505179,
+          15505302,
+          15505323,
+          15505333
+        ]
+      },
+      {
+        "fill": "in Living Stupid",
+        "full_author": "Brought to you....in Living Stupid!",
+        "post_count": 11,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15515181,
+          15515257,
+          15515447,
+          15515531,
+          15515545
+        ]
+      },
+      {
+        "fill": "by Maricio and Farrah's nooners",
+        "full_author": "Brought to you by: Maricio and Farrah's nooners",
+        "post_count": 601,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23337727,
+          23337755,
+          23347971,
+          23348425,
+          23348445
+        ]
+      },
+      {
+        "fill": "by the pissed off paps",
+        "full_author": "Brought to you by: the pissed off paps",
+        "post_count": 603,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23370617,
+          23370674,
+          23371310,
+          23371338,
+          23371513
+        ]
+      },
+      {
+        "fill": "each week by Red Dragon Cheese it's tasty",
+        "full_author": "Brought to you each week by Red Dragon Cheese \u2014\u00a0it's tasty!",
+        "post_count": 420,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26908918,
+          26908943,
+          26908952,
+          26908959,
+          26908986
+        ]
+      },
+      {
+        "fill": "by Juvederm",
+        "full_author": "Brought to you by Juvederm",
+        "post_count": 352,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27393543,
+          27396017,
+          27396573,
+          27397168,
+          27397449
+        ]
+      }
+    ],
+    "total_post_count": 2030,
+    "total_distinct_threads": 6,
+    "first_seen": "2015-06-25T00:00:00+00:00",
+    "last_seen": "2020-11-24T00:00:00+00:00"
+  },
+  {
+    "scaffold": "up",
+    "kind": "suffix",
+    "n_fills": 6,
+    "fills": [
+      {
+        "fill": "If you're sad too bad Make something",
+        "full_author": "If you're sad, too bad. Make something up.",
+        "post_count": 5,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15475053,
+          15475253,
+          15475258,
+          15475443,
+          15475452
+        ]
+      },
+      {
+        "fill": "damn it's heating",
+        "full_author": "damn, it's heating up!!!",
+        "post_count": 34,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15695865,
+          15695934,
+          15695947,
+          15696010,
+          15696033
+        ]
+      },
+      {
+        "fill": "The best part of waking",
+        "full_author": "The best part of waking up",
+        "post_count": 16,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20218810,
+          20218843,
+          20218850,
+          20218858,
+          20218863
+        ]
+      },
+      {
+        "fill": "Fed",
+        "full_author": "Fed up",
+        "post_count": 17,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27140476,
+          27140497,
+          27140511,
+          27140550,
+          27140588
+        ]
+      },
+      {
+        "fill": "we love you bai ling please get",
+        "full_author": "we love you bai ling please get up",
+        "post_count": 49,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27765179,
+          27765199,
+          27765200,
+          27765209,
+          27765225
+        ]
+      },
+      {
+        "fill": "True fact look it",
+        "full_author": "True fact - look it up",
+        "post_count": 3,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28963641,
+          28963708,
+          28965657
+        ]
+      }
+    ],
+    "total_post_count": 124,
+    "total_distinct_threads": 6,
+    "first_seen": "2015-06-16T00:00:00+00:00",
+    "last_seen": "2021-07-22T01:44:00+00:00"
+  },
+  {
+    "scaffold": "thread",
+    "kind": "suffix",
+    "n_fills": 6,
+    "fills": [
+      {
+        "fill": "OP of the other",
+        "full_author": "OP of the other thread",
+        "post_count": 153,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15515344,
+          15515349,
+          15515375,
+          15515382,
+          15515501
+        ]
+      },
+      {
+        "fill": "Humor me this is my first quot question quot",
+        "full_author": "Humor me, this is my first &quot;question&quot; thread.",
+        "post_count": 53,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15571192,
+          15571204,
+          15571205,
+          15571215,
+          15571221
+        ]
+      },
+      {
+        "fill": "Inspired by the women's orgasm",
+        "full_author": "Inspired by the women's orgasm thread",
+        "post_count": 86,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15645953,
+          15645965,
+          15645966,
+          15645988,
+          15646004
+        ]
+      },
+      {
+        "fill": "Inspired by the Blonde Italians",
+        "full_author": "Inspired by the Blonde Italians thread",
+        "post_count": 197,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27382594,
+          27382637,
+          27382675,
+          27382815,
+          27382846
+        ]
+      },
+      {
+        "fill": "Now you can all pummel me for posting this well intentioned",
+        "full_author": "Now you can all pummel me for posting this well-intentioned thread",
+        "post_count": 193,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28853011,
+          28853031,
+          28853069,
+          28853076,
+          28853077
+        ]
+      },
+      {
+        "fill": "Parody",
+        "full_author": "Parody thread",
+        "post_count": 18,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28964230,
+          28964251,
+          28964291,
+          28964296,
+          28964307
+        ]
+      }
+    ],
+    "total_post_count": 700,
+    "total_distinct_threads": 6,
+    "first_seen": "2015-06-28T00:00:00+00:00",
+    "last_seen": "2021-07-28T01:51:00+00:00"
+  },
+  {
+    "scaffold": "Miss",
+    "kind": "prefix",
+    "n_fills": 5,
+    "fills": [
+      {
+        "fill": "Stomach Pump",
+        "full_author": "Miss Stomach Pump",
+        "post_count": 49,
+        "distinct_threads": 2,
+        "sample_ids": [
+          11135745,
+          11135771,
+          11135781,
+          11135789,
+          11135797
+        ]
+      },
+      {
+        "fill": "Manners",
+        "full_author": "Miss Manners",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15562811
+        ]
+      },
+      {
+        "fill": "Warwick",
+        "full_author": "Miss Warwick",
+        "post_count": 19,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20212109,
+          20212295,
+          20212304,
+          20212405,
+          20212955
+        ]
+      },
+      {
+        "fill": "Julia Meade",
+        "full_author": "Miss Julia Meade",
+        "post_count": 383,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20257482,
+          20257492,
+          20257830,
+          20257871,
+          20259247
+        ]
+      },
+      {
+        "fill": "Gale",
+        "full_author": "Miss Gale",
+        "post_count": 17,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28452671,
+          28452692,
+          28452795,
+          28454470,
+          28454623
+        ]
+      }
+    ],
+    "total_post_count": 469,
+    "total_distinct_threads": 6,
+    "first_seen": "2011-12-19T00:00:00+00:00",
+    "last_seen": "2019-12-17T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Mr",
+    "kind": "prefix",
+    "n_fills": 5,
+    "fills": [
+      {
+        "fill": "Potter's manservant",
+        "full_author": "Mr. Potter's manservant",
+        "post_count": 37,
+        "distinct_threads": 1,
+        "sample_ids": [
+          5781882,
+          5781891,
+          5781902,
+          5781912,
+          5781930
+        ]
+      },
+      {
+        "fill": "Billy producer",
+        "full_author": "Mr. Billy, producer",
+        "post_count": 26,
+        "distinct_threads": 1,
+        "sample_ids": [
+          13361570,
+          13361670,
+          13361693,
+          13361710,
+          13361715
+        ]
+      },
+      {
+        "fill": "Pasta",
+        "full_author": "Mr. Pasta",
+        "post_count": 16,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15640367,
+          15640389,
+          15640396,
+          15640398,
+          15640420
+        ]
+      },
+      {
+        "fill": "Bill",
+        "full_author": "Mr. Bill",
+        "post_count": 392,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15975157,
+          15975174,
+          15975182,
+          15975193,
+          15975197
+        ]
+      },
+      {
+        "fill": "Whipple",
+        "full_author": "Mr. Whipple",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          20211558
+        ]
+      }
+    ],
+    "total_post_count": 472,
+    "total_distinct_threads": 5,
+    "first_seen": "2007-12-14T00:00:00+00:00",
+    "last_seen": "2020-10-17T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Tom",
+    "kind": "prefix",
+    "n_fills": 5,
+    "fills": [
+      {
+        "fill": "Williams",
+        "full_author": "Tom Williams",
+        "post_count": 59,
+        "distinct_threads": 1,
+        "sample_ids": [
+          10700879,
+          10700926,
+          10701279,
+          10701290,
+          10701299
+        ]
+      },
+      {
+        "fill": "Watson's horny son",
+        "full_author": "Tom Watson's horny son",
+        "post_count": 10,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15590925,
+          15590985,
+          15591252,
+          15595148,
+          15595327
+        ]
+      },
+      {
+        "fill": "Daley",
+        "full_author": "Tom Daley",
+        "post_count": 38,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15645305,
+          15645324,
+          15645331,
+          15645366,
+          15645376
+        ]
+      },
+      {
+        "fill": "Stoppard",
+        "full_author": "Tom Stoppard",
+        "post_count": 111,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15819627,
+          15820183,
+          15821705,
+          15825709,
+          15833558
+        ]
+      },
+      {
+        "fill": "Sawyer",
+        "full_author": "Tom Sawyer",
+        "post_count": 61,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26335920,
+          26336273,
+          26336297,
+          26336313,
+          26336349
+        ]
+      }
+    ],
+    "total_post_count": 279,
+    "total_distinct_threads": 5,
+    "first_seen": "2011-08-01T00:00:00+00:00",
+    "last_seen": "2020-07-01T00:00:00+00:00"
+  },
+  {
+    "scaffold": "Curious",
+    "kind": "prefix",
+    "n_fills": 5,
+    "fills": [
+      {
+        "fill": "millennial",
+        "full_author": "Curious millennial",
+        "post_count": 176,
+        "distinct_threads": 1,
+        "sample_ids": [
+          14388291,
+          14388318,
+          14388334,
+          14388360,
+          14388368
+        ]
+      },
+      {
+        "fill": "One",
+        "full_author": "Curious One",
+        "post_count": 16,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15514494,
+          15514506,
+          15514510,
+          15514514,
+          15514693
+        ]
+      },
+      {
+        "fill": "George",
+        "full_author": "Curious George",
+        "post_count": 39,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15516787,
+          15516909,
+          15516945,
+          15517127,
+          15517138
+        ]
+      },
+      {
+        "fill": "gayling",
+        "full_author": "Curious gayling",
+        "post_count": 8,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15593809,
+          15593827,
+          15593894,
+          15593904,
+          15593940
+        ]
+      },
+      {
+        "fill": "about the other half",
+        "full_author": "Curious about the other half",
+        "post_count": 10,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15777514,
+          15777573,
+          15777640,
+          15777645,
+          15777646
+        ]
+      }
+    ],
+    "total_post_count": 249,
+    "total_distinct_threads": 5,
+    "first_seen": "2014-09-15T00:00:00+00:00",
+    "last_seen": "2015-07-20T00:00:00+00:00"
+  },
+  {
+    "scaffold": "So",
+    "kind": "prefix",
+    "n_fills": 5,
+    "fills": [
+      {
+        "fill": "is she asking for his advice on how to win",
+        "full_author": "So is she asking for his advice on how to win?",
+        "post_count": 2,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15703261,
+          15703843
+        ]
+      },
+      {
+        "fill": "what did you think",
+        "full_author": "So what did you think?",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15705498,
+          15706935,
+          15707695,
+          15708405
+        ]
+      },
+      {
+        "fill": "proud of almost all of you bitches",
+        "full_author": "So proud of (almost) all of you bitches!",
+        "post_count": 432,
+        "distinct_threads": 1,
+        "sample_ids": [
+          23595790,
+          23595807,
+          23595909,
+          23596049,
+          23596080
+        ]
+      },
+      {
+        "fill": "what if it was",
+        "full_author": "So what if it was!",
+        "post_count": 73,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27108469,
+          27108530,
+          27108543,
+          27108548,
+          27108595
+        ]
+      },
+      {
+        "fill": "Many Questions Would Alice or Mrs Garrett Tell",
+        "full_author": "So Many Questions - Would Alice or Mrs Garrett Tell?",
+        "post_count": 68,
+        "distinct_threads": 1,
+        "sample_ids": [
+          28943687,
+          28943729,
+          28943770,
+          28943781,
+          28943824
+        ]
+      }
+    ],
+    "total_post_count": 579,
+    "total_distinct_threads": 5,
+    "first_seen": "2015-08-16T00:00:00+00:00",
+    "last_seen": "2020-10-16T00:00:00+00:00"
+  },
+  {
+    "scaffold": "What",
+    "kind": "prefix",
+    "n_fills": 5,
+    "fills": [
+      {
+        "fill": "do we know about this hot Aussie",
+        "full_author": "What do we know about this hot Aussie ?",
+        "post_count": 1,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15705286
+        ]
+      },
+      {
+        "fill": "Was I Thinking",
+        "full_author": "What Was I Thinking?",
+        "post_count": 4,
+        "distinct_threads": 1,
+        "sample_ids": [
+          15744276,
+          15744302,
+          15744334,
+          15744343
+        ]
+      },
+      {
+        "fill": "a waste of time",
+        "full_author": "What a waste of time",
+        "post_count": 15,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26636314,
+          26636324,
+          26636343,
+          26636352,
+          26636427
+        ]
+      },
+      {
+        "fill": "a vision",
+        "full_author": "What a vision",
+        "post_count": 44,
+        "distinct_threads": 1,
+        "sample_ids": [
+          26641215,
+          26641269,
+          26641275,
+          26641280,
+          26641299
+        ]
+      },
+      {
+        "fill": "a bitch",
+        "full_author": "What a bitch!",
+        "post_count": 8,
+        "distinct_threads": 1,
+        "sample_ids": [
+          27418784,
+          27418864,
+          27418898,
+          27419169,
+          27419180
+        ]
+      }
+    ],
+    "total_post_count": 72,
+    "total_distinct_threads": 5,
+    "first_seen": "2015-08-16T00:00:00+00:00",
+    "last_seen": "2020-07-31T00:00:00+00:00"
+  }
+]
