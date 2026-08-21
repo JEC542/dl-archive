@@ -76,7 +76,7 @@ fi
 
 SCRAPE_CMD="cd $REPO_DIR && nohup python3 phase1b_scrape.py >> output/scrape.log 2>&1 &"
 
-NOTIF_BODY="${REASONS} To scrape: run phase1b_scrape.py in datalounge-archive/"
+NOTIF_BODY="${REASONS} To scrape: run scripts/phase1b_scrape.py in dl-archive/"
 osascript -e "display notification \"$NOTIF_BODY\" with title \"DataLounge Archive — Re-scrape Ready\" sound name \"Glass\""
 
 # Append to RESCRAPE_ALERTS.md
