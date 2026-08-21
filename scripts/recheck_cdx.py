@@ -30,7 +30,9 @@ def load_env(path=".env"):
             k, v = line.split("=", 1)
             os.environ.setdefault(k.strip(), v.strip())
 
-load_env(os.path.join(os.path.dirname(__file__), ".env"))
+# Script lives in scripts/; .env and output/ live at the repo ROOT.
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+load_env(os.path.join(REPO_ROOT, ".env"))
 
 import urllib.request as _req
 
@@ -56,7 +58,7 @@ PATTERNS = [
     "datalounge.com/thread-view/*",
     "datalounge.com/thread/*",
 ]
-OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "output")
+OUTPUT_DIR = os.path.join(REPO_ROOT, "output")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 def cdx_fetch(pattern):

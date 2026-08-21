@@ -5,12 +5,14 @@
 
 set -euo pipefail
 
-REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
-LOG_FILE="$REPO_DIR/output/recheck.log"
+# Script lives in scripts/; REPO_DIR must be the repo ROOT regardless of invocation cwd.
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+LOG_FILE="$REPO_DIR/logs/recheck.log"
 ALERT_FILE="$REPO_DIR/RESCRAPE_ALERTS.md"
 PYTHON="python3"
 
-mkdir -p "$REPO_DIR/output"
+mkdir -p "$REPO_DIR/logs"
 
 TIMESTAMP="$(date '+%Y-%m-%d %H:%M:%S')"
 echo "" >> "$LOG_FILE"
@@ -20,7 +22,7 @@ echo "Re-check run: $TIMESTAMP" >> "$LOG_FILE"
 # Run recheck_cdx.py, capture output
 cd "$REPO_DIR"
 set +e
-OUTPUT=$($PYTHON recheck_cdx.py 2>> "$LOG_FILE")
+OUTPUT=$($PYTHON "$SCRIPT_DIR/recheck_cdx.py" 2>> "$LOG_FILE")
 EXIT_CODE=$?
 set -e
 
@@ -74,7 +76,7 @@ fi
 
 # ── Notify ────────────────────────────────────────────────────────────────────
 
-SCRAPE_CMD="cd $REPO_DIR && nohup python3 phase1b_scrape.py >> output/scrape.log 2>&1 &"
+SCRAPE_CMD="cd $REPO_DIR && nohup python3 scripts/phase1b_scrape.py >> logs/scrape.log 2>&1 &"
 
 NOTIF_BODY="${REASONS} To scrape: run scripts/phase1b_scrape.py in dl-archive/"
 osascript -e "display notification \"$NOTIF_BODY\" with title \"DataLounge Archive — Re-scrape Ready\" sound name \"Glass\""
