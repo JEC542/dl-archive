@@ -364,15 +364,25 @@ population, which was written by a *different* writer (`phase1b_scrape.py`, stam
 the ET offset moves every one to 19:00/20:00 on the **previous calendar day** — the 9/11
 thread included.
 
-Measured over a 9,919-row sample spanning the full `record_id` space:
+Exact windowed count over the whole corpus — the non-null buckets reconcile to
+2,698,739 with **zero delta**, and the four buckets sum to 3,485,711:
 
-| bucket | share | correct treatment |
-|---|---|---|
-| post-cutover capture, real clock | 48.4% | shift by −ET offset → `clock` |
-| **pre-cutover capture, midnight** | **36.0% (~1,254,560 rows)** | **do not shift** → `day_only` |
-| null `create_timestamp` | 14.7% | leave null, exclude from `dl_dateable` |
-| July-2021 transition capture | 0.8% | midnight-vs-clock tiebreak per row |
-| post-cutover capture, midnight | 0.1% | shift — rendered 19:00/20:00, **not** `day_only` |
+| bucket (regime by `wayback_ts`) | rows | % corpus | `timestamp_precision` | correct treatment |
+|---|---|---|---|---|
+| capture ≥ 2021-08-01 | **1,721,159** | 49.38% | `clock` | shift by −ET offset |
+| **capture < 2021-07-01** | **947,942** | **27.20%** | `day_only` | **do not shift** — already correct UTC dates |
+| capture in July 2021 | 29,638 | 0.85% | per-row | midnight-vs-clock tiebreak |
+| `create_timestamp` null | 786,972 | 22.58% | `null` | leave null, exclude from `dl_dateable` |
+| non-null with no `wayback_ts` | **0** | 0.00% | — | none exist |
+
+Two things fall out of this. **Every dateable row has a `wayback_ts`** (the last row is
+zero), so regime is determinable for 100% of them — no fallback branch is needed. And
+the July-2021 ambiguous band is small enough (29,638 rows) to resolve by midnight-ness
+without materially affecting the result either way.
+
+Within-bucket note from sampling: pre-cutover captures were 100% midnight (2,690/2,690),
+and post-cutover captures are ~0.1% midnight — those few are `clock` rows whose rendered
+time was 19:00/20:00, and must be shifted, not flagged `day_only`.
 
 So regime must be decided by **`wayback_ts` against the July-2021 cutover**, not by
 midnight-ness alone: a post-cutover row *can* legitimately store as midnight UTC when
