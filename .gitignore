@@ -12,3 +12,7 @@ __pycache__/
 output/spike_pass4b_scratch.db
 output/spike_pass4b_scratch.db-shm
 output/spike_pass4b_scratch.db-wal
+
+# Excel lock files
+~$*.xlsx
+~$*.docx
