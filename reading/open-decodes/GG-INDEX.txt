@@ -1,0 +1,148 @@
+========================================================================
+STUDYING: how the room uses Golden Girls
+Source: dl_raw_posts (Supabase kcyzvdrtjjshcckosjeb), read-only.
+Generated 2026-08-21. One bounded full scan (69s) + keyed lookups only.
+========================================================================
+
+WHAT WE ARE READING FOR
+  Deployment, not mention -- where GG is used as a LENS: a scene or quote
+    invoked to read a current event, a poster, a celebrity, a fight. That is
+    the interpretive layer, and it is the point of this pull.
+  Ritual / catchphrase -- recurring tags ("picture it, Sicily...", "and then
+    there's Maude", cheesecake-at-the-kitchen-table as scene-setter). How the
+    room speaks GG AT each other.
+  Reference-reflex -- what TRIGGERS an invocation. What kind of post makes
+    the room reach for GG rather than for something else.
+  Coinage that is CULTURAL, not phonetic -- GG-derived labels, and where the
+    derivation runs through shared reference (a prior role, a theme lyric, a
+    character's habit) rather than through the sound of a word.
+
+  Posts carrying a GG marker are flagged  <<< GG  in every transcript, so you
+  can skim invocation-to-invocation or read straight through. Full threads,
+  reading order, nothing elided.
+
+------------------------------------------------------------------------
+THE FOUR TRANSCRIPTS
+
+1. gg-meta-quoting-habit-33728794.txt        108 posts, 50 GG   24 KB
+   2023-12-03..09
+   WHY THIS ONE: the room turning around to look at its own habit. Opens on
+   the idea that Datalounge is "basically a secret underground civilization
+   of people quoting Golden Girls." The reference-reflex described out loud
+   by the people who have it -- start here, it frames the other three.
+
+2. gg-invented-episodes-10310718.txt         403 posts, 186 GG  120 KB
+   2011-04-02..2020-03-10  [contains day_only rows]
+   WHY THIS ONE: the densest GG thread in the corpus by marker rate. Posters
+   write episode synopses for subject matter the show never touched -- a
+   sexting storyline, Gwyneth Paltrow, Paula Deen, anti-vaxxers, hipsters --
+   in correct GG episode grammar (A-plot/B-plot, a St. Olaf story to pad act
+   two, cheesecake to resolve). GG used as a FORM to think in. If deployment
+   -as-lens is the thing you want to see, it is most concentrated here.
+
+3. gg-running-bits-30429381.txt              569 posts, 117 GG  104 KB
+   2022-03-11..06-22
+   WHY THIS ONE: broadest marker coverage of any thread (6 strong + 3 weak).
+   The opening line is itself a deployment -- "Did you search PornHub, Rose?"
+   -- the show's cadence bent onto a modern object, with no setup and no
+   explanation offered. Good for register and for how little scaffolding an
+   invocation needs before the room picks it up.
+
+4. gg-lens-on-politics-32501526.txt          144 posts, 43 GG    26 KB
+   2023-02-22..03-03
+   WHY THIS ONE: GG aimed at politics. Estelle Getty's real-life Republican
+   politics, and whether the girls "would be cancelled" now. The show used as
+   a measuring stick in a live argument rather than discussed as a show.
+
+
+5. gg-fake-episodes-28376049.txt              71 posts, 25 GG    19 KB
+   2021-04-21..05-08  [day_only rows]
+   WHY THIS ONE: "GG episodes that don't exist and you're making them up in
+   your head." The invented-episode bit again but compact, and the room names
+   the game as it plays it. Note how strictly the form is obeyed — A-plot and
+   B-plot, cheesecake at the kitchen table to close — even when the content is
+   January 6th (R17), COVID rent court (R120 in the sister thread), or a
+   full two-part DESIGNING WOMEN crossover written out in detail (R12).
+   Companion to 10310718; read them together.
+
+6. gg-generational-furniture-30108375.txt     21 posts,  8 GG    12 KB
+   2022-01-18, single day
+   WHY THIS ONE: short, and the most directly ON your question. Opens by
+   asking whether GG is load-bearing only for "gays of a certain age." The
+   answers are the room appraising its own shared reference as an inheritance
+   — who got it, from whom, and whether it transmits. R11 is unusually
+   analytic: it places GG in a whole genre ("Facts of Life", "Designing
+   Women", "Living Single", "The Women") and says plainly what the room
+   thinks the form is FOR.
+   One caution: R4-R6 are a long pasted satirical article, not native posts.
+   Circulated material, worth reading as an artefact the room passes around,
+   but do not mistake its voice for the room's.
+
+------------------------------------------------------------------------
+COINAGE FOUND -- and the cultural derivation of each
+
+  "St. Olaf story"  -- the productive one.
+     Used as a GENRE LABEL for a long, boring, digressive anecdote: "bores
+     them to death with a St. Olaf story", "telling a single St. Olaf story
+     from start to finish", "her St. Olaf stories weren't THAT bad."
+     DERIVATION IS CULTURAL: it runs through Rose Nylund's habit of
+     interminable hometown anecdotes. Nothing in the sound of the words does
+     any work -- you need the character's behaviour to parse it. The label
+     names a KIND OF SPEECH ACT, which is why it travels.
+     Appears in 69 threads.
+
+  "And then there's Maude!"  -- rare but exactly the case in the brief.
+     One clean use in this candidate set (16747530 R330, 2016-05-13).
+     DERIVATION IS CULTURAL AND DOUBLY INDIRECT: it is the closing line of
+     the MAUDE theme song, invoked to summon Bea Arthur through a PRIOR ROLE.
+     The path is Bea Arthur -> Maude Findlay -> the lyric -> the tag. Not one
+     step of that is phonetic. You cannot get there from the sound of "Bea".
+
+  "lanai" -- scene-setting shorthand rather than a name. 61 threads.
+
+  CORRECTED FINDING — I got this wrong on the first pass and the two threads
+  you added are what overturned it.
+     I originally reported that the room never pins GG characters to real
+     people. That was an artefact of how I searched: I looked for third-person
+     labels ("our Blanche", "DL's Dorothy", "the resident Rose") and got zero.
+     The room does do it — just never in that grammar. It uses two other
+     constructions, and both turned up the moment 30108375 was pulled:
+
+     1. SELF-CASTING AS TYPOLOGY. "My grandma was Rose, my mom Blanche, & I'm
+        Dorothy. But my friends all said I'm Blanche." (30108375 R13)
+        "I need to find Rose and Dorothy roommates. I'm not giving up being
+        Blanche!" (R9) The four characters work as a personality system
+        applied reflexively — to self, mother, grandmother, friends. Closer to
+        a zodiac or a Myers-Briggs than to a nickname.
+
+     2. THE "I'M ___" LIST GAME. A DL thread format where each poster adds an
+        item prefixed "I'm ___". Thread 32501526 runs on it, and what gets
+        filled in is GG crossed with current events: "I'm Rose, unwittingly
+        bringing Girl Scout Troop 371 to a Matt Gaetz rally" (R88), "I'm
+        Dorothy boring Rhonda Santis to death with a lecture on chronic
+        fatigue syndrome" (R118), "I'm Dorothy and Stan taking their tenants
+        to court for unpaid rent due to Covid" (R120).
+        This is the ritual form the brief was asking after, and it is where
+        deployment-as-lens and catchphrase-ritual turn out to be the same
+        move: the format supplies the frame, GG supplies the cast, and the
+        news supplies the content.
+
+     What survives of the original finding, narrowed: the room does not use GG
+     to nickname CELEBRITIES OR OTHER POSTERS in the third person, the way the
+     tennis layer coins names for players. GG characters get worn, not
+     assigned. That distinction still looks real — but it is a narrower claim
+     than the one I made, and 20 posts in the candidate set contradict the
+     broad version.
+
+A CAVEAT I WOULD NOT WANT YOU TO READ PAST
+  "St. Olaf" appears in 36 threads that never say "Golden Girls", which looks
+  at first like the coinage escaping into general use. It is only partly
+  that. St. Olaf College in Northfield, Minnesota is a real place, and one of
+  those threads (26582506) is a straight discussion of it against Carleton
+  and Macalester. Sampling the bucket found both kinds side by side --
+  genuine one-line deployments ("enough for every citizen of St.Olaf, Rose!"
+  dropped into a thread about pasta portions; "Did you guys grow up in St.
+  Olaf?" after someone mentions Gustavus Adolphus) AND ordinary college talk.
+  So the coinage does escape, but the raw count overstates how much. That
+  bucket wants eyes, not arithmetic.
+========================================================================

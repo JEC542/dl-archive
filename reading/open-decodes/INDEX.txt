@@ -1,0 +1,109 @@
+========================================================================
+READING MENU -- threads built around OPEN decodes
+Source: dl_dateable / dl_raw_posts (Supabase kcyzvdrtjjshcckosjeb), read-only.
+Generated 2026-08-21.
+========================================================================
+
+HOW THESE FILES ARE BUILT
+  Posts are in thread reading order, labelled [R<n>] to match the room's own
+  reply numbering, so in-thread references like "R148" resolve.
+  Timestamps are create_timestamp_utc. Rows carrying timestamp_precision
+  'day_only' print as a bare date marked "(date only)".
+  Lines that actually contain the name are marked  <<< USE.
+
+  ONE DEVIATION FROM THE BRIEF, worth knowing before you open anything:
+  you asked for whole threads. These threads are 240-600 posts each, and the
+  full set would have run to roughly 2 MB -- past the point of reading
+  top-to-bottom. So: threads of 200 posts or fewer are dumped WHOLE, and
+  larger ones show every use plus 10 posts either side, with every gap marked
+  "[ ... N posts not shown ... ]". Nothing is silently dropped. Say the word
+  and I will regenerate any of these as complete threads.
+
+  Obvious false positives were excluded rather than dumped -- the counts of
+  what was discarded are given per name below.
+
+------------------------------------------------------------------------
+1. open-littlecat.txt          Q: Who is "Little Cat"?
+   2 threads, 17 uses, 31 KB
+   SOLVABLE -- the strongest file here, and not the one you'd expect.
+   Contains a flat self-gloss: someone asks "Why is Meddy 'small cat'?" and
+   gets an answer with the etymology. Separately, a poll asks "ODS Tommy Team
+   or Little Cat Team?" and the reply answers "Small Cat team" -- so the room
+   itself treats Little Cat and Small Cat as one name. Read this first.
+   (23 of 24 "Little Cat" matches corpus-wide were literal housecats or
+   insults and are excluded; the surviving one is a poll. "Small Cat" was
+   folded in deliberately -- that is where the yield is.)
+
+2. open-mopsy.txt              Q: Who is "Mopsy"?
+   10 threads, 32 uses, 70 KB
+   SOLVABLE from results, not from a gloss. No one explains the name, but the
+   uses are studded with datable facts: a tournament win called live
+   ("Mopsy wins Houston!", 2024-04-07), a straight-sets loss, a doubles result
+   with a named partner, and several "X Team or Y Team?" polls spanning
+   2023-03 to 2025-01. Any one of those pins it against the draw.
+   Also holds the longest character read in the set (2023-03-12) and a
+   three-post argument about whether he is likeable (2024-07-07).
+   (One 2019 hit, "flopsy-mopsy" dog ears, excluded.)
+
+3. open-bilo.txt               Q: Who is "Bi-Lo"?
+   3 threads, 4 uses, 14 KB
+   SOLVABLE -- two independent equivalences, despite only four uses.
+   A poll asks "Sonego team or Humbert Humbert team?" and the answer comes
+   back "Bi-Lo Sonego Team", putting nickname and surname in the same slot.
+   I appended one further line from outside the context window (2023-05-28)
+   where the same surname is written out with an epithet in full; that line
+   reads as the origin of the coinage.
+   Overlaps open-mopsy.txt -- same three threads.
+
+4. open-lilsebastian.txt       Q: Who is "Lil Sebastian"?
+   3 threads, 5 uses, 65 KB
+   PROBABLY SOLVABLE. Two 2025-02 uses are unambiguous tennis: one names the
+   opponent, the next gives a scoreline and the trophy ("Rio"), which fixes
+   the tournament outright. A poll also answers "Lil' Sebby team", giving a
+   variant spelling worth searching on later.
+   Caveat: the 2022-07 "Shriners" line sits in a non-tennis thread and may be
+   a different referent entirely. Included so you can judge it, not because I
+   think it belongs. Two of the three threads are short, so those are whole.
+
+5. open-shebeast.txt           Q: Who is "She-Beast"?
+   2 threads, 2 uses, 10 KB
+   SOLVABLE BY POSITION, which is a nice trick worth seeing. Both uses are
+   WTA, both January 2023 (Australian Open). In the poll thread, one post
+   asks four "A team or B team?" questions and the next answers with four
+   nicknames IN THE SAME ORDER -- She-Beast is the first answer, so it maps
+   onto the first pair. The second use is an opinion ("she's due a slam",
+   "quite charming in interviews") which narrows it further.
+   (17 of 19 matches were the generic insult "she-beast" in unrelated
+   threads -- gossip, politics, reality TV -- and are excluded.)
+
+6. wta-ao2023-poll-roster.txt  Q: The WTA layer -- who are these women?
+   1 thread (32325761), 45 poll posts, 56 KB
+   THIS IS THE WTA THREAD YOU HOPED EXISTED. AO 2023, 2023-01-16..23, 601
+   posts, the densest concentration of coinages in the corpus. The roster runs
+   She-Beast, Caro, Fruity, Zhang-ing Tough, Brat-cula, Minotaur, Gimme
+   Shelter, Peppa Pig, RBA, Rublev -- WTA and ATP mixed in single lists.
+   Because the AO 2023 draw is a matter of record, every "Team or Team" line
+   here is pinned to a real match, which makes this the highest-leverage file
+   for the WTA layer generally, not just for the names on tonight's list.
+   Also contains a naming question in flight: "Why is Rune called Mr. Hingis?"
+
+7. open-fruity.txt             Q: Who is "Fruity"?
+   1 thread, 1 use, 5 KB
+   MOSTLY UNSOLVABLE -- and per your note, I am telling you rather than
+   dumping the noise. "Fruity" hits 119 posts; 118 are the ordinary adjective
+   (gossip threads, "he acts fruity", "something fruity to drink"). Exactly
+   ONE use is a coinage: "Fruity Team" in the 2023-01-22 WTA roster.
+   The single thread of hope is positional -- it sits third in that
+   four-answer list, so it maps to the third pair in the question post above
+   it. That is the whole of the available evidence. File is short by design.
+
+------------------------------------------------------------------------
+SUGGESTED READING ORDER
+  littlecat (has an outright gloss) -> bilo (two equivalences, short) ->
+  shebeast (short, teaches the positional trick) -> wta roster (the big one)
+  -> mopsy (longest, richest) -> lilsebastian -> fruity (skim the caveat).
+
+A NOTE ON WHAT THESE FILES DO NOT DO
+  No decoding is asserted anywhere in them. Where a post glosses a name, it is
+  the room's own words on the page, not a conclusion of mine.
+========================================================================

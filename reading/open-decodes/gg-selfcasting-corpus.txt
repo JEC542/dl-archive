@@ -1,0 +1,573 @@
+GG SELF-CASTING — full corpus, every match.
+Whole-table scan of dl_raw_posts (3.49M rows) for Blanche/Dorothy/Rose/Sophia
+in casting constructions ("I'm ___", "she's a ___", "my mother was ___",
+"being ___", "our ___", "the ___ of").
+134 matches in 104 threads.
+
+Split three ways by what else is in the thread, so you can skip the noise:
+  SECTION A (58) — thread says 'Golden Girls' outright.
+  SECTION B (4) — no 'Golden Girls', but other GG markers present.
+  SECTION C (72) — no GG evidence in the thread. Mostly real people
+                        named Rose or Dorothy. Included unfiltered.
+Full post text, oldest first.
+
+
+========================================================================
+SECTION A — thread says 'Golden Girls'
+========================================================================
+
+[thread 10809217 · R94] 2011-09-10 12:22 UTC  Anonymous:
+    I wonder if Jean and Trudy McMahon ever got it on. After all, they were Dorothy's best friends from high school.
+
+[thread 10895207 · R152] 2011-11-23 04:47 UTC  Anonymous:
+    You are right, r151, except that your last one is also an inconsistency, because in "The Way We Met" flashback episode when Dorothy and Sophia show up to look at the house, Dorothy says she saw Blanche's ad in the newspaper - but then, as you say, at other times Dorothy says she and Rose both saw the ad in the supermarket.
+    Also - how come at all the various periods when one of them moves out (e.g. Rose going to live with her beach friends, Sophia going to live with the old guy with the Jackson Pollock in the john, Sophia marrying Max Weinstock when they assume she's going to move out, Sophia entering the convent, Dorothy marrying Lucas), Blanche never seems at all concerned with filling the empty room quickly, leading us to believe she'd be fine just having two tenants, as she did originally. EXCEPT for the one glaring occasion when Dorothy is going to re-marry Stan, when Blanche is so desperate to fill the room that she allows Debbie Reynolds to move into it ON DOROTHY'S WEDDING DAY!! If I were Dorothy, I'd have been pretty pissed having to get ready for my wedding with a stranger in my bedroom blathering about "handful of rice, handful of dirt."
+
+[thread 10895207 · R254] 2012-12-12 08:58 UTC  Anonymous:
+    R201 He was Blanche's pimp.
+
+[thread 9220980 · R139] 2014-03-22 (date only)  mean old lady:
+    "The first handful of episodes of GG Dorothy was more like a Maude clone (and a tad overbearing, I thought)."
+    Yes, I think there is something to that. The Dorothy of the first season, while certainly there were always things Sophia would needle her about, was not the "loser" she had become by the last season when she was repulsing Jeopardy talent scouts with her personality and sitting home alone on the couch every Saturday night until Blanche forced her to go to the Rusty Anchor.
+    The Rusty Anchor episode is a good example, I think. I know the whole point of the episode is about Dorothy being sparkling and outshining Blanche, BUT the premise is set up as if that's a miracle because Dorothy is this timid person with no self-esteem, who has to be dragged off the couch, is scared to enter the bar, scared nobody will talk to her, and then just happens to start singing along and displays a popular personality. I don't think this could ever have been a premise for the Dorothy of Season 1, who had more of Maude's swagger and flair. While Blanche was obviously always gonna have men flock to her, I think the Dorothy of Season 1 had a confidence in her own appeal, and would have had no problem strutting into The Rusty Anchor, chatting people up, and heading right to the piano for some singing.
+    Would welcome other people's thoughts if you disagree, though!
+
+[thread 13827898 · R99] 2014-03-31 04:46 UTC  Anonymous:
+    If memory serves, Bibi is Dr. Budd's wife in The Golden Girls - he was Dorothy's doctor that couldn't diagnose her Chronic Fatigue Syndrome. She was in the scene where Dorothy goes off on him at the restaurant.
+
+[thread 14419396 · R60] 2014-09-23 (date only)  Anonymous:
+    I had to look up his name admittedly, but Tom Villard - he guested on The Golden Girls last season (he was Dorothy's former student who gave her that high paying job that she quit) and he was also on Pyramid often. I remember he was on E.T. right before he died, talking about how he had to hide the fact he had AIDS and no one would hire him, etc.
+
+[thread 15961825 · R557] 2015-10-28 (date only)  But we're getting the granny glasses to steer us back, don't fear!:
+    And "The Rapture", of course. "Hedwig" maybe if you are into it? (We haven't discussed).
+    Not much other news on Monkey Boy, R550 and whoever asked upthread, except of the AA variety which feels weird to tell (and isn't that interesting anyway). He and the pregnant wife were living in the smaller "movie town", I think to get away from all the bad influences, and the baby was supposed to be a stabilizer of sorts, of course. But next thing I knew he was getting busted in the peep show back in L.A., right? He was as thin and frail as you'd expect when we met but still seemed healthy (maybe because it was a truly sober period) but all it takes is one slip... By the way, the wife did not match up with him one bit, IMHO, but isn't that also the cliche. Our mutual buddy did not find her a soothing presence, let's put it that way. (I think her name was Rose).
+    And I, too, love him in "Bully", one of the greatest films ever and part of that Class of 2001 I always say was the last great year for film, ha, a pretentious notion but I do believe that (I was back in L.A. that whole year too so probably saw more than usual too). And no personal encounter with Renfro but, man, is he great in that film, especially that last scene where he knows he is being closed in on, a matter of time, and he hugs his brother in the kitchen out of nowhere. All those actors were great.
+    I will say this: I taught a class in that little "movie town" and was thrilled when quite a few of my actor kids ended up in a Larry Clark movie of late shot nearby. Because they got to work with one of my faves, sure, but also because of course they were all going to end up naked -- which they did. One even has a scene where he is sprawled out on the floor, buck naked and with a full hard-on, to boot. Rather brave, I guess, though he did have hesitation initially -- and then went for it (the arty part of that small town that I miss. Fearlessness).
+
+[thread 16533048 · R440] 2016-03-19 (date only)  Anonymous:
+    Annette O' Toole has a cute look. Either you love or hate that type. I think she is a decent actress but not in the realm of Lange, Streep or Meryl. They never debased themselves slumming in Smallville or Boy Meets World like Annette did. Yes, Lange did American Horror Story but she was such a rose upon a dungheap. She elevated the terrible material there.
+
+[thread 16747530 · R36] 2016-04-18 18:44 UTC  Anonymous:
+    The episode were Blanche and rose pictured Dorothy naked was funny.
+
+[thread 16830709 · R53] 2016-05-02 (date only)  Anonymous:
+    Incidentally, I found it amusing that, after the first season, when Delta got fat, she went from being a Blanche Deveroux-type character (i.e. sexy mankiller) to someone who absolutely hated sex or any intimacy.
+
+[thread 16830709 · R54] 2016-05-02 (date only)  Anonymous:
+    [quote]Incidentally, I found it amusing that, after the first season, when Delta got fat, she went from being a Blanche Deveroux-type character (i.e. sexy mankiller) to someone who absolutely hated sex or any intimacy.
+    I sort of took that as she quit being the beauty queen pageant winner and decided she didn't have to care about sex anymore. I love when she mentioned that she put her pig in the car and they drove down to Dairy Queen. It's funny crap like that that made her character so great. But I knew lots of Southern women like her.
+
+[thread 10310718 · R72] 2017-06-22 (date only)  Anonymous:
+    Blanche finds the Grindr app on her Uncle Lucas' phone and she tells Dorothy. Lucas' fuck buddy ends up being Blanche's longtime fb, Mel Bushman.
+    After Rose botches the breaking story of nazi paraphernalia being found at Barbara Thorndyke's house, Enrique Das fires her. Dorothy suggests Rose update her rez-you-may in pencil.
+
+[thread 10310718 · R92] 2017-06-22 (date only)  Anonymous:
+    Rose struggles financially and agrees to partner with a hipster entrepreneur to serve St. Olaf style delicacies in the hipster's street food venture. Very fast Rose realizes that she and the hipster don't see eye to eye in many food related isssues and the hipster is getting pretty tired of her St. Olaf stories, but after Rose has a vivid dream of her and Paula Deen where Deen is encouraging Rose to enjoy and stick with the concept Rose finally comes around, but Rose being Rose ruins the franchise at its opening night by being too forthcoming with what the customers are eating.
+    Dorothy struggles with modern technology, especially social media. When she sees a girl being viciously mobbed in school when her boyfriend shares private pictures of her Dorothy goes mad and, as substitute teacher overstepping her authority level, demands that the school should ban all access to social media during school hours. Of course that makes her the most hated woman in town and she and the other girls struggle through some hilarity ensues backlash. In the end the school decides to fire Dorothy and it hurts Dorothy pretty badly, but Sophia tells her point blank "If you can't beat them! Join them!" and that gives Dorothy the idea to have her own youtube channel where she uploads clips of hers lecturing the viewers about how to treat each other with more respect. The youtube channel is a decents success, but Sophia mocks it anyway.
+    Blanche decides to give up sex after a one night stand asks a very, very offensive thing of her. The other girls try to guess what disgusting thing it was and talk about how sex has become so much more freakish and sad and lacking romance and mutual respect of their glory days. Of course Blanche cannot keep her vow after the one night stand assures her that it was all a misunderstanding and he feels very sorry.
+    Sophia is mad as hell when her healthcare plan is getting cut to the point where it doesn't provide for her medical needs. She and other senior citizens decide to demonstrate in front of the healthcare provider only to become a viral social media meme which Dororthy finds troubling at first but he comes around when the healthcare provider is forced, thanks to a social media backlash, to come up with a new and better plan for Sophia and her friends.
+    Sophia decides to become an Uber driver. Hilarity ensues, of course.
+    Rose discovers Yelp and gets mad with power!
+    Dorothy vs. Creationism
+    Blanche is told to get treated for sex addiction. She turns it around and tells them to stop sex shaming her.
+    The Golden Girls watch the first season of Ryan Murphy's Feud and take sides of who is the real bitch of the show.
+    The Golden Girls remember the first time they went to Burning Man. By accident, of course.
+
+[thread 19746519 · R167] 2017-10-04 12:41 UTC  Anonymous:
+    I had a friend who worked with MTM before her stardom back when she was doing commercials. She said MTM was an overly ambitious bitch who only cared about her career. She dumped her first husband because of her career ambitions.
+    Rose Marie should have been awfully grateful for the DVD show. By the early 1960s, she was a nobody without a career. By Hollywood standards she was old and unattractive and hard to cast.
+    My mother knew who she was, but my mother was Rose Marie's age...she was an unknown to anyone younger.
+    Be that as it may, she was perfect for that role...and very, very lucky to get it.
+
+[thread 23571368 · R102] 2019-04-18 16:59 UTC  Anonymous:
+    i'm Rose's Turn on 10th Ave. in the 40s and I'm now a boring hardware store.
+
+[thread 23571368 · R118] 2019-04-19 03:04 UTC  Anonymous:
+    R102 “i'm Rose's Turn on 10th Ave. in the 40s and I'm now a boring hardware store.”
+    The Rose’s Turn I knew was in the Village on Grove Street, next to Marie’s Crisis. I’m trying to picture where it would have been on 10th Ave. in the 40’s... Were there two of them?
+
+[thread 26614173 · R60] 2020-07-31 (date only)  Anonymous:
+    I'm Rose from The Golden Girls. I don't understand why Ellen beats Portia. Ellen's set for life financially so she shouldn't really have anything making her so mad. She could always hire anyone to do anything her little heart desires.
+
+[thread 26668304 · R56] 2020-09-01 (date only)  Kate and Michael Zbornak:
+    In the episode when George's brother visits Dorothy says something about feeling like she's having dejavu to when she was 14, only now Sophia is her and she is Sophia. Rose asks her what she's going to do and Dorothy says clearly she's not going to let her go to the Prom!
+    So maybe Dorothy was going to proms as a Freshman!
+
+[thread 26668304 · R123] 2020-09-05 (date only)  Kate and Michael Zbornak:
+    Why were Sophia and Dorothy Italian? IRL they're both Jewish!!!!
+
+[thread 26668304 · R165] 2020-09-07 (date only)  Kate and Michael Zbornak:
+    How about that story line where Freida Claxton didn't actually die but went into the Witness Protection Program only to return a few years later to reveal she's Dorothy's biological mother... whose accent doesn't match anyone else's in her family.
+
+[thread 26919028 · R132] 2020-09-09 (date only)  Anonymous:
+    Argue obsessively about which of their friend group displays characteristics that are most similar to the Golden Girls:
+    "When Ty yells and farts like that, he's a real Dorothy Zbornak, amiright?"
+    "Yeah dude, he's totally Dorothy - he's substitute teacher material and he NEVER has date on a Saturday night!"
+
+[thread 27382495 · R127] 2020-11-24 (date only)  Anonymous:
+    [quote]1. When Blanche's Daughter Rebecca returns, and is constantly fat shamed. It's just cringe worthy, and in bad taste.
+    Bullshit, that was HIGH-STAIR-ick-AL
+    You must be a chubby to hate that.
+    [quote]Dorothy: No, Rose. She's depressed because Marblehead Manor is only on once a week.
+    ---- [quote]Rose: So, Becky, what brings you here to Miami?
+    [quote]Sophia: My guess is a small barge!
+    ----
+    [quote]Sophia: You're Blanche's daughter, the model? What'd she model, car covers!
+
+[thread 28457146 · R17] 2021-05-04 (date only)  Anonymous:
+    I'm Rose's job application for a hospital administrator that Dorothy completed with a pencil.
+
+[thread 28562395 · R116] 2021-05-27 (date only)  Anonymous:
+    I had to stop watching after the episode where Anthony ends up bedridden and staying at Suzanne's. On a phone call to Julia he tells her it's "Like that movie "Whatever Happened to Baby Jane" And I'm Jane!". No, dear-you're Blanche. I felt insulted as a viewer for any number of reasons-that an obviously closeted homosexual would not know that he was Blanche, that he said Jane for the sake of a not even that funny joke, and that a gold plated scold like Julia let it slide. There's much I will tolerate, but not pandering and sloppy writing.
+
+[thread 28751814 · R6] 2021-06-19 19:53 UTC  Anonymous:
+    She wasn’t blanche’s sister. She was Dorothy ‘s childhood friend.
+
+[thread 28895487 · R130] 2021-07-21 10:06 UTC  Anonymous:
+    R129 I am currently on season two and I am shocked by all the rape jokes. This show is fantastic! So many touching scenes.
+    The two main sisters are both so good, especially Mary who is able to make the “long suffering house wife trope” into an actually interesting character. And Jessica Tate, while clearly cut from the same fabric as Rose Nyland, is a far more fun character. Where as Rose is just dumb, Jessica has a floating air about her. It is clear which character archetypes Susan Harris later used for Golden Girls (Bob and Chuck being the Sophia, Bensen and Dorthory, Jessica and Rose).
+
+[thread 29457246 · R81] 2021-10-15 19:24 UTC  Anonymous:
+    In the Dateline Miami episode where Dorothy just appears at the beginning they could have easily written that she was going on a date with Lucas, who should have been introduced earlier in the season, to give us loyal viewers a proper chance to know his character and assess if he was good enough for our Dorothy.
+
+[thread 29457246 · R297] 2021-10-23 19:23 UTC  Anonymous:
+    I love the break-in episode too. Rose bringing home the gun in her yarn bag is such a Rose thing to do. I think Susan Harris wrote that episode.
+
+[thread 30108375 · R9] 2022-01-18 05:42 UTC  Anonymous:
+    Its a template for a gay man's retirement. I've already got the cheesecake in the fridge. I need to find Rose and Dorothy roommates. I'm not giving up being Blanche!
+
+[thread 30108375 · R13] 2022-01-18 06:22 UTC  Anonymous:
+    Because it was so relatable. My grandma was Rose, my mom Blanche, & I’m Dorothy. But my friends all said I’m Blanche.
+    No show holds such nostalgia for me as this one.
+    My sister just bought me GG shirt for my bday, but it’s too small (I think it’s a women’s size).
+
+[thread 30429381 · R141] 2022-03-14 16:28 UTC  Anonymous:
+    Man: [in a flashback scene, responding to a personal ad of Dorothy's that Rose put in the newspaper] Dorothy?
+    Dorothy: Have we met?
+    Man: Not yet. I'm here because of your ad in the paper, "Willing to do anything - $8 an hour, no job too big or small."
+    Dorothy: Yes, yes, of course, please come in. I'm sorry, I didn't expect people to actually come here, I just figured, you know, that I would be going to them.
+    Man: That's the way it'll work in the future, when my video camera gets back from the shop.
+    Dorothy: So tell me, what kind of work is it that you need done, Mr.---
+    Man: Toto. Dorothy: ---Mr. Toto?
+    Man: Oh, no "Mr.," just "Toto." You're Dorothy, and I'm Toto. At least for the next eight dollars.
+    Rose: Dorothy, you owe me an apology; your ad's right here. [points to newspaper]
+    Dorothy: Oh Rose, this is the Personals column!
+    Rose: So what?
+    Dorothy: So what? You put an ad in the personals column that said I will do anything for eight dollars an hour?! Right under an ad that reads, "History professor seeking non-smoking Oriental woman who is into Wesson Oil and bears a resemblance to Florence Henderson."
+    Man: Is that signed "Doug"?
+    Dorothy: Yes.
+    Man: I know him; he's a sick man.
+    Dorothy: [showing her visitor to the door] I'm terribly sorry for this mixup; goodbye.
+    [The man leaves, and a priest then walks up to the open door]
+    Dorothy: Oh my GOD, I don't believe this! I'm going to call the cops if you don't get out of here right away, you PERVERT!
+    Sophia: [walks up carrying a large box and hands it to the bewildered-looking priest] Hi, Father Rossi! Here's the canned goods for the needy!
+    Dorothy: [mortified] Oh, no... [to Father Rossi] I'm terribly sorry. I promise that I will say Hail Marys until Madonna has a hit movie.
+    [Another man enters through the open door after the priest leaves and walks up to Rose]
+    Man #2: [to Rose] Hi! Here's my eight dollars! Let's get started, Dorothy!
+    Rose: Oh, I'm not Dorothy; she is.
+    Man #2: [to Dorothy] I'll give you four dollars. Let's get started.
+    Dorothy: How would you like your rear end kicked across the street?!!
+    Man #2: Oh, great! Here's the other four dollars!
+    [Dorothy throws Man #2 out of the house. Enter Blanche]
+    Blanche: Girls! Girls! There's a busload of Greek sailors out front! They want to know how many drachma there are in eight dollars!
+
+[thread 30429381 · R148] 2022-03-14 16:47 UTC  Anonymous:
+    Blanche: I am abhorred!
+    Sophia: We know what you are Blanche. I'm glad to finally hear you admit it.
+    Blanche: Sophia, I said "abhorred".
+    Sophia: A whore, a slut, a tramp, it's all the same.
+
+[thread 30429381 · R158] 2022-03-14 23:45 UTC  Anonymous:
+    R156 which character are you most like? My guess is Dorothy Zbornak.
+
+[thread 30429381 · R392] 2022-03-25 22:36 UTC  Anonymous:
+    Big daddy, Rebecca, Kirsten, Michael, Gloria and other family members all had different actors playing them. Was there any consistency at all in the characters casting? I caught an episode the other day, the lesbians of Miami one were Dorothy helped her old school teacher crush with a paper, was he the same guy who played Rose’s date impotent Ernie?
+
+[thread 31052191 · R44] 2022-06-19 16:23 UTC  Anonymous:
+    R14 Is that the episode were Rose was due give a speech to the whole world about Russia via their living room? And yet strangely in the previous episode she was freaking out about having to give a eulogy at a funeral as she hates speaking in public.
+
+[thread 31052191 · R68] 2022-06-21 09:47 UTC  Anonymous:
+    R65 I just watched the dancing episode were Dorothy needs an operation on her foot. In that episode all three of them are wearing a heavy coat. The other bizarre thing is that Dorothy is terrified of having the operation but there is no mention of her new son in law. Just a few episodes previous we were introduced to him as a foot doctor. Also in this episode Blanche has a fear of flying, she obviously somehow conquered this and passed this fear onto Dorothy for a future episode.
+
+[thread 32501526 · R7] 2023-02-22 23:21 UTC  Anonymous:
+    I'm Dorothy unable to work as a substitute teacher because well, just look at her.
+
+[thread 32501526 · R8] 2023-02-22 23:22 UTC  Anonymous:
+    [quote]I'm the house, now located in The Villages
+    I'm Blanche chasing after the couple with the shower pouf dangling from the top of their golf cart denoting they are swingers.
+
+[thread 32501526 · R66] 2023-02-24 19:24 UTC  Anonymous:
+    I'm Sophia, I created a digital currency based on St. Olaf, so Rose is in prison, and I'm outside of U.S. jurisdiction. Hey, Cabana boy, come give me a pearl necklace. I'm 80, my skin need all the moisture I can get.
+
+[thread 32501526 · R84] 2023-02-25 07:51 UTC  Anonymous:
+    I'm Blanche's mugshot! And you thought Joyce DeWitt's mugshot was bad.
+
+[thread 32501526 · R88] 2023-02-25 18:22 UTC  Anonymous:
+    I'm Rose, unwittingly bringing Girl Scout Troop 371 to a Matt Gaetz rally. Nestor coerces them into the sex trafficking ring and they're sent to Mar-a-Lago to service Trump. Ghislane Maxwell is out on parole and working for Trump as the madam to the girls. Ghislane gives them lots of pink lemonade to drink so they can piss on Trump.
+
+[thread 32501526 · R99] 2023-02-26 01:55 UTC  Anonymous:
+    I'm Dorothy's fine African-American grandson Lamarr, now out of prison and dealing drugs from the garage. At first all the ladies including my Grandmother were against it, but when they saw me use the profits to fix the roof which they hadn't fixed in over 20 years, they just ignore it. Besides, they like looking after my 3 kids.
+
+[thread 32501526 · R118] 2023-02-26 17:21 UTC  Anonymous:
+    I'm Dorothy boring Rhonda Santis to death with a lecture on chronic fatigue syndrome. There is much rejoicing.
+
+[thread 32501526 · R120] 2023-02-26 18:51 UTC  Anonymous:
+    I'm Dorothy and Stan taking their tenants to court for unpaid rent due to Covid. Susan Dey from La Law guest stars.
+
+[thread 32501526 · R127] 2023-02-27 03:37 UTC  Anonymous:
+    I'm Rose's opioid relapse. Drug dealers now know where Rose lives and, in two weeks, there will be a home invasion robbery.
+
+[thread 32501526 · R130] 2023-02-27 21:38 UTC  Anonymous:
+    I'm Blanche's horrible several days panic when she can't locate Mel Bushman ANYWHERE! She needn't worry. He was only in South Beach the whole time....the gay part.
+
+[thread 32501526 · R132] 2023-02-28 03:13 UTC  Anonymous:
+    I am Sophia running an Onlyfans in her bedroom to make money.
+
+[thread 32656443 · R134] 2023-03-22 16:30 UTC  Anonymous:
+    I'm Rose shlepping up the staircase with a tray full of heavy china and some sliced apple.
+
+[thread 32656443 · R377] 2023-04-10 14:07 UTC  Anonymous:
+    I'm Rose, Madeline's assistant-turned-maid. I disappear after the first act with no explanation - not because the story allowed it, but because my scenes were clumsily deleted by that dopey half-a-fag Bob Zemeckis.
+
+[thread 33627549 · R149] 2023-11-07 12:05 UTC  Anonymous:
+    [quote]and she was cheating on her boyfriend with her track coach.
+    My God, she was Blanche Devereaux!
+    BLANCHE: Whenever I have something hard to say, I just say it fast -- like back in high school, when I wanted to break up with Carl Dugan, the captain of the football team. Well, I was very nervous, so I Just spit it right out: "Carl, I'm dumping you for Coach Wilkins!"
+    😂
+
+[thread 33728794 · R43] 2023-12-05 12:20 UTC  Anonymous:
+    BLANCHE: Dorothy, if you felt better about yourself, you'd want to get out and do more. I have a little exercise I do whenever my self-esteem's kind of low. I say my name, and then I list three positive things about myself: I'm Blanche Deveraux, I'm beautiful, men find me desirable, and people want to be my friend. Go on now, you try.
+    DOROTHY: I'm Dorothy Zbornak, I'm beautiful, men find me desirable, and people want to be my friend.
+    BLANCHE: I'm sorry I confused you, honey. You're supposed to say three things that apply to you. You know, like you could say, "I'm Dorothy Zbornak... I'm a good speller, and I'm... I'm very prompt and, um..." Well, actually, there's no law that says there has to be three.
+    DOROTHY: Actually, I just thought of a third one: I can snap a friend's neck like a twig.
+
+[thread 33972751 · R166] 2024-02-07 14:54 UTC  Anonymous:
+    I want to point out something else:
+    The cunt at R23 who posted this:
+    [quote]Go play in traffic, R22. Everyone else, carry on.
+    Is the same person who posted this:
+    [quote]Native New Yorker here. We’re about the same age and I certainly wouldn’t have passed you by. Question is, would the Dixie t-shirt still fit?
+    I want to point out what Davida Rochelle is doing. It's a facet of social engineering (the PC word for gaslighting) called [bold]bias confirmation.[/bold] Davida was confident she could get away with catfishing you guys because she posted the photo with text confirming the biases she - correctly - assumed some of the posters here would have. That they would be older men from New York, who would look upon the eighties with nostalgia even though it was horrible. There was an entire episode of The Golden Girls about this, where someone who claimed he was Rose's husband's friend from the war was just someone from the pension department who had a little bit of information about her husband and manipulated her into filling in the blanks. That's exactly what Davida did to this poster. That's why R23 defended her - even, surprise surprise, he actually knows who Poo Shoes is based on his other posts! Because she had correctly manipulated him by targeting his emotions.
+
+[thread 34455006 · R220] 2024-06-27 22:09 UTC  Anonymous:
+    I'M THE BLANCHE!
+
+[thread 35279800 · R182] 2025-02-15 04:27 UTC  Anonymous:
+    I'm Rose Marie. and I'm so fucking jealous!!
+
+[thread 26883445 · R170] (no date)  Anonymous:
+    The real question is why did Frenchie think of himself as a Rose?
+    What we know about him is that he is a big slut and pretty cunning. Clearly he is a Blanche!
+
+[thread 28025542 · R59] (no date)  Anonymous:
+    "Does anyone know whatever happened to Scott Jacoby? He disappeared after this movie. "
+    He continued to act. He was Dorothy's loser musician son on "The Golden Girls." I don't think he does much acting now.
+
+[thread 31931727 · R117] (no date)  Anonymous:
+    [quote]You were so fat it was pitiful!
+    But you were Blanche, you were pitiful!
+
+[thread 35564185 · R103] (no date)  Anonymous:
+    Diahann Carroll. She could've reprised her role as Dominique Deveraux, showing up at the Golden Palace with all her luggage (remember, she doesn't sleep IN her clothes nor WITH them, so it's a double suite for her). By the fourth episode she announces she's Blanche's half sister - they share the same daddy.
+
+
+========================================================================
+SECTION B — other GG markers, no 'Golden Girls'
+========================================================================
+
+[thread 27051365 · R388] 2020-10-20 (date only)  Anonymous:
+    Is Our Rose in that boot?
+
+[thread 33435500 · R105] 2023-09-19 20:44 UTC  Anonymous:
+    [quote]How did you cope with DEATH all around you, day in day out? Did you see a grief counselor?
+    I did see one when I was in Miami.
+    Her name was Rose Nylund, and she was very nice.
+    But she semmed...oh, I don't know exactly how to say it...well, she seemed "limited".
+
+[thread 18525089 · R335] (no date)  Anonymous:
+    The fact that he has no businesses as claimed, and based on his reliance on the kindness of strangers, he's Blanche Dubious.... Dumboy..... Dubois
+
+[thread 35763904 · R9] (no date)  Anonymous:
+    R8 one reason it fell flat is because that’s such a Rose Nylund line yet it was given to Dorothy, the smart one.
+
+
+========================================================================
+SECTION C — no GG evidence in thread
+========================================================================
+
+[thread 9374281 · R129] 2012-04-29 (date only)  Anonymous:
+    RE 127 In answer to your question, in the second paragraph :
+    Danny " My wife's a nasty bitch. But I need her - she writes my material".
+    Lawrence " My wife is nuts. She really thinks she is Blanche DuBois, and wants to seduce all the young men she can".
+    Danny " How fun for her.
+    Lawrence " Yes. Now turn over so I can I fuck the shit out of you"
+    Danny screams
+
+[thread 11461850 · R27] 2013-03-13 (date only)  Lulu:
+    r13 yes, I wanted the Landmark thread after we were talking about the pron star who killed himself. I read about theChildren of Thunder cult who were spawned by Harmony Impact Training which is an offshoot of Landmark. The Rose of the World is another offshoot that caused the suicide of the Russian Rapunzel model. After going to their shit seminars and hearing what a shallow person she was, she jumped out a window. I am fascinated by these weird cults and love to hear peoples' stories about them!
+
+[thread 12591678 · R53] 2013-03-18 (date only)  Anonymous:
+    Dorothy will be 57 in July. About 30 years ago I was working in my brother's shop in Sun Valley and I was showing her jewelry and had no idea it was her. I kept glancing at her and finally said, "Do people tell you that you look like Dorothy Hamill?" She smiled and replied, "They do, because I am Dorothy Hamill". She was very sweet and polite and I'm hoping she wins.
+
+[thread 13070159 · R160] 2013-08-17 (date only)  Anonymous:
+    Oh yeah, R156 and R158 -- Robert Pickton was yet another serial killer in my town. I used to pass the infamous "pig farm" every day on my way to work at one time. I remember actually feeling an inner chill thinking of all the vile horrors he did to those poor women there.
+    Another older true crime murder that haunts me still is the Dorothy Stratten case because I actually knew her from school. This was before she became famous and her name was Dorothy Hoogstratten. She went to both of my junior and senior high schools. The Dairy Queen she worked at (and where she eventually met her murderer, Paul Snider) was right beside my doctor's office.
+    Her murder and her young life gone, plus the big black ants crawling on her dead body as I read in a true crime book, still gives me the eeriest feeling all these years later. It's not even because I liked her. I actually didn't, but no-one deserves to be murdered like that.
+
+[thread 14331264 · R59] 2014-12-14 (date only)  Anonymous:
+    Go, Marcus! I'm so happy he won.
+    It's very refreshing to see a nice, humble, and classy young man win the Heisman Trophy.
+    He's a rose amongst thorns, and handsome, to boot!
+    And I have to admit that I teared up a bit at his speech.
+
+[thread 15374777 · R217] 2015-05-28 (date only)  Anonymous:
+    [quote]only a handful of people to win for their film debut.
+    [italic]The Singing Princess[/italic], aka [italic]The Rose of Baghdad[/italic] was Julie's actual film debut.
+
+[thread 15554156 · R27] 2015-07-10 (date only)  Anonymous:
+    But you are Blanche, you are in that chair!
+
+[thread 16137920 · R563] 2015-12-09 23:02 UTC  Anonymous:
+    R562, sweetheart, Broadway quality is a thing that left decades ago. It's about the $$$. TV is the same. People watch, there are orders for more shows. The producers admitted they made a mistake with PP in terms of show choice and casting, things that were rectified with "The Wiz", but you can't even give them credit for that. As for leading ladies with no charm and charisma, I guess they couldn't get the likes of Elaine Stritch or Carol Channing. Whatever magic Merman, Verdon, Martin, etc. may have possessed onstage were lost on camera. It's just a different time and a different medium and even though you disliked their Dorothy as much as you did, she received excellent notices and much fan admiration. The Dorothy of Broadway, Stephanie Mills, was in this production, yet she was blasted on Broadway for the very things you cite. You may not be the only person who dislike Z&M; productions, but you're certainly stupid enough to continually watch their product only to bitch about it when you claim to know it'll be bad. What is that definition of insanity again.
+
+[thread 16425506 · R148] 2016-02-05 (date only)  Anonymous:
+    R134 You misread my post that was written in response to R77. I never even mentioned Bette Davis. I provided a list of a select few box office stars widely recognized by the industry as big money-making actresses famous for playing LEADING roles DURING THE 1950s.
+    Not to take away from Lena Horne but when I consider African American Hollywood actresses of the 1950s, first and foremost to my mind is Dorothy Dandridge. She even received an Academy Award nomination as Best Actress for her performance in Carmen Jones (1954). Supposedly, she regretted taking the advice of her then lover, director Otto Preminger, that she accept only leading roles. Simply, there were little if any dramatic vehicles to match her particular celebrity and capabilities.
+
+[thread 17822044 · R21] 2016-11-05 (date only)  Anonymous:
+    The white adjacent threads and similar racist tripe is the works of DL's Blanche DuBoises-- department store clerks in the south whose families once had some "respectability" but who have "fallen on hard times" and so cling to whiteness as the one thing they have over the world.
+    If they weren't gay, they'd be rallying for Trump.
+
+[thread 19061258 · R125] 2017-06-18 (date only)  Anonymous:
+    R121 , I think my dad and yours were seperated at birth. In 1973 my parents finally decided to move from our tiny,1940s house to a 4/2 brick ranch house. It was in a formerly rural area,so it had a huge yard with mature trees and plantings. My dad always bitched about having to trim the bushes and tend to the yard etc,though he rarely was the one that did it. About a year after we moved in,my mom took my brothers and I downstate to see relatives and we were gone for a week. As we rolled up to the house,we saw a blasted,denuded yard and tree stumps where huge old pines and oak trees used to be. Gone were the rose bushes my mother loved,the huge oak tree that shaded the front of the house,everything. My mother burst into tears and we were totally freaked out,though not surprised as dad was a gold plated alcoholic ex marine BASTARD.
+    Same place, we once had a chicken coop and some pigs and rabbits etc. My dad decided,once again while were gone,to kill all the animals and put them in the freezer. As we came home he was just getting ready to kill my younger brothers pet chicken,and we raced over to him begging and pleading with him not to do it. He looked us dead in the eye and cut that poor chickens head off,though she had been our pet for years and was beyond laying or even being edible. He hated us to be happy,he hated beauty,I really think he hated us period.
+
+[thread 19560660 · R175] 2017-09-15 (date only)  Anonymous:
+    She annoys the fuck out of me. She always has a sarcastic smirk on her face, as if she thinks she's Dorothy Parker-level clever. But her swings for wit usually miss.
+
+[thread 22272174 · R314] 2018-10-16 12:04 UTC  Anonymous:
+    R312 But they are Blanche, they are.
+
+[thread 21998207 · R328] 2019-01-04 (date only)  Anonymous:
+    [quote]My biggest complaint..... he has no chin. Does he think he is good looking with no chin?
+    He's Dorothy Kilgallen's illegitimate grandson.
+
+[thread 23487461 · R54] 2019-04-01 (date only)  Anonymous:
+    There are characters on Scobby Doo that have given more layered performances than Bette.
+    I'm ROSE! I'm a ROCK STAR Y'ALL!
+
+[thread 22497953 · R24] 2019-04-09 (date only)  Anonymous:
+    I think it was Kate who told William to phase the other woman out. She is Rose Hanbury, Marchioness of Cholmondeley, and she and her husband have been part of the Cambridges' social circle forever. The affair allegedly happened while Kate was pregnant with Louis, which is pretty crummy since the woman spends 8 months throwing up everything but her toes. William's attorneys have sent a "legal letter" to British media telling them to STFU. Probably not something that would happen if this were mere gossip.
+
+[thread 24615322 · R23] 2019-09-08 21:21 UTC  Anonymous:
+    R22 But he is Blanche, he is fucking tiresome. He has been the public place of his depression for decades, but yet he is still a complete emotional basketcase, he is a fucking trainwreck and needs to stop trying to kill himself, it is just stupid
+
+[thread 26169758 · R518] 2020-05-23 (date only)  Anonymous:
+    [quote]What if they told her the set had room for a pony?
+    They really missed their chance to do it at the local operetta society. Hyacinth as Lovett, Emmett as Sweeney, Richard as the Judge, Onslow as the Beadle, Daisy as the Beggar Woman, the Vicar's wife as Joanna, Sheridan as Anthony, Elizabeth as Toby, Our Rose as Pirrelli
+
+[thread 27199133 · R4] 2020-10-21 (date only)  Anonymous:
+    I am Dorothy Kilgallen. I would know nothing about this thread.
+
+[thread 27302185 · R89] 2020-11-07 18:11 UTC  Anonymous:
+    I'm the Columbia River Gorge, one of the most beautiful places in the country. And I'm The Rose, great club to see good music.
+
+[thread 28007221 · R2] 2021-02-22 (date only)  Mary Berry's Pearls:
+    I'm rose water. I'm the secret ingredient everybody uses.
+
+[thread 28044715 · R123] 2021-03-01 (date only)  Anonymous:
+    R113 But they are Blanche. They are mental as fuck.
+
+[thread 28206735 · R8] 2021-03-25 19:37 UTC  Anonymous:
+    The purpose of all this is to create a utopia of personal freedom and self-determination where there are no constraints and nothing can be held against them. Words are unmoored from their definitions (who needs them!) and individual quotation-mark-versions reign supreme, while the human body becomes merely a fleshy jacket for medical refashioning. It’s an upside down world where men can be “literal” women, “lesbians” have penises, those giving birth are the “father”, so-called ‘misgendering’ is “literal violence”, and self-denial is celebrated as “authentic self”. A world where a forgotten Norma Desmond can lose herself in the idea she is still “the greatest star”, an aged Baby Jane can make a ”come back” with her childhood act, and Joan Crawford is adored as the “perfect mum” despite abusing her children.
+    The problem is that such a universe cannot be sustained in a world of objective reality constantly serving wake up calls. These must be fought. How? By demanding everyone shifts the quotation marks from the subjective to the objective and reality becomes “reality”. No more “lesbians” with penises, but lesbians with penises. Look at how Norma’s delusions of still being “Norma” are artificially kept alive by the character of Max, who keeps sending her the fake fan mail she so eagerly receives. It’s no coincidence he is her servant. We, too, are expected to serve and support the untruths, as unwitting extras in a deranged validation drama. The words are even scripted for us, just as Joan Crawford commanded her daughter to call her “Mommie Dearest”, a term of enslavement. Similarly, the coercion around pronouns is used to enslave us all to trans ideology. Surely when a woman is facing her attacker in court and the judge demands she uses she/her pronouns for the man who committed the assault we all need to rise up and point out the blooming obvious just like Baby Jane: “But you ARE Blanche, you ARE in that chair!”
+
+[thread 28195316 · R307] 2021-03-29 (date only)  Anonymous:
+    For all of LuPone's showboating, Rose didn't come so easily for her. She had Ravinia and City Center to try to get it right before Broadway and even then...l'm not so sure it was the Rose of my dreams, though she sang it well. Merman had a pre-Broadway tour. Lansbury had London and a US tour, prior to Broadway. Daly had Laurents screaming at her for a year on the road before Broadway. Only Peters had to learn how to play the thing in front of NYC audiences in a production that was ever changing, and a theatre industry salivating for her to fail. And even without a Tony, her star power kept her production open longer than LuPone's.
+
+[thread 28462576 · R116] 2021-05-05 (date only)  Anonymous:
+    R113 'let's pretend a cunt like you isn't totally full of shit'
+    But YOU are Blanche, YOU are!!
+
+[thread 28509338 · R141] 2021-05-13 (date only)  Dionysus Delicious:
+    R124 hey, don’t forget CREAMGIRLS, FLABARET, HELLO LOLLY!, MOUTH PACIFIC, FRIDGES OF MADISON COUNTY, SUNSET ROULADE, CHINNIN’ IN THE RAIN, THE MUSIC FLAN, PACIFIC OVERWEIGHTS, CAROUSEL-DE-MER, LAME, LA CAGE AUX ROLLS, OKRAHOMA!, MY PEAR LADY, BACK-SIDE STORY, SNACK & MABEL, A SWEETBAR NAMED DESIRE, KISS ME CAKE, (SAT) ON THE TWENTIETH CENTURY, A STAR IS CORN, SLOWBOAT, COMPANINI, PIES & DOLLS, THE POUND OF MUSIC, COBBLER ON THE ROOF, ANYONE CAN GRISTLE, WONDERFUL TON, THE THREEFANNY OPERA, MEAT ME IN ST. LOUIS, FEEDBAGTIME, HYPSY, HEAVILY WE ROLL ALONG, SEVEN WIDES FOR SEVEN OTHERS, A MORE-US LINE, A LITTLE BITE MUSIC, AT LONG FAST LOVE, BYE BYE BURPIE, BONBON THE TOWN, MEAL & MY GIRL, THE MOST PAPPY FELLA, SWIRL CRAZY, SHE LOVES ME(AT), THE KING-SIZE & I, CANDIDA, PORKY & BESS, (DIET) PROMISES PROMISES, PANNIE!, CHUBBY GIRL, BELTLOOSE, TWO BLUBBERS, WEENY TODD, CHEESE-US CHRIST SUPERSTAR, LUNCH NEVER DIES, PHANTUM, THE ROCKY-ROAD HORROR PICTURE SHOW, PANTZ DER VAMPIRE, HEDWIG AND THE HANGRY PINCH, SATURDAY NIGHT FEEDER, SPRING A-BAKENING, SIDES BY SIDES, MAN OF LA MUNCHA, SCOFFICER & A GENTLEMAN, COPABANANA, FLOUR YUM SONG, FATS, ENCOURSE, INTO THE FOODS, THE PRINCESS BRINE, THE COUNT OF MONTE CRISCO, VESTRY RIDES AGAIN, PRETTYBELCH, HAMADEUS, ROCKABYE CUTLET!, PANNACOTTA KARENINA, THE FED AND THE BACK, TRIUMPH OF THE SWILL, MISS PIEGONE, HAM YANKEES, ALL-DAY BREAKFAST AT TIFFANY’S, THE BEST LITTLE PANCAKE HOUSE IN TEXAS, THE RITZ-CRACKER, THE PRODUCE, THE COOK OF MORMON, MAMMA (BULI)MIA!, THE WEDDING-CAKE SINGER, SHOGUNT, OTHER DESSERT CITIES, FINIAN’S RAINBOW SKITTLES, (BROKEN) SEESAW, TON HOME, LEGALLY FONDUE, LICK & NORA, FOODTIME CHARLEY, COPENHAGEN-DASZ, NEXT TO NORMAL WEIGHT, GRAVY FOR YOU, THE LIGHT IN THE PIZZA, BY THE FATTY ELBE, FED RIVER, THE ROSE OF VERTHIGH, BEACH WHALE BINGO, SUNDAE IN THE PARK WITH GEORGE, ASS-ASSINS, CARNE EVIL 9, and DROWSY CHIPERONE.
+    And of course, GREASE.
+
+[thread 28957456 · R20] 2021-07-21 05:14 UTC  Anonymous:
+    She was in Being Rose. Her character was dying. Normally I would cry over movies like this, but her death was a relief.
+
+[thread 29083947 · R12] 2021-08-08 05:16 UTC  Anonymous:
+    Maaaaaaaaa-ry! Don't forget she done sang the them song, given it her Florence-style attitude!
+    "I mean no place, chile!"
+    The burnign question is, were Rose (Alanna Reed Hall who was a backup singer for Bette Midler) and I doing the back up "whooos" on it with her?????
+
+[thread 29086687 · R8] 2021-08-08 16:02 UTC  Anonymous:
+    R6 that was Phyllis - the leader of the group. The others were Dorothy & Christine.
+    Years and years ago, I went with a friend to a local dinner theatre where they were making a one-time appearance. They looked great and still sang great.
+    Phyllis was annoyed at the conductor of the band so she started directing the tempo with her hand behind her back.....it was hilarious and the audience was with them every moment of the way.
+    I live in the Midwest. There was a note passed up to her and she laughed and said that they guy who had been their dentist when they were kids was in the audience.....from somewhere in Ohio.....anyway she had him stand up and introduced him as the man "who put the first hole in my head."
+    I still listen to their CDs now and then......
+
+[thread 29491808 · R65] 2021-10-11 15:24 UTC  Anonymous:
+    R57. But you are Blanche you are. This thread was not about Kim Kardashian being not funny or overall not talented. It was about a specific joke being made and how offensive it is. It's not offensive and actually quite funny. You are being purposely obtuse. You know what this thread is about.
+
+[thread 29693362 · R42] 2021-11-12 17:58 UTC  Anonymous:
+    I'm Rose Mary Woods, and as a secretary, I know how to spell my name!
+
+[thread 29693362 · R43] 2021-11-12 18:06 UTC  Anonymous:
+    I'm Rose Marie and you damn well better spell your name right.
+
+[thread 29369744 · R60] 2021-11-15 11:17 UTC  Anonymous:
+    R59 I think those little moments for me are when she sings "the tide...[drums] metal, water, wood [instruments] pull that horizon down, pull that pull that horizon down [instruments]...like the captain does with his...in-stru-ments" and "your soul he's seekin' all while he's preachin' SHAME SHAME!"
+    I also think Speaking with Trees sounds perfect from beginning to end, and it's such a weird thing that she made a lively, catchy pop song about her mother's ashes.
+    And my heart breaks when she sings "death is not the end and flowers burn to gold" because the melody is beautiful (the piano reminds me of Gold Dust and Toast and it's fascinating to me that her most personal songs about family have similar sounds) and because I know she's singing about her mother ("she's a rose in a lily's cloak" from "Ribbon's Undone") burning (reference to her ashes from Speaking with Trees) and transfiguring into something precious.
+
+[thread 29788719 · R35] 2021-11-28 17:00 UTC  Anonymous:
+    ^i think it was the same person who kept insisting Cybill Shepherd deserved an Oscar nomination for “Being Rose” a couple of years ago. I tried watching that and it was absolute horse shit.
+
+[thread 29941612 · R464] 2021-12-31 13:02 UTC  Anonymous:
+    Bo Hines can wear his FJB shirt and pose with his AR (while wearing Crocs!) all he wants but he doesn’t have a snowballs chance.
+    He’s filed to run in NC-7 which is currently held by David Rouzer, a well-known player in GOP politics in NC. Rouzer is a NC State grad, from the Agriculture school no less, and former assistant Dean of the Ag school. Agriculture is the major industry in the 7th, which runs through the agricultural lowlands between Wilmington and Raleigh along I-40.
+    Bo Hines is a one year NC State football WR, who after an injury, transferred to Yale to play there and major in political science. He has recently graduated from Wake Forest law school. He started ‘21 by saying he was going to run in NC-5 against 77yo Virginia Fox, then said he was going to run in the newly-formed NC-13. That plan got scuttled when his new buddy and ideological brother Cawthorn chose to run in the 13th and now Hines has filed to run in NC-7.
+    Cawthorn got lucky and the bloom is off the rose of youth. Magic will not happen twice and Hines will have to be content with running for a state office four years from now.
+
+[thread 30070999 · R49] 2022-01-12 17:16 UTC  Anonymous:
+    But you are Blanche. You are!
+
+[thread 30511719 · R59] 2022-03-25 12:58 UTC  Anonymous:
+    Because they ARE Blanche!
+
+[thread 31072665 · R11] 2022-06-21 03:15 UTC  Anonymous:
+    Well she is blanche, she is. Some of you must be deaf.
+
+[thread 30717986 · R203] 2022-06-26 01:41 UTC  Anonymous:
+    If I were Blanche, I'd have moved to the first floor. Or a ranch styled home. They want you to believe she was a bed ridden recluse that didn't even roll around the block for fresh air? Bars on the windows with no fire egress. Implausible.
+
+[thread 32152419 · R26] 2022-12-10 00:03 UTC  Anonymous:
+    I'm Rose Wilder Lane, Laura's daughter, who made Laura's scribbled notes in pencil full of spelling and grammatical errors into something that could be published.
+    I also did it so my loser parents wouldn't starve to death in their later years. Everything my father Almanzo touched turned to dust.
+
+[thread 32523126 · R106] 2023-03-01 16:05 UTC  Anonymous:
+    Mother! MOTHER! MOTHER! You want me to play the fuckin MOTHER! HOW DARE YOU MR CAMERON! HOW FUCKIN DARE YOU! I am THE star! I AM Rose NOT her fuckin MOTHER! I AM THE LEAD OR NOTHING!
+
+[thread 32640184 · R26] 2023-03-18 12:03 UTC  Anonymous:
+    R25- That filthy old whore destroyed our Rose Garden.
+
+[thread 33884248 · R166] 2024-01-23 23:36 UTC  Anonymous:
+    It just - well, it wasn't very romantic, is all. Where were the rose petals?
+
+[thread 33962957 · R88] 2024-02-04 22:45 UTC  Anonymous:
+    The books, of course, had OZ as a real place and Dorothy went back several times before she and her relatives all lived there. So the Dorothy of the books wasn’t stranded in Kansas.
+
+[thread 33962957 · R381] 2024-02-10 01:35 UTC  Anonymous:
+    Professor Marvel / The Wizard have a lot of funny lines, most of which I didn't appreciate as a kid.
+    I also like:
+    I am Oz, the great and powerful. Who are you?
+    If you please, I am Dorothy, the small and meek.
+
+[thread 33962957 · R425] 2024-02-10 10:17 UTC  Anonymous:
+    [quote]I also like: I am Oz, the great and powerful. Who are you? If you please, I am Dorothy, the small and meek.
+    That comes directly from the book. Also, in the book, Glinda is the Good Witch of the South. The Good Witch of the North is the first witch Dorothy encounters. The movie combines the two good witches into one.
+
+[thread 33984273 · R31] 2024-02-13 01:15 UTC  Anonymous:
+    R27 He is Blanche. He is.
+
+[thread 34154213 · R116] 2024-03-28 20:02 UTC  Anonymous:
+    R115 I won’t hear back for a while, but the director did text that he was very impressed by my audition but I read too young against our Rose. I’m 44, she’s about 50. I’ll probably wind up getting Jocko.
+    Cat on a Hot Tin Roof is preoccupying my time and I have the flu pretty awful. It is not fun rehearsing in a mask and making sure I stay a few feet away from fellow actors.
+
+[thread 34335607 · R62] 2024-05-16 05:46 UTC  Anonymous:
+    I'm Dorothy Hamill. Still better than all these bitches.
+
+[thread 34388774 · R44] 2024-05-30 05:50 UTC  Anonymous:
+    There was a real Rose Hovick, but she is not the character we see onstage in Gypsy. Our Rose is the creation of Arthur Laurents and Stephen Sondheim, and she bears little resemblance to the historical person (was may actually have been a Lesbian). If an actress is really good, let her play the part. Hell, as with Auntie Mame, I could even imagine a man playing the role. It might even add more depth to the character and the show...
+    The only time I worry about "color-blind" casting is when the story being told is about race, or the race of a character or characters -and the non-traditional casting would just confuse the audience. I have seen very successful productions of Annie, The Sound of Music, A Little Night Music, Peter Pan, Carousel, Kiss Me Kate, Man of La Mancha, and others where non-white actors played "white roles" -and played them well. I've also seen those same shows done (done in) with all-white casts that made me want to slit my wrists. "Good" is more important than "white" when it comes to actors/performers.
+
+[thread 34506305 · R101] 2024-07-08 11:29 UTC  Anonymous:
+    Except he is Blanche, he is.
+
+[thread 34582612 · R483] 2024-07-28 11:11 UTC  Anonymous:
+    As a blue collar guy reading his resume I see that he graduated, worked for a law firm briefly. Then suddenly he’s getting all of these venture capital jobs as favors to Thiel. His old boss says he didn’t work much. He starts his own venture capital business which invests in one company. That company goes bankrupt. Then Thiel buys him a Senate seat. He and the climber, chameleon wife also worked remotely quite a bit.
+    All of that enrages me tbh. Rewarded for failure. Lauded a successful entrepreneur when I would have picked a better investment in a lucky dip! Getting to work remotely when people like me were branded lazy and forced back to the office. The message seems to be that once you’re in the right circles money flies at you like you are Dorothy Zborniak in the “Grab that Dough” machine. You cannot lose. While the little guy/gal cannot win or catch a break without being called lazy, entitled, unpatriotic. Sigh.
+    And his new message is that elite education is the devil in drag. A Marxist indoctrination centre waiting to suck in little red necks. Hmmmm More like he doesn’t want the plebs to know how easy money comes when you know the right people. More like exceptions like him can only do this if the plebs stay ignorant.
+
+[thread 34756384 · R145] 2024-09-20 00:09 UTC  Anonymous:
+    R131, thank you. What a strange arrangement! (It was after the Singing Nun version; in fact, I believe she wrote the song.)
+    I had a huge crush on Tony Sandler when I was a gayling. Looking at his pictures from that era (late '60s), I still think he was hot. He's still alive at 91 ... probably not still hot.
+    Speaking of Polly Bergen, why did she leave TTTT? Or, to put it more accurately, why did she vanish from TTTT without a word from anyone, much like Don Ameche a few months later in 1961? There was nothing from Bud, Polly (or Don), or anyone on the panel saying goodbye or explaining the departure. It was just here today, gone tomorrow. Weird. That would never have happened on WML. Audiences at the time must have been puzzled, and there must have been mention in gossip columns (maybe our Dorothy had something to say about it!).
+
+[thread 34828092 · R59] 2024-10-02 00:38 UTC  Anonymous:
+    Watching the pre-debate show on MSNBC. Cutie Jacob S. is reporting from some Michigan college.... College Republicans? Check... nice surprise seeing a POC among their numbers. College Socialists? Check... "we want to hear concrete details from Kamala, yadayadayada" undoubtedly so they can move the goal posts on her especially when it comes to Palestine.
+    And what about the College Democrats? Sigh. "Hi, my name is Rose, President of the College Democrats" said in a very deep, obviously masculine voice spoken by someone in eyeshadow, Farrah Fawcett locks, sporting a Joker-esque lipline and NO TITS!
+
+[thread 34828092 · R65] 2024-10-02 00:55 UTC  Anonymous:
+    [quote]And what about the College Democrats? Sigh. "Hi, my name is Rose, President of the College Democrats" said in a very deep, obviously masculine voice spoken by someone in eyeshadow, Farrah Fawcett locks, sporting a Joker-esque lipline and NO TITS!
+    I couldn't stop laughing at him / her / them. The only thing missing was an apron and oven mitts on this wack job. Couldn't 'they' do cosplay off-screen ?
+    And Omar the hot 'republican' wants to know what each party is going to do for HIS tuition ? Seriously ? Vote for Trump / Vance and see what Project 2025 will do for your tuition you dumb (but hot) ass.
+
+[thread 34921560 · R26] 2024-10-28 03:26 UTC  Anonymous:
+    I'm Blanche DuBois, and I won't shut the fuck up about Belle Reve or that queer dead husband of mine.
+
+[thread 34905243 · R78] 2024-10-28 03:35 UTC  Anonymous:
+    I'm Blanche DuBois, and I won't shut the fuck up about Belle Reve or that queer dead husband of mine.
+
+[thread 34998316 · R40] 2024-11-18 18:18 UTC  Anonymous:
+    I'm Dorothy Kilgallen. I was a little too nosy and my life was tragically cut short.
+
+[thread 35025986 · R214] 2024-11-29 09:25 UTC  Anonymous:
+    "Why were the public polls so different?"
+    There are many possible answers to that, R18 . Clearly, there is a systemic in mapping opinions regarding which people are heard and which aren't. (Some of this bias is well-known. Imagine you send out a 1000 10-page surveys to DLers to fill out about their favourite 80s band. You will only get a 100 back, and apart from their leaning, the survey is skewed in favour of people willing to take their time filling out a 10-page survey in the first place.)
+    Systemic bias can be unintentional. What is scandalous is that the Harris campaign knew the numbers were rose-tinted, but had no incentive to convey this to potential voters. This is where it leaves the realm of "unintentional". It turned out, the gamblers had it right. The next election will be worse. Everyone will huddle on Bluesky and affirm each other and then blame everybody else when it goes wrong.
+
+[thread 35025986 · R215] 2024-11-29 09:45 UTC  Anonymous:
+    [quote] What is scandalous is that the Harris campaign knew the numbers were rose-tinted, but had no incentive to convey this to potential voters.
+    What would be their "incentive to convey this to potential voters"?
+
+[thread 35025986 · R216] 2024-11-29 16:25 UTC  Anonymous:
+    [quote] What is scandalous is that the Harris campaign knew the numbers were rose-tinted, but had no incentive to convey this to potential voters.
+    What should the Harris campaign have done? Should Harris have run ads saying, "The internal polls are looking bad. Don't trust the people who think I can win. Don't give me any more money. I'm definitely going to lose to Trump. It's hopeless."? To Harris's credit, she always did say she was the underdog.
+
+[thread 35165096 · R2] 2025-01-09 13:58 UTC  Anonymous:
+    We’re not defeated? But cha’ were Blanche, ya were.
+
+[thread 35298257 · R334] 2025-03-18 22:07 UTC  Anonymous:
+    Texas has an interesting writing history.
+    Show was created by Joyce and John William Corrington, novelists and screenwriters who had come to great acclaim in the soap world for HWing Search for Tomorrow from 1978-80. They are the ones who created Travis Sentell and added a bit of adventure to the show.
+    P&G; and NBC then offered them the chance to create their own soap. They pitched Reunion, which was set in post-Civil War New Orleans. Network didn’t like that, but wanted to get in on the Dallas bandwagon, so pushed them to create a Texas-based show.
+    The first five weeks of Texas were aired as part of the 90 minute Another World. Those five weeks of story and introducing the characters were quite strong and had lots of location shoots.
+    But by the time Texas spun off to become its own show on August 4, 1980, the Corringtons were five weeks into the story, the scenes shot on location had run out and the story was already beginning to meander. Thus, the “official” launch of the show proved to be rather weak.
+    And of course, the show launched against Luke and Laura going on the run, which didn’t help matters. NBC had high expectations for Texas and wanted the show to deliver.
+    By the end of December 1980, NBC fired the Corringtons as HW and Paul Rauch as EP due to the low ratings.
+    P&G; should have immediately transferred the Corringtons back to Search for Tomorrow to keep the excitement in that show going. Instead, they had a year off, then finally became HWs of GH in 1982, shortly after Laura disappeared in the fog on the docks. Later they moved over to Capitol and then OLTL.
+    The Corrington’s replacements as HW were Dorothy Ann Purser and Sam Ratcliffe, while Gail Kobe moved up from producer to become EP.
+    However, shortly after Purser and Ratcliffe were named HWs, the Writers Guild of America went on strike for 13 weeks. So, of the nine months Purser and Ratcliff were HWs, they were on strike for a third of that time.
+
+[thread 27989135 · R105] (no date)  Anonymous:
+    R104 No matter what you say he's done and he did himself in. No conspiracy here except on his part to cover up and it cost other's lives. Save your invective for him. And I don't know why you would want to waste your time arguing with an internet troll/paid hack but, you are Blanche, you are!
+
+[thread 31871330 · R54] (no date)  Anonymous:
+    But you are Blanche, R9, you are cunty!
+
+[thread 34932306 · R2] (no date)  Anonymous:
+    There's blood in the streets, it's up to my ankles (she came) Blood in the streets, it's up to my knee (she came) Blood in the streets, the town of Chicago (she came) Blood on the rise, it's following me Think about the break of day She came and then she drove away Sunlight in her hair Blood in the streets turn a river of sadness (she came) Blood in the streets, it's up to my thigh (she came) Yeah, the river runs red down the legs of a city (she came) The women are cryin' and rivers are weepin' (she came) She came in town and then she drove away Sunlight in her hair Indians scattered on dawn's highway bleedin' Ghosts crowd the young child's fragile eggshell mind Blood in the streets in the town of New Haven Blood stains the roofs and the palm trees of Venice Blood in my love in the terrible summer Bloody red sun of Fantastic L.A. Blood screams her brain as they chop off her fingers Blood will be borne in the birth of a nation Blood is the rose of mysterious union There's blood in the streets, it's up to my ankles Blood in the streets, it's up to my knee Blood in the streets, the town of Chicago Blood on the rise, it's following me
+
+[thread 35911547 · R53] (no date)  Anonymous:
+    R31 are u being Dorothy Sbornack?
+
+[thread 36110285 · R281] (no date)  Anonymous:
+    Were the names of screenwriters generally known to the public (unless HUAC came a-calling)? It's not like she was a Dorothy Parker type whose writing outside of film made her famous. I'd imagine far more people would have known her as an actress.
+
+[thread 36352206 · R218] (no date)  Anonymous:
+    Where were Dorothy Gale's parents? Why is she with Aunt Em and Uncle Henry?
+
+[thread 36352206 · R221] (no date)  Anonymous:
+    [quote]R218 Where were Dorothy Gale's parents? Why is she with Aunt Em and Uncle Henry?
+    The (very depressing) novel WAS by Geoff Ryman has it that Dorothy was raised by a merry actress in New Orleans, who was married to some equally glamorous man. The pair die in a fever plague and Dorothy and Toto are sent to live with her mother’s sister in Kansas.
+
+[thread 36542295 · R204] (no date)  Anonymous:
+    R199 it is if you're Blanche Deveraux !
+
+[thread 36553606 · R195] (no date)  Anonymous:
+    Well, he really didn't have any control over how many Dionne babies there were.
+    Who is that playing Sally in the "Mirror, Mirror" clip? Looks like a brunette, not our Dorothy.
+
