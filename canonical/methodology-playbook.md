@@ -1,136 +1,223 @@
-# Methodology Playbook
+# The DataLounge Archive — Methodology & Process Log
 
-> Seeded from `SCRAPER_LEARNINGS.md` during the 2026-08-21 reorg. TODO: expand by consolidation pass (chat side).
-
-# DataLounge / Wayback Scraper — Learnings & Best Practices
-
-Accumulated during Sprint DL Phase 1 (August 2026). Update as new runs surface new findings.
-
----
-
-## 1. CDX index ≠ snapshot availability
-
-The Wayback CDX API reports a URL as `statuscode=200` based on what was captured at crawl time. But Wayback's upload queue means **recently-captured snapshots can appear in the CDX before the actual content is accessible**. In practice:
-
-- Snapshots from 2015–2024: serve reliably.
-- Snapshots from 2025–2026 (the Archive Team bulk upload): frequently 404 on retrieval even though CDX lists them as 200. The content is in the queue but not yet available via the web interface.
-
-**Rule:** CDX is a reliable index. It is not a reliable availability guarantee for recent captures.
+*A living record of HOW we read the corpus and build the archive — the reusable
+method, kept separate from the findings ledger (the worksheet's "Memory additions"
+tab, which holds the substantive discoveries). This document is the epistemics and
+the playbook. Update it when the method changes, not when a finding lands.*
 
 ---
 
-## 2. Sort oldest-first
+## 0. THE AIM (what the work is for)
 
-Direct consequence of #1. The scraper originally processed threads in arbitrary dict order, which happened to front-load the 2025–2026 captures. This produced hundreds of consecutive 404s and zero successful scrapes after the first 1,000.
+The value of the archive is the **interaction-grammar** — the *verbs*: the modes of
+arguing, the factions, the camp/irony registers, how obsessions attach, how the room
+glosses itself. **Not** an entity-catalog (the nouns). Discovery targets MODES OF
+INTERACTING, not a list of who/what.
 
-**Fix:** Sort `todo` by snapshot timestamp ascending before dispatching to the thread pool. Oldest snapshots serve reliably; newest snapshots can be retried later after the queue drains.
-
-```python
-todo = dict(sorted(todo_raw.items(), key=lambda x: x[1]["ts"]))
-```
-
----
-
-## 3. Wayback URL format: slug required
-
-DL thread URLs come in two CDX patterns:
-- `/thread/<id>` — redirects (301), or 404s
-- `/thread/<id>-<slug>` — the 200 that actually serves content
-
-The scraper must use the **full slug URL** from the CDX `original` field, not reconstruct a bare-ID URL. The `build_thread_map()` function handles this by preferring slug-format entries and carrying the full original URL through.
+Everything below serves two products at once:
+- **the archive** (read / look-up / ask), and
+- **the Character Engine** — because the corpus is a dense written archive of a real
+  gay cultural form (inhabiting personas in first person), which is the method the
+  agents are built on. Reading DL developmentally IS studying the source of the method.
 
 ---
 
-## 4. `/thread-view/<id>` returns JSON, not HTML
+## 1. THE CORE METHOD — Developmental Reading
 
-Early DL had a `/thread-view/<id>` endpoint that returns `{"count": N}` — a JSON API response, not a thread page. These are indexed in CDX but contain no post content. The scraper filters them out entirely (`build_thread_map` skips non-slug entries).
+Read **whole threads, in sequence and tempo**, and narrate how the conversation
+develops. Then:
 
----
-
-## 5. Wayback throttles hard under sustained load — rate-limit yourself first
-
-- Initial rate at full speed: ~67–118 threads/min (3 workers, no delay)
-- After ~1 hour at full speed: drops to ~14/min as Wayback throttles the IP
-- Sustained 503 storms will eventually kill the process
-
-**Wayback's throttle window is unpredictable — typically 1–4 hours — and they don't publish it.**
-
-The fix is to throttle yourself before they do: add a **1.5s per-worker inter-request delay** (`INTER_REQUEST_DELAY` in the scraper). This yields ~30–40 threads/min sustained — slower than full speed but faster than being throttled to 14/min or killed with 503s. At 30–40/min the full 42k job completes in ~18–24h without interruption.
-
-Reducing concurrency below 3 workers does NOT help — the bottleneck is Wayback's per-IP rate limit, not our connection count.
-
-503 = rate limited (back off, exponential). 404 on a slug URL = queue not drained yet or snapshot genuinely gone.
-
----
-
-## 6. DL HTML structure (stable across 2015–2026)
-
-Post container: `<div id="post-{record_id}" data-row="{record_id}" [data-thread="{thread_id}"] class="post [op]">`
-
-Key fields and where they live:
-
-| Field | Location |
-|---|---|
-| `record_id` | `data-row` attribute |
-| `thread_id` | `data-thread` attribute (absent on OP — use `record_id`) |
-| `body` | `<div class="[lead ]post-body">` |
-| `author` | `<td class="by">by <span>…</span>` (almost always "Anonymous") |
-| `posting_count` | `<td class="count">reply N</td>` |
-| `create_timestamp` | `<td class="timestamp"><span>MM/DD/YYYY</span>` |
-| `subject` | `<h1>` inside the OP block only |
-
-**No flag/mod scores in the HTML.** The schema columns exist for forward compatibility but will stay null unless a separate data source surfaces them.
-
-**Attribute order differs between OP and replies** — do not rely on a fixed regex that expects `id` then `data-row`. Parse each attribute independently with `re.search`.
+- **Name the MOVE, don't grade it.** Catalog what a post *does* (the gesture), never
+  whether it's good/bad.
+- **Catalog DIFFERENTIATORS, not the baseline.** Everything here is a read / is camp —
+  that's the water. Only name what varies from that baseline.
+- **Read SEQUENCE AND TEMPO.** Register-shifts are often *burst*-shifts. Read the clock
+  (timestamps), not just post order: bursts vs. troughs change the register.
+- **Take arguments AS arguments.** When a poster is making a substantive point, engage
+  the point — don't psychologize or reach for the cynical motive.
+- **Hold hypotheses AS hypotheses.** A pattern from one thread is a hypothesis to test
+  across more, not a law.
+- **Describe, don't judge. Find patterns in evidence, never impose them.**
+- **The read is a SELF-PORTRAIT.** The room projects itself onto its objects; the object
+  is often a pretext for the act. (Jessup R34; "I like blue" as the overshadowed gay child.)
+- **Hold unresolved dualities unresolved** (Judy/Liza; cruel-and-tender as one act).
 
 ---
 
-## 7. Wayback toolbar injection
+## 2. THE GOVERNING FAILURE MODES (Claude's, caught repeatedly)
 
-Wayback injects a toolbar block between `<!-- BEGIN WAYBACK TOOLBAR INSERT -->` and `<!-- END WAYBACK TOOLBAR INSERT -->`. Strip it before parsing or it interferes with class/attribute counts and can match spuriously in structural searches.
+These are the recurring ways the reading goes wrong. Joshua's corrections consistently
+pull from the vivid/extreme back to the accurate/native/baseline.
 
----
-
-## 8. Resumability is non-negotiable
-
-The `dl_scrape_manifest` table is the checkpoint. On every restart the scraper loads done IDs from the manifest and skips them. This means:
-
-- A crash, throttle death, or manual kill loses zero progress.
-- A second run after the Wayback queue drains picks up only the delta.
-- `recheck_cdx.py` diffs the fresh CDX against the manifest to show exactly what's new.
-
-Never remove the manifest check. Never re-scrape done threads.
-
----
-
-## 9. Wayback 2026-era snapshots — revisit later
-
-The ~8,000 threads with 2026 timestamps (the final Archive Team capture before DL shutdown) are mostly 404ing now. These should be retried after the upload queue fully drains — likely weeks to months. `recheck_cdx.py` will flag when they start serving. Run `phase1b_scrape.py` again at that point; the manifest will skip everything already done and only retry the failed/skipped set.
+1. **Inflating a gradient into an event / reaching for the vivid word.** Factions
+   *nucleate* on seams; not every seam ruptures. A divergence is not a war.
+2. **Reaching for the psychological/cynical read when a poster is making a SUBSTANTIVE
+   argument.** Take the argument first.
+3. **Over-weighting cruelty over the room's own affection.** The room's dominant gloss of
+   "I like blue" is *endearing*; Claude foregrounded the FAS cruelty. Read the room
+   glossing *itself* to find what a term means, not just its harshest deployments.
+4. **Promoting the room's IMPUTATION to FACT about a real person.** The room's imputation
+   is DATA ABOUT THE ROOM, never evidence about the target. Verify real-world claims about
+   living people before repeating them — even Claude's own. (The Joey-Luft-is-disabled error.)
+5. **Extraction kills meaning.** A phrase/invocation is punctuation — a beat pulled from
+   its melody. Studying it as a list of instances destroys it. Meaning lives in the
+   RELATION between posts; only reading holds the relation. (Blue posts; auto-glossary.)
 
 ---
 
-## 10. Pre-2015 deep history: not in Wayback
+## 3. THE OBJECT-TYPE TAXONOMY (what we're finding)
 
-DL launched 1995. The earliest CDX snapshot is June 2015. Nothing before that date is in the Wayback index. This is not a queue issue — Wayback simply never crawled DL systematically before 2015. The pre-2015 corpus is a separate acquisition problem (requires a direct dump or a third-party mirror if one exists).
+The corpus is made of distinct object-types, each detected by different signals and
+needing different treatment. Established so far:
 
-`recheck_cdx.py` specifically flags any pre-2015 timestamps if they ever appear — that would be a significant find.
+### Thread-level types
+- **Generative litany** — a premise riffed ("Let's be [X]" + "I'm the [X]" fills); a
+  container that elicits the room's full affective range (can escalate to bitchery, can cry).
+- **Surveillance / appreciation thread** (Jessup) — fragment + imputation; contested-
+  evidence-as-ammunition; DRAMA-FROM-ANY-EVIDENCE-STATE (news *or* silence both feed it);
+  desire-projection; forensic register downstream of GAYDAR (a real closet-forged skill,
+  not pathology).
+- **Controversy / proxy-war** (Kit Connor) — vitriol disproportionate to the figure
+  because he's a CONDENSATION-POINT for several fights at once (gay-vs-queer, casting,
+  platform-hypocrisy). Read for the incompatible underlying theories, not the bile.
+- **Glossary / "DL-isms" thread** — the room glossing ITSELF. Natively DAF-shaped (see §5).
+
+### Term-level types (three shapes, three data-prints)
+- **Coinage** — a deviant/non-dictionary token recurring verbatim ("verificatia",
+  "shitbra"). Print: body-only, policed-for-spelling, welded to a companion coinage,
+  anchored to an origin/parent-character.
+- **Frozen phrase** — an opaque recurring verbatim n-gram ("I like blue", "once around
+  the garden"). Print: recurs identical; literal meaning mismatches its deployment context.
+- **Productive template / snowclone** — a constant ANCHOR + open SLOT ("[X] verificatia"
+  = demand proof of X; "[X] Troll" = poster obsessed with X). Print: constant anchor +
+  VARYING slot; detect by slot-filler diversity. Filling the slot is the native gesture.
+
+### Person-level type
+- **Character / persona / handle** (Erna, Cheryl, Brendad Ickson, YMF, R11FAT, the Trolls).
+  A BODY-TEXT folk construct on an anonymous board — needs its own registry (§6).
+
+*Candidate/pending object-classes (test against posts): blind-items as gossip objects;
+obsessions/crushes as the room's affective canon; soap-fandom sub-culture; trolling-as-fandom.*
 
 ---
 
-## Quick reference — commands
+## 4. DETECTION — the machine/reading division
 
-```bash
-# Check progress
-python3 -c "
-import os, requests
-..."  # see scrape.log or query dl_scrape_manifest directly
+**The machine RETRIEVES candidates; reading MAKES meaning.** This is the cardinal rule.
+Every failure came from asking the machine to decide meaning (the auto-glossary stapled
+mismatched term/definition pairs; it couldn't tell a question from an answer).
 
-# Restart scraper (resumable, skips done threads)
-nohup python3 phase1b_scrape.py >> output/scrape.log 2>&1 &
+### What the machine can find (data-prints), and what each is worth
+- **"Someone asked what it means" (interrogative frame)** — finds the ACT OF ASKING, not
+  termhood. BIASED: the most canonical terms are never asked about (everyone knows them);
+  asking correlates with mid-obscurity / generational friction. Good for finding the
+  GLOSS once you have a term; bad for enumerating terms. **Demoted to the glossing layer.**
+- **Frequency + near-zero attribution (Signal A)** — the "I like blue" print: recurs across
+  many threads in bodies, ~never as a handle = a live catchphrase. (Use word-boundary
+  matching — substring gave "vers" a false 67k via versus/reverse.)
+- **Field-position** — WHERE a token sits sorts its type: body-only = phrase; author-field
+  or end-of-body signature = character; title = canonized.
+- **Body-text (NOT author field) for characters** — the author field is ~97% Anonymous, so
+  it's structurally blind to characters. Personas live in the body: invoked ("WEHT X"),
+  addressed ("Cheryl, you cunt"), given biography ("X was a poster who…"), signed inline.
+- **Coinage co-occurrence** — two coinages that always travel together are both terms
+  (verificatia↔sizemeat), findable with no question asked.
+- **Slot-filler diversity** — measures FROZEN vs PRODUCTIVE: one dominant filler = frozen;
+  many distinct fillers = a productive template, and the filler list is its attested range.
 
-# Weekly CDX re-check (measure queue drain, flag new IDs)
-python3 recheck_cdx.py
+### The reading pass
+The machine's output is a CANDIDATE PILE, not a result. A human reads it: keep the real
+terms (distinctive phrase + a reply that actually glosses it), drop the topic-noise, and
+build the entry. Signal-to-noise on raw fingerprint output ~1-in-3 even after filtering.
 
-# Schema setup (run once in Supabase SQL editor, project kcyzvdrtjjshcckosjeb)
-# setup.sql
-```
+---
+
+## 5. THE DAF — the archive's native structure
+
+The glossary threads are **natively Talmudic**: the room asks "what does X mean / where's
+it from," answers in COMPETING VOICES across time, disagreement preserved, occasionally an
+EYEWITNESS/coiner settling it (the "machta" move; Dyatlov R26, Gary Morton R48). This is:
+
+- **the archive's display** (question centered, commentary in the margin, dispute intact),
+- **the reading harness's evolution** (a DAF-BUILDER, not a term-extractor), and
+- **the librarian's core interaction**: "ask the room what X means → get the DAF back"
+  (source thread + consensus + who confirmed + where the room disagreed), not a flat definition.
+
+### A daf entry's fields (evolving — this is where format work is still open)
+- **term** (+ attribution / parent-character)
+- **the question** the room was asking
+- **competing glosses**, each ATTRIBUTED and IN CONTEXT (see the open problem below)
+- **origin** — marked settled / disputed / eyewitness-claimed / unknown
+- **FORM** — frozen or productive; if productive, the template + slot-semantics *(added, needs building)*
+- **register-range** — the deployment modes (literal / debate-challenge / novel-context) *(added, needs building)*
+- **reading** — the canonical interpretation, held alongside the room's voices, not replacing them
+- **honest blanks** left blank where the room never answered
+
+### Testimony vs. etymology (a hard distinction that GATES what an entry may claim)
+- **Testimony** = the room's retrospective, competing, often-wrong self-glosses, each
+  sourced to a thread+date. This is what we have for almost every term. It is oral history,
+  not fact.
+- **Etymology** = first appearance + drift over time, from the term's actual corpus history.
+  We have this for exactly ONE term ("I like blue", via the 182-deployment pull).
+  Building a chronological etymology for a term we haven't pulled the history for is
+  FABRICATING A SPINE. Testimony is the base entry; etymology is an enrichment added only
+  after the per-term history is pulled.
+
+### OPEN FORMAT PROBLEM (flagged, unresolved)
+Current daf render cites glosses as bare "R4" — no thread, no date, no what-R4-replied-to,
+no speaker-standing. That's not an etymology, it's decontextualized fragments (the same sin
+as the auto-glossary, prettier). Every gloss needs: thread (linkable), date, the post it
+replied to, and the speaker's standing (coiner / eyewitness / guesser / corrected). The
+relations between posts ARE the content; the format must carry them.
+
+---
+
+## 6. TWO REGISTRIES, NOT ONE
+
+The phrase-glossary and the character-registry are DIFFERENT objects with different
+fields and different detection, and must be built separately.
+
+- **Folk-vocabulary registry** (phrases/coinages/templates): term, form, meaning, origin,
+  register-range, deployments.
+- **Character/handle registry** (personas): first appearance, trajectory, claimed-vs-imputed,
+  biography, fate, and INTER-PERSONA EDGES (personas reference each other). Found in BODY
+  TEXT, not the author field.
+- **The registries LINK.** A coinage whose origin names a person edges to that person's
+  character entry (verificatia → Erna). A catchphrase can crystallize a whole thread-genre's
+  gesture (sizemeat verificatia = the surveillance thread's "demand for the leaked pic").
+
+---
+
+## 7. THE LIBRARIAN (downstream of all the above)
+
+The librarian is the room's self-glossing function made continuous and askable. It:
+- recognizes a "what does X mean" query (same interrogative-frame detection as §4),
+- returns the DAF, not a definition,
+- distinguishes NATIVE terms (return the daf) from GAY-GENERAL vocab (define + note the
+  room's use) from WORLD-GENERAL terms (define plainly) — because the asking-grammar is
+  identical across all three but they resolve differently.
+Its voice/method is the glossary threads: the training data AND the behavioral template.
+
+---
+
+## 8. WORKING DISCIPLINE (operational)
+
+- **Live data over memory.** Introspect schema before any query that names columns; never
+  guess table/column names. One query at a time; wait for results before the next.
+- **Never ask a diagnostic question without providing the SQL/bash to answer it.**
+- **Two-workflow model.** Decisions/briefs/reading here → CC executes. CC cannot see Google
+  Drive or /mnt/user-data/outputs/ — briefs must be fully self-contained. CC does RETRIEVAL
+  ONLY (no definitions/judgments written by CC).
+- **DL corpus is READ-ONLY** (kcyzvdrtjjshcckosjeb). Never cross-write to Pier prod.
+- **Present files to be seen.** Reading a file with a tool shows it to Claude, not to Joshua;
+  the file must be written to outputs and presented to appear on his screen.
+- **Format for how Joshua reads.** Plain, scannable, dictionary/prose over card-filters and
+  extracted-beat views (those consistently failed comprehension). Verbatim samples, not summaries.
+- **Findings → worksheet "Memory additions". Method → this document.**
+
+---
+
+*Last updated: this session (through the productive-template / field-position work).
+Companion documents: the findings ledger (DL_adjudication_worksheet.xlsx), the CC probe
+briefs (cc-brief-field-position-probes.md, cc-brief-glossary-fingerprint.md), the daf
+render (dl_daf.html, format provisional).*
