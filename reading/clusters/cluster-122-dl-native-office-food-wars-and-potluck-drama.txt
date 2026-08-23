@@ -1,0 +1,130 @@
+CLUSTER 122 — kind=dl-native — size=299 — sampled 20 posts
+LLM LABEL:       "office food wars and potluck drama"
+LLM DESCRIPTION: "This cluster dives into the hilarious and often savage dynamics of office food sharing, potlucks, and the characters that emerge in these culinary battlegrounds."
+TEST: does the label fit what the room is actually doing here?
+      Is the kind (dl-native vs subject) right — or is this mislabeled at the boundary?
+      For the 'subject' controls: genuinely about a subject, or dl-native register wearing a topic?
+==============================================================================
+
+
+[6 distinct threads in this sample]
+
+
+--- thread 3831484 · (no subject) ---
+
+[R101] Anonymous · 2006-09-19 21:41
+Face it, kiddies.  There are as many people who side with OP as there are who don't (and those who don't are quite likely guilty of the behavior he complains about).  There's a huge difference between making sure good food isn't wasted and taking more than your fair share, and if you don't understand the difference, you never will.
+
+[R165] Anonymous · 2006-09-20 19:56
+"Usually when we get "treats" it's nuts, cheeses, veggie/fruit trays and the like. Stuff the OTHER people in the building won't touch."
+OMG, I want to come work where you work, R155 ... this is the kind of food I WISH my coworkers would bring in.
+
+[R170] Anonymous · 2006-09-20 19:59
+I "get that", R163, because I happen to know which members of my department have to cook all the time and which ones have more egalitarian husbands who do their share of the cooking, and there is a 100% correlation.
+Perhaps though, it is just mere correlation, and there is a third variable involved. Say, "lack of greediness": women who aren't greedy tend to snag husbands who take turns cooking and these women, not being greedy, don't take all the free food they can get.
+
+[R171] Anonymous · 2006-09-20 20:06
+Well r158 I am glad that's how it is in your office but I know the pigs here well enough to know that they hoard food for their own fat selves or for their ride home.
+In our office, one woman's husband bought her a membership at Curves for Christmas and she actually changes into her workout clothes at the office at the end of the day and then goes down the street to TGIFridays and sits for an hour, stuffing her face with potato skins and cheese sticks before going home and making dinner for her family and claiming she had been at the gym.  Everyone at my company knows it just like we know that she takes enourmous amounts of food home that the reps bring in so she can eat it in the car on her ride home.  She's not taking food for her family, that's for sure, since her husband is clearly tired of her obese ass and wouldn't appreciate seeing her stuff her face full of some of the fattening crap she eats.
+
+[R178] Anonymous · 2006-09-20 21:44
+Warning to all
+STAY AWAY FROM POT LUCK ANYTHING UNLESS YOU KNOW THE PEOPLE BRINGING THE FOOD AND I MEAN REALLY KNOW.
+Heres why.  On several occasions I have noticed women coming out of the bathroom without washing their hands.  Now I'v gotten to the point where when I'm in a stall I will look to see who's shoes are next to me (if any) and if that person does not wash her hands I hunt down the shoes and remember when food is being served.
+Needless to say I stop eating office cooking.
+
+[R244] Anonymous · 2006-09-22 00:11
+"I  like "Office Sow" and "heifertities", but I love "hippoletta."
+Joan, the resident office sow made a mad dash for the breakroom as soon as word got around that donuts would be served. Jiggling close behind, the young hippoletta Carleen, Fran, and Wendy, tried to remain calm, but were anxious to find out if their favorite donut variety was still left. Upon their arrival in the breakroom and an enourmous spread of six dozen donuts, all of the heifertities shared a relieved laugh as they dug into the glazed, powdered, sugared, and cream-filled trough.
+"I know I shouldn't" proclaimed Joan, to which Wendy replied, "one's not gonna hurt." Fran declared, "I'll be good for the rest of the week," to which the others noodded in agreement while chewing. Carleen let out a small burp and proclaimed, "I'm starting my diet tomorrow." A chorus of "me toos" filled the breakroom. The new hippolette Janice appeared in the doorway and made her way to the donut spread, barely stopping to say hello. She took a huge bite out of a glazed donut, turned to the group and said, "Guess we'll all have to get on the treadmill."
+And the office sows did get on the treadmill, but not the one at the gym. Rather, they got on the free office food/this is my last time/i'll be good from now on/my diet starts tomorrow treadmill on which they would remain for the rest of their lives.
+The End."
+LOL. I'm crying.
+
+[R290] Anonymous · 2006-10-06 01:52
+Our group of 17 has the office scavenger as a member.  Anytime any food is served, you can bet Dana is going to have a big bag to carry home. In August, we decided to have a Thanksgiving themed dinner.  I was one of three to bring dessert.  The other two brought traditional desserts, I brought 6 half gallons of ice cream with the fixings to make a fountain dessert. After all the people had their fill and went back to work, Dana swooped in left with a copy paper box full of food.  Imagine my surprise, to find out Dana took ALL of the ice cream home without even asking me if it was OK.
+I complained to the powers that be, who have heard this story before.  I suggested they let me send an open letter to the entire organization stating my complaint, as long as I didn't name names.  They agreed.  My letter was compassionate, and there was no doubt who I was complaining about.  She hasn't spoken to me since.
+This happened almost 2 months ago.  Anytime food is served, Dana goes home empty handed.
+
+[R413] Anonymous · 2006-12-22 22:55
+The office sows are surely married to the the various men I've encountered in recent weeks traveling between DC and NYC on the Delta Shuttle. Who else but the husband of a sow would think that ties featuring santas, snowmen, elves, and Christmas trees (I've seen them all) is appropriate businesswear?
+
+[R483] Anonymous · 2007-02-21 01:52
+You really want to torment them?  Buy a 42-ounce bag of the Cadbury Mini Eggs and don't share it.
+
+[R515] Anonymous · 2007-02-23 22:36
+[italic] "Of course, when the two who were in the hospital returned to work...the office had another potluck. For some reason, though, no one would eat anything that was made in a slow cooker... "[/italic]
+LOL!! Thank you R512!!
+
+[R517] Anonymous · 2007-02-24 01:53
+Kristen and the potlucks (which I called "potlatches," but not to her face):
+These would usually come about when Kristen and her betafraus, Kellie and Zana, would get it into their heads that there hadn't been an office "celebration" in a while. Then - shazam - it would be announced that "we're having a potluck on Friday!"
+One of Kristen's betafraus would be assigned the job of going around to each desk and office, steno book and pen in hand, to hector each poor officemate as to what he or she would bring.
+I always brought the same thing - a chicken salad (to Kristen, it was "fancy" because it had two kinds of grapes) - and the one Latina in the office was always expected to bring "Mexican food." That left a wide variety of delicacies for the rest of the office to execute.
+Since Kristen was in charge, her loyal lieutenantfraus always brought the same things:
+- iceberg lettuce and gas-ripened tomatoes in a plastic mixing bowl ("green salad"), with a plastic squeeze bottle of Wish-Bone Italian and another of ranch (Kellie)
+- a cardboard circle from the bottom of a frozen pizza, covered in aluminum foil to make a "platter," and piled high with Wonder Bread and Roman Meal "finger sandwiches" (Zana)
+Once the menu had been assembled and brought to Kristen for approval, she would examine it with a practiced eye for who might not be spending enough money on their contribution. Like the mother of the bride totalling up the wedding gifts and comparing it against "what we spent on THEM," she would make sure that no one was shirking their financial obligation. "I'm not making meatballs if ___ is only going to bring a vegetable tray!" was Kristen's usual complaint. Menus would be adjusted. New orders would be given.
+(Kellie's inexpensive salad was exempted from the financial tally, because Kellie supplemented her meager offering with several two-liters of Diet Coke, the fluid that powered the cubefrauen the same way unleaded gas powers a flotilla of Volkswagen Vanagons.)
+The most important contribution, of course, was DESSERT. All else was appetizer, a mere prelude to "something sweet." Something sweet, of course, could not be fruit or angel-food; it had to be a "sinful" dessert, something along the lines of "cappuccino brownies" or "double-double chocolate cake." (If it wasn't chocolate, it wasn't deemed worth the calories; if it did have chocolate, no calorie count was too high.) Dessert wasn't the final act of the meal. It was the whole point.
+Once a suitable dessert had been procured and it was determined that everyone was spending enough money, Kristen would set the menu in stone by sending a batch email to the entire office. Or two, if she had an afterthought. Or three, if she decided that she needed a volunteer to buy paper plates or cups. (Kristen, of course, never did those things herself. Her "organizing" was her contribution.)
+Then came the weeklong discussion. Long after everyone else had mentally filed away the upcoming potluck, like it was a fire drill, Kristen made it clear that it was still the center of her world: "Do you think we'll have enough food? I think we'll have enough food. Oh, what am I saying, we always have enough food. We'll probably even have enough for..."
+A gleam would come into her eye. "Leftovers."
+And every day, as people came into the office (they had to pass Kristen's battery cage/desk on the way in the front door), they'd get a verbal reminder:
+"Don't forget! Friday is the office lunch!"
+"I know..."
+"Really? What are you bringing?"
+"Seven-layer dip and crackers."
+"You better REMEMBER!"
+(hurrying away) "I will, I will..."
+And it was only Wednesday. The big potluck was still two days away.
+Two whole days away....
+
+[R587] Anonymous · 2007-04-25 18:08
+Where I work, some of us are in the middle of a two-day HR seminar where they serve lunch. We have a lunch break from noon to 1 where sandwiches are served. Ten minutes after we break for lunch, one of my female co-workers starts running around saying, "There are sandwiches in the conference room!" even though it's obvious that there's a meeting in progress. She's in a complete tizzy over the sandwiches. I finally had to tell her, "We're not done eating yet!"
+
+[R619] Anonymous · 2007-06-27 23:19
+It's not even the 4th of July yet, but rest assured our resident Cubefrau Coordinator has been sending out multiple emails concerning the "Independence Day" celebration we are supposed to get ready for. Instead of the reports she is supposed to be preparing, she has everyone scrambling to bring in food that has the colors of the flag!
+
+[R642] Anonymous · 2007-08-04 14:21
+What do your fraus do during the summer slumps, when people are away on vacation and there are no major holidays?  Do the carbs disappear?  No donut sightings?  Do THEY go on vacation and return with food reports?  Details people.  I have no cubefraus where I work.
+
+[R717] Anonymous · 2008-03-08 03:27
+Someone was leaving a company I do some consulting for, and I was there this week working on a project when they surprised her with a going away party.
+It really wasn't much, but they served a carrot cake, a cheese cake, and a chocolate cheese cake.
+I ate a small piece of carrot cake, which was pretty good, and I socialized a bit with them.
+BTW, at least half of the three cakes went uneaten, as everyone kept saying, "Oh, no, I only want a tiny piece."
+And at the end of the party, they were trying to get people to take some of it home. I didn't, but I thought of this thread, as the people who work there are so clearly NOT sows at the trough.
+
+
+--- thread 9852468 · (no subject) ---
+
+[R206] Anonymous · 2011-02-03 (date only)
+R204, that birthday cake looks absolutely revolting!
+
+
+--- thread 15603273 · (no subject) ---
+
+[R36] Anonymous · 2015-07-22 (date only)
+Hors d'oeuvres
+(this channel can keep me entertained for a while)
+
+
+--- thread 31823801 · (no subject) ---
+
+[R32] Anonymous · no date
+Funny, 3 weeks ago I attended a board meeting at the company I worked at since 1996.
+I called it "attack of the pronoun peoples".  Needless to say, the board meeting was over in 30 minutes. They didn't even know the company bylaws& tried to make shit up because they didn't what to do in the meeting.
+I have to say it was fun, my boss, The Big G told the "pronoun people shareholders" that you need to learn how to handle & run a meeting, then voted to strip of their voting shares in a unanimous vote. Not one of the "pronouns men's were hot".
+
+
+--- thread 32033313 · (no subject) ---
+
+[R202] Anonymous · 2022-11-29 17:30
+This one fat cow frau gave me side-eye this morning because of my healthy breakfast. While she was inhaling a stack of pancakes smothered in syrup that would make a lumberjack blush, as well as bacon and hash browns, I ate an egg white omelet with spinach and an Ezekiel English muffin, along with a handful of fresh blueberries. These fraus simply cannot stand it when they see someone eating healthy and in good shape.
+
+
+--- thread 32493421 · (no subject) ---
+
+[R328] Anonymous · 2023-03-03 23:00
+Henry thought his last meal was a bit short on meat but chef's kiss anyway.

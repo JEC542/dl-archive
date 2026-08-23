@@ -1,0 +1,138 @@
+CLUSTER 9 — kind=subject — size=718 — sampled 20 posts
+LLM LABEL:       "Royal Family Drama Queens"
+LLM DESCRIPTION: "A snarky deep dive into the antics and dynamics of the British royal family, featuring a mix of gossip, speculation, and campy commentary."
+TEST: does the label fit what the room is actually doing here?
+      Is the kind (dl-native vs subject) right — or is this mislabeled at the boundary?
+      For the 'subject' controls: genuinely about a subject, or dl-native register wearing a topic?
+==============================================================================
+
+
+[15 distinct threads in this sample]
+
+
+--- thread 5702992 · (no subject) ---
+
+[R66] Anonymous · 2007-11-25 13:07
+Elizabeth Windsor and her whimsical family.
+
+
+--- thread 10142862 · (no subject) ---
+
+[R44] Glenn · 2011-02-08 (date only)
+"She portrayed her in such an impervious manner that she was as imposing as the stones of Brideshead themselves."
+Mary!
+ayb, are you looking forward to the Lifetime TV movie about William and Kate?  Are you all excited about getting a new Sloan Ranger to drool over (hopefully this one doesn't throw herself--or her mother--down stairs)?  It's an exciting time to be British.
+
+
+--- thread 17258489 · (no subject) ---
+
+[R273] Anonymous · 2016-08-17 (date only)
+R727 Yep, he's now prepping flowers or some shit. The wedding's tomorrow. I wonder if Bolger and Bixby are invited.
+
+
+--- thread 19222925 · (no subject) ---
+
+[R583] Anonymous · 2017-10-01 17:45
+R582 - he would rather seat her FAR FAR away or HIDE away in a dark, private box when the real important people are around. Royal protocol is a bitch.
+
+
+--- thread 19967026 · (no subject) ---
+
+[R307] Anonymous · no date
+[quote]The Queen cannot be seen with snot pouring out of her nose or the stray booger clinging to her royal nostrils.
+Why ever not?
+
+
+--- thread 21581343 · (no subject) ---
+
+[R27] Anonymous · 2018-07-08 00:36
+[quote] while MM came to it having been fully versed on her in-laws via books and media.
+I don't disagree with your comment, R26, but if that is true, I am really baffled by how ignorant she has shown herself to be about how the RF seems to operate and how the press that covers the RF operates.  And how they would react to her PR, her clothes, (beginning with the $75.000 dress for the engagement photo), her faux pas with regards to protocol, etc.  Not to mention what I suspect has been her ignorance about Harry's true financial situation.
+I more and more think while she may have cunningly moved to land Harry, she is just not very smart.  She's not acting smart, in any case.
+
+
+--- thread 21992024 · (no subject) ---
+
+[R439] Anonymous · 2018-09-08 19:17
+Kate really looks remarkable for having just had an 8+ lb baby, the 3rd in less than 5 years.
+Her role really seems to suit her, she seems quite natural in her interactions.
+I think it is harder for MM, she wants to be the focus, she has a harder time shifting the focus to the other person.
+She dominates Harry but in a clinging vine sort of way. Not sure he loves that?
+
+[R489] Anonymous · 2018-09-09 02:42
+I wonder what the entailment on Blenheim is? Or isn't there one?
+The new Mrs Spencer-Churchill doesn't look like his Mum (his Mum was there and if you look at the photo you'll see that at most she looks like his slightly older sister), and the five year difference will soften in visibility as he moves into his thirties.
+She is very tiny, and while I like the veil and tiara, she does rather look merengue-ish. I suppose if she'd worn a delicate filmy cobwebby sheath, aiming for the country nymph style, it wouldn't have been grand enough for the title. But that's what I would have advised her, she's certainly delicate boned enough.
+So far, Kate's wedding dress still stands alone for this generation. Of course, we have Yuge's to look forward to in  . . . what! Is it only five weeks away?
+If Yuge thinks MeAgain has been leaking the anti-Yuge wedding stories, I wonder if there will be fallout at the wedding.
+
+
+--- thread 22029531 · (no subject) ---
+
+[R46] Anonymous · 2018-09-09 21:41
+R14  There is so much bullshit on these threads like saying Doria showed up for the wedding, left and didn't see MM again. She arrived days before the wedding. Doria has spent a good part of the summer visiting w/ MM and Harry at the Cotswold rental house.
+Why have all these angry women come over from other sites like Celebitchy to trash MM?  Blackmail Harry into marrying her? What a ridiculous notion.
+
+
+--- thread 22467647 · (no subject) ---
+
+[R372] Anonymous · 2018-11-12 22:05
+Haha, r368. That she is looking over to confirm her placement makes me wonder if she had contact with rest of the royals beforehand. I just envision some aide hustling her and the German first lady out onto their separate balcony without letting Meghan get a word in edgewise. "But where are the rest of-", as the door slams shut behind her.
+
+[R400] Anonymous · 2018-11-12 23:59
+Excuse me, but who were the 2 people on the left side balcony on Remembrance Day?
+We saw Camilla, the Queen and Kate in the middle.
+Sparkle and the German First Lady on the right.
+But a wider shot showed 2 people on the left balcony.  One was a man (in uniform, I think).
+
+[R520] Anonymous · 2018-11-13 18:42
+Time will tell, R515.
+But I do not recall Diana “playing” the media manipulation game so early in her relationship with Charles—that came later, of course, but only after she had established herself as a Royal who took the job seriously.
+And for all her faults, Diana demonstrated respect for the monarchy. By all accounts, she helped instill that sense of duty in William.
+Sparkplug, on the other hand, has wasted no time whatsoever demonstrating her contempt for the family, the staff, and the job. She has indeed “hit the ground running” on that account.
+
+[R579] Anonymous · 2018-11-14 01:47
+Meghan has brass ballls, there is absolutely no evidence she's "not foolish enough" to throw tantrums before the wedding.She knew perfectly well Harry wasn't going to call it off.
+There was a "drop" on the closed FB book today saying Meghan and Harry had both been reprimanded and informed that there will be very few appearances/engagements going forward, that Meghan cried and said she did her best being pregnant etc., but it didn't fly, that she then blamed "Melissa" whoever that is (the pseudo-nymed assistant who quit), that Harry begged Melissa not to quit but she was outta there), that there were lots of "bullshit" and blame from Smeg, that she refers to herself as "Rapunzel" said that the seating at the remembrance was a "slap in the face" and tried to get Harry to change seats (I think it worked - didn't he get stuck partially behind the curtain while she was in plain view albeit in Siberia)? That she is upset because Cosmopolitan magazine ran with the tiara story and it had previously been in her back pocket, that People tried to spill the subsequent reprimand by claiming a close palace insider (uh huh) said nobody had told Meghan where to sit during the remembrance and everything was her choice, which of course makes no sense. TBC.
+
+
+--- thread 27973556 · (no subject) ---
+
+[R153] Anonymous · 2021-02-17 (date only)
+Fergie's pact with the devil seems to be bearing fruit: a grandson and her nemesis may be on his way out all in the same week.
+
+
+--- thread 28864181 · (no subject) ---
+
+[R330] Anonymous · 2021-07-11 03:13
+I've always had the feeling that the Queen will outlive Charles.  She could quite easily live to 102 or 103, and Charles, while the son of two long-lived parents, doesn't look as healthy as either of them.
+
+
+--- thread 29345829 · (no subject) ---
+
+[R91] Anonymous · 2021-09-14 13:04
+Um, where have you been, R90? AOC and Meghan are DL's Queens. HRC has been dethroned for at least 3 years now.
+
+[R107] Anonymous · 2021-09-14 13:38
+it may not have been expensive like the rest of them but it was designed for her by Brooklyn-based designer brand Brother Vellies. If she was going to go it should have been low key but no, it had to say, Look at ME, Look at ME. what was on her gown meant nothing and isn't going to do anything. someone posted with a picture and said she was competing against someone who wore a gown , can't remember what year, I think it was 3 years ago that, that had Build The Bridge written on the back of her dress
+
+
+--- thread 31566890 · (no subject) ---
+
+[R587] Anonymous · 2022-09-17 00:14
+"They [the Harkles] had guaranteed lifetime careers with phenomenal retirement package."
+But they could never, ever, be top dogs or the center of attention in the royal family, they had guaranteed jobs with fantastic pay and a certain degree of fame, but jobs where they could never be promoted, only demoted, and where they'd never, EVER in a billion years of doing their best, gain a fraction of the love and respect being shown to Queen Elizabeth right now.
+I could see myself accepting the deal with way Princess Anne did, but I can see how others would hate it. The Harkles had every right to leave if that's what they wanted, because neither is a good fit for royal life and they'd never be happy if they stayed, they just don't have the right to take all the perks with them as they leave.
+
+
+--- thread 32055885 · (no subject) ---
+
+[R45] Anonymous · 2022-11-29 22:54
+Can Camilla order the execution of Will and Kate?
+That would solve all of her problems.
+
+
+--- thread 32975521 · (no subject) ---
+
+[R69] Anonymous · 2023-06-02 17:09
+What kind of shit, though, R68? It can't be royal.
