@@ -1,0 +1,81 @@
+INDEX — dl-native clusters (51)
+
+One file per cluster in this directory. Each holds 20 sampled posts,
+grouped by thread and ordered by reply position so co-thread posts read
+together. The MACHINE LABEL in each file is provenance, not a finding —
+it may be right or wrong, and judging it is the point.
+
+Tick a cluster when its INTERPRETATION field has been written.
+
+CONCENTRATED (<= 8 threads) — marked [!]. The 20 posts come from
+few conversations, so the sample may show one room rather than a pattern.
+These are the candidates for a deeper pull.
+
+          id    size  posts   thr  label
+--------------------------------------------------------------------------------------------
+[ ]      159     759     20    19  Oscar snubs and diva critiques
+[ ]      103     596     20    17  Celebrity Plastic Surgery Roast
+[ ]      130     430     20    20  campy commentary and snarky banter
+[ ] [!]  122     299     20     6  office food wars and potluck drama
+[ ]      117     228     20    18  Thread Resurrection and Nostalgia
+[ ]        6     204     20    11  Ryan and Simon's Campy Drama
+[ ] [!]  150     183     20     8  rock star gaydar and rumors
+[ ]      127     182     20    18  Troll Wars and Block Lists
+[ ]      146     179     20    19  jockstrap obsession
+[ ]       60     172     20    16  Top vs Bottom Debates
+[ ]      142     155     20    20  Hottie Worship and Thirsty Praise
+[ ]      105     146     20    17  Housewives and Reality Trash Talk
+[ ]      131     138     20    19  thank yous and acknowledgments
+[ ]       67     135     20    19  Insufferable Celebrity Meltdowns
+[ ]      145     133     20    20  cock size speculation
+[ ]      141     128     20    20  Celebrity Aging Roast
+[ ]       72     127     20    17  Rachel Maddow and Media Meltdown
+[ ]      164     115     20    17  film snobbery and camp critiques
+[ ] [!]    7     115     20     8  Hot Guys in Commercials
+[ ]      116     105     20    17  Legendary DL Threads
+[ ]       16      97     20    14  Timothée vs Armie Showdown
+[ ]       21      91     20     9  Joe and Bash shipping wars
+[ ]       29      88     20     9  Jensen vs Jared fan wars
+[ ]       88      84     20    15  Brits vs Yanks smackdowns
+[ ]       62      83     20    19  Gossip Queens and Twitter Trash
+[ ]      107      82     20    18  Smell the Stink
+[ ]      121      81     20    11  culinary confessions and kitchen disasters
+[ ]       56      81     20    18  Datalounge culture and community vibes
+[ ]      144      80     20    20  Dane Cook's Fisting Fantasy
+[ ]      114      74     20    15  Celebrity Gay Rumors and Obsessions
+[ ] [!]    2      71     20     6  Tennis Trash Talk and Player Teams
+[ ]      151      70     20    17  Lucy Ball Bashing Bonanza
+[ ]      106      69     20    16  Link Troubles and Browser Drama
+[ ] [!]  109      65     20     6  Buffy cast drama and Joss Whedon tea
+[ ] [!]   27      63     20     6  Kidney Stone Pain Olympics
+[ ]       81      61     20    19  whore talk and escort banter
+[ ]      125      58     20    19  Autocorrect Follies and Tech Woes
+[ ]      124      57     20    20  Oops, Wrong Thread Moments
+[ ]       48      52     20    17  Soap Star Gossip and Blind Items
+[ ] [!]   12      51     20     6  Benzos and Booze Banter
+[ ]       30      51     20    16  substance-fueled chaos
+[ ]       34      48     20    20  Pics Please! Thirsty Threads
+[ ] [!]   86      47     20     4  Flynn and Power fantasies
+[ ]      115      44     20    15  DL's Laugh Riot Classics
+[ ]       36      43     20    13  Plus-Size Fashion Follies
+[ ] [!]   18      43     20     3  Babs vs Nancita smackdowns
+[ ]      143      42     20     9  Streisand's Campy Career Critiques
+[ ] [!]   32      41     20     5  Celebrity Stink Chronicles
+[ ]       26      41     20    16  Doctors and Medical Shenanigans
+[ ]       42      41     20    10  Jon Hamm obsession and speculation
+[ ]      128      41     20    19  Idiot Wars
+
+--------------------------------------------------------------------------------------------
+51 clusters · 1020 posts · 736 thread-instances
+concentrated (<= 8 threads): 10 — 18, 86, 32, 122, 2, 109, 27, 12, 150, 7
+
+DEPTH IS NOT AVAILABLE BEYOND THESE 20 POSTS, as things stand.
+dl_sample_clusters holds only cluster_id, label, description, kind, size,
+sample_record_ids — no centroid. dl_sample_embeddings holds record_id,
+thread_id, create_timestamp, year, clean_body, embedding — no cluster_id.
+scripts/phase2_cluster.py persists sample_record_ids and nothing else, so
+the per-row cluster assignment was computed in memory and never written
+back. A deeper pull would have to RECONSTRUCT membership — recompute a
+centroid from the 20 samples and take nearest neighbours across the 50,000
+embedded rows — which approximates the original clustering rather than
+recovering it.
