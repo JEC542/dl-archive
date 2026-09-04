@@ -87,6 +87,7 @@ def main():
         print(f'  WARNING: expected 51, got {len(clusters)}', file=sys.stderr)
 
     rows = []
+    bodies = {}
     total_missing = 0
     for c in clusters:
         ids = c['sample_record_ids'] or []
@@ -139,8 +140,10 @@ def main():
                 out.append('')
             out.append('')
 
+        text = '\n'.join(out).rstrip() + '\n'
+        bodies[cid] = text
         with open(os.path.join(OUTDIR, fn), 'w', encoding='utf-8') as fh:
-            fh.write('\n'.join(out).rstrip() + '\n')
+            fh.write(text)
 
         rows.append(dict(cid=cid, label=label, size=size, n=len(posts),
                          threads=tspread, fn=fn, missing=len(missing)))
@@ -194,7 +197,47 @@ def main():
     with open(os.path.join(OUTDIR, 'INDEX-native.txt'), 'w', encoding='utf-8') as fh:
         fh.write('\n'.join(idx) + '\n')
 
-    print(f'\nwrote {len(rows)} cluster files + INDEX-native.txt to '
+    # One combined file: the same content, for loading into a Project's
+    # knowledge or reading straight through on a phone.
+    ordered = sorted(rows, key=lambda r: -r['size'])
+    comb = [
+        'ALL DL-NATIVE CLUSTERS — one file',
+        '',
+        f'{len(ordered)} clusters, largest first · '
+        f'{sum(r["n"] for r in ordered)} posts · '
+        f'{sum(r["threads"] for r in ordered)} thread-instances',
+        '',
+        'Identical content to the individual native-<id>-<slug>.txt files in this',
+        'directory; this is the whole set in one place. Every INTERPRETATION field',
+        'is blank and is the reader\'s to fill.',
+        '',
+        'To jump to a cluster, search for the marker: ==== CLUSTER <id> ====',
+        '',
+        '=' * 78,
+        'CONTENTS',
+        '=' * 78,
+        '',
+        f'{"":<7}{"id":>5}  {"size":>6}  {"posts":>5}  {"thr":>4}  label',
+        '-' * 92,
+    ]
+    for r in ordered:
+        mark = '[!]' if r['threads'] <= THIN_THREAD_CUTOFF else '   '
+        comb.append(f'[ ] {mark}{r["cid"]:>5}  {r["size"]:>6}  '
+                    f'{r["n"]:>5}  {r["threads"]:>4}  {r["label"]}')
+    comb += ['',
+             f'[!] = concentrated: 20 posts drawn from <= {THIN_THREAD_CUTOFF} threads, so the',
+             '      sample may show one conversation rather than a pattern.',
+             '']
+    for r in ordered:
+        comb += ['', '=' * 78, f'==== CLUSTER {r["cid"]} ====', '=' * 78, '',
+                 bodies[r['cid']].rstrip(), '']
+    with open(os.path.join(OUTDIR, 'ALL-native-clusters.txt'), 'w',
+              encoding='utf-8') as fh:
+        fh.write('\n'.join(comb).rstrip() + '\n')
+
+    allp = os.path.join(OUTDIR, 'ALL-native-clusters.txt')
+    print(f'\nwrote {len(rows)} cluster files + INDEX-native.txt + '
+          f'ALL-native-clusters.txt ({os.path.getsize(allp):,} bytes) to '
           f'{os.path.relpath(OUTDIR, REPO)}/')
     print(f'concentrated (<= {THIN_THREAD_CUTOFF} threads): {len(thin)}')
     for r in sorted(thin, key=lambda r: r['threads']):
