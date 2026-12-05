@@ -18,3 +18,4 @@ output/spike_pass4b_scratch.db-wal
 ~$*.docx
 .venv/
 cache/
+supabase/.temp/
