@@ -75,3 +75,10 @@ subjects. "Disastrous Thanksgivings" is the top of `editor-candidates-b-thanksgi
 | `editor-candidates-d-cruise-ship.json` | Cruises (all cruise-related; Joshua, 5 Dec) | DL-native absurdist | 34 | 7 |
 | `editor-candidates-a-i-like-blue.json` | "I like blue" | lexicon | 0 | 0 |
 | `terms-glossary-hits.json` / `terms-proposed.json` | slang, both ways | lexicon | 192 / 130 terms | — |
+
+## Slang pass: with PM (Joshua, 5 Dec)
+
+"Give that slang pass to PM and I'll do it with him." Joshua and PM will go yes or no through the 130 proposed terms in
+`output/terms-proposed.json` together. They will also trace where `data/dl_glossary_seed.tsv` came from, because 63
+of its rows look cut off at apostrophes ("don", "let"). Nothing goes into `dl_terms` without Joshua's yes. The note for
+PM is in the Pier repo: `docs/briefs/BUILD-REPORT-2026-12-05-1.md`, Part 1, item 9.
