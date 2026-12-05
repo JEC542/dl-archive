@@ -3,29 +3,18 @@
  "bucket": "Seasonal (occasion:winter)",
  "candidates": [
   {
-   "thread_id": 5702379,
-   "title": "Annual Kwanzaa Cak thread",
-   "date": "2007-11",
-   "posts": 39,
-   "why": "Annual Kwanzaa Cak thread (2007): 'Break out the corn nuts!', a yearly DL ritual",
-   "flags": [
-    "adjacent",
-    "content_review"
-   ]
-  },
-  {
    "thread_id": 9950485,
    "title": "The Making of the Infamous Kwanzaa Cake",
    "date": "2010-12",
    "posts": 59,
-   "why": "The Making of the Infamous Kwanzaa Cake (2010): a mock confession from the recipe's 'author'",
+   "why": "The Making of the Infamous Kwanzaa Cake (2010): the OP confesses to 'the Chanukah cake, too'; its replies post it",
    "flags": [
     "adjacent",
     "label_review"
    ]
   }
  ],
- "notes": "The captured corpus has no Hanukkah thread. A search for Hanukkah, Chanukah, latkes, menorah, dreidel and 'Jewish Christmas' finds one mention inside an Azealia Banks thread and nothing else. The Jewish-identity cluster (#23) is about identity and stereotypes, not the holiday, and is not offered. What the winter has instead is the Kwanzaa Cake legend (Sandra Lee's 'semi-homemade Kwanzaa cake'), offered below as adjacent. Joshua decides if it belongs in the set at all: the 2007 thread's replies argue about whether the cake is racist.",
+ "notes": "No Hanukkah thread in the captured corpus (Joshua, 5 Dec: 'if there's no Hanukkah, there's no Hanukkah'). Checked two ways. (1) Every spelling and marker across titles, OPs and earliest replies: Hanukkah, Hanukah, Hannukah, Hanuka, Chanukah, Chanukkah, Channukah, Chrismukkah, Thanksgivukkah, menorah, dreidel, latke, sufganiyot, gelt, Maccabee, Kislev, Festival of Lights: about 30 hits, all passing jokes inside threads about something else ('gayer than a glitter dreidel'). (2) Every thread STARTED inside each year's Hanukkah, 1998 to 2026, dates computed from the Hebrew calendar (scripts/editor/hanukkah_dates.py; checked against 2013's Thanksgivukkah, 2016 and 2024's 25 Dec, 2026's 4 Dec): none is about Hanukkah. The one thread with Hanukkah in its subject is listed as adjacent: the 'Kwanzaa Cake' confession, whose OP also owns up to Sandra Lee's Chanukah cake. The Kwanzaa Cak thread moved to the Kwanzaa entry.",
  "method": {
   "keyword": "hanukk?ah|chanukk?ah|latke|menorah|dreidel|jewish christmas|chinese food on christmas",
   "semantic": [

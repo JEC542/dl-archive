@@ -61,9 +61,25 @@
    "flags": [
     "content_review"
    ]
+  },
+  {
+   "thread_id": 34924428,
+   "title": "Movies to get through the holiday season",
+   "date": "2024-10",
+   "posts": 29,
+   "why": "Movies to get through the holiday season (2024): 'not Hallmark... I may be spending it alone'",
+   "flags": []
+  },
+  {
+   "thread_id": 33806986,
+   "title": "I'm bored and pathetic on this Xmas evening so here are some old love quotes from Johnny Depp and Winona Ryder",
+   "date": "2023-12",
+   "posts": 26,
+   "why": "I'm bored and pathetic on this Xmas evening, so here are some old love songs (2023)",
+   "flags": []
   }
  ],
- "notes": "Handled with care, as asked. Each pick is a thread where the room was mostly kind; two carry content_review because the replies include a 'just end it all' joke or open grief. Not offered: generic loneliness threads with no holiday in them, and 'Christmas is a tragic time of year for me' (§9: abuse).",
+ "notes": "Joshua, 5 Dec: all the Christmas material; two more lonely threads were added (33806986, 34924428). Handled with care, as asked. Each pick is a thread where the room was mostly kind; two carry content_review because the replies include a 'just end it all' joke or open grief. Not offered: generic loneliness threads with no holiday in them, and 'Christmas is a tragic time of year for me' (§9: abuse).",
  "method": {
   "keyword": "alone|lonely|single|estranged|by myself|no family|grief|first christmas without",
   "semantic": [

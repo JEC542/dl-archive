@@ -1,5 +1,5 @@
 {
- "queue_entry": "The cruise-ship thread",
+ "queue_entry": "Cruises (all cruise-related; Joshua, 5 Dec)",
  "bucket": "DL-native absurdist",
  "candidates": [
   {
@@ -27,14 +27,28 @@
    "flags": []
   },
   {
-   "thread_id": 36590612,
-   "title": "Patti Lupone reports:  Gay cruise denied access to Turkish ports",
-   "date": "2026-07",
-   "posts": 166,
-   "why": "Patti LuPone reports: gay cruise denied access to Turkish ports (2026, 166)",
-   "flags": [
-    "label_review"
-   ]
+   "thread_id": 26952678,
+   "title": "What are gay cruises like?",
+   "date": "2020-09",
+   "posts": 83,
+   "why": "What are gay cruises like? (2020): 'is your experience entirely dependent on your looks?'",
+   "flags": []
+  },
+  {
+   "thread_id": 35702311,
+   "title": "Atlantis gay cruise",
+   "date": "2025-07",
+   "posts": 93,
+   "why": "Atlantis gay cruise (2025, 93): 'Did you take part in the constant public gang bangs on deck?'",
+   "flags": []
+  },
+  {
+   "thread_id": 15600974,
+   "title": "Vacation Cruises",
+   "date": "2015-07",
+   "posts": 18,
+   "why": "Vacation Cruises (2015): 'are they non-stop sex like The Love Boat hinted at?'",
+   "flags": []
   },
   {
    "thread_id": 29214203,
@@ -55,6 +69,104 @@
    "flags": []
   },
   {
+   "thread_id": 34060025,
+   "title": "Cruises - Classier or Trashier?",
+   "date": "2024-02",
+   "posts": 60,
+   "why": "Cruises: Classier or Trashier? (2024): continuing Voice of the Night's discussion",
+   "flags": []
+  },
+  {
+   "thread_id": 34817100,
+   "title": "Cruises - Classier or Trashier? Part III",
+   "date": "2024-09",
+   "posts": 126,
+   "why": "Cruises: Classier or Trashier? Part III (2024, 126)",
+   "flags": []
+  },
+  {
+   "thread_id": 36102863,
+   "title": "Cruises - Classier or Trashier. Part IV",
+   "date": "2025-12",
+   "posts": 212,
+   "why": "Cruises: Classier or Trashier, Part IV (2025, 212)",
+   "flags": []
+  },
+  {
+   "thread_id": 35791348,
+   "title": "Why the FUCK does anyone cruise on any cruise line besides Virgin Voyages?",
+   "date": "2025-08",
+   "posts": 46,
+   "why": "Why the FUCK does anyone cruise on any line besides Virgin Voyages? (2025)",
+   "flags": []
+  },
+  {
+   "thread_id": 33953276,
+   "title": "Is Royal Caribbean’s Icon of the Seas the ugliest tourist attraction ever created?",
+   "date": "2024-02",
+   "posts": 125,
+   "why": "Is Royal Caribbean's Icon of the Seas the ugliest tourist attraction ever? (2024, 125): 'Circus Circus times 1000'",
+   "flags": []
+  },
+  {
+   "thread_id": 35933129,
+   "title": "I Think I Want to Take an \"Icon of the Seas\" Cruise",
+   "date": "2025-10",
+   "posts": 28,
+   "why": "I think I want to take an 'Icon of the Seas' cruise (2025): one underwhelming cruise so far",
+   "flags": []
+  },
+  {
+   "thread_id": 35933913,
+   "title": "Anybody ever been on a luxurious cruise?",
+   "date": "2025-10",
+   "posts": 55,
+   "why": "Anybody ever been on a luxurious cruise? (2025): versus Carnival or Disney",
+   "flags": []
+  },
+  {
+   "thread_id": 35698690,
+   "title": "New rules on Carnival Cruises stir controversey",
+   "date": "2025-07",
+   "posts": 455,
+   "why": "New rules on Carnival Cruises stir controversy (2025, 455): curfews and a marijuana ban, argued as aimed at Black passengers",
+   "flags": [
+    "politics_mixed"
+   ]
+  },
+  {
+   "thread_id": 33179939,
+   "title": "Carnival Won’t Let Me Cancel My Trip!",
+   "date": "2023-07",
+   "posts": 56,
+   "why": "Carnival won't let me cancel my trip! (2023): after yet another cruise of brawling passengers",
+   "flags": []
+  },
+  {
+   "thread_id": 36584700,
+   "title": "Forced Cruise Ship Drinks Package",
+   "date": "2026-07",
+   "posts": 29,
+   "why": "Forced cruise-ship drinks package (2026): sharing a cabin with a friend on Norwegian",
+   "flags": []
+  },
+  {
+   "thread_id": 32641478,
+   "title": "Cruise to Alaska",
+   "date": "2023-03",
+   "posts": 34,
+   "why": "Cruise to Alaska (2023): researching rates",
+   "flags": []
+  },
+  {
+   "thread_id": 34193810,
+   "title": "Cruise Ship Passengers Stranded in Gambia",
+   "date": "2024-04",
+   "posts": 41,
+   "why": "Cruise ship passengers stranded in Gambia (2024): back past reboarding time, watching the ship sail",
+   "flags": []
+  },
+  {
    "thread_id": 15720231,
    "title": "I'm Going On a Cruise RIGHT INTO HURRICANE DANNY Next Week!",
    "date": "2015-08",
@@ -63,11 +175,105 @@
    "flags": []
   },
   {
+   "thread_id": 36590612,
+   "title": "Patti Lupone reports:  Gay cruise denied access to Turkish ports",
+   "date": "2026-07",
+   "posts": 166,
+   "why": "Patti LuPone reports: gay cruise denied access to Turkish ports (2026, 166)",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 36658429,
+   "title": "Transatlantic Travel by ship",
+   "date": "2026-07",
+   "posts": 36,
+   "why": "Transatlantic travel by ship (2026): New York to Southampton on the Queen Mary",
+   "flags": []
+  },
+  {
+   "thread_id": 34440996,
+   "title": "SS United States Must VACATE",
+   "date": "2024-06",
+   "posts": 64,
+   "why": "SS United States must vacate (2024): the record-holding liner loses its Philadelphia berth",
+   "flags": []
+  },
+  {
+   "thread_id": 30252696,
+   "title": "The Gay Lusitania Thread",
+   "date": "2022-02",
+   "posts": 18,
+   "why": "The Gay Lusitania Thread (2022): the gays aboard, and Charles Frohman quoting Peter Pan as it sank",
+   "flags": []
+  },
+  {
+   "thread_id": 34848329,
+   "title": "The Love Boat",
+   "date": "2024-10",
+   "posts": 146,
+   "why": "The Love Boat (2024, 146): 'such a stupid show. Why was it so successful?'",
+   "flags": []
+  },
+  {
+   "thread_id": 29685209,
+   "title": "Clips of every single guest star intro from the Love Boat",
+   "date": "2021-11",
+   "posts": 420,
+   "why": "Clips of every single guest star intro from the Love Boat (2021, 420): 'What DLer did this?'",
+   "flags": []
+  },
+  {
+   "thread_id": 31694301,
+   "title": "‘The Love Boat’ premiered 45 years ago today, September 24, 1977",
+   "date": "2022-09",
+   "posts": 99,
+   "why": "'The Love Boat' premiered 45 years ago today (2022)",
+   "flags": []
+  },
+  {
+   "thread_id": 20212709,
+   "title": "The Love Boat Cast REUNION!",
+   "date": "2017-12",
+   "posts": 30,
+   "why": "The Love Boat cast REUNION! (2017): the full cast in uniform",
+   "flags": []
+  },
+  {
+   "thread_id": 34186836,
+   "title": "Joyce DeWitt on THE LOVE BOAT on MeTV now!",
+   "date": "2024-03",
+   "posts": 19,
+   "why": "Joyce DeWitt on The Love Boat on MeTV now! (2024)",
+   "flags": []
+  },
+  {
+   "thread_id": 36600312,
+   "title": "Superyacht stories",
+   "date": "2026-07",
+   "posts": 42,
+   "why": "Superyacht stories (2026): 'Anyone have any dirt?'",
+   "flags": [
+    "adjacent"
+   ]
+  },
+  {
    "thread_id": 20059783,
    "title": "THANKSGIVING CRUISE UPDATE",
    "date": "2017-11",
    "posts": 93,
    "why": "THANKSGIVING CRUISE UPDATE (2017): an all-caps persona post",
+   "flags": [
+    "content_review"
+   ]
+  },
+  {
+   "thread_id": 29787148,
+   "title": "ALMOST TIME TO SAIL AGAIN,FRIENDS --2021",
+   "date": "2021-11",
+   "posts": 17,
+   "why": "ALMOST TIME TO SAIL AGAIN, FRIENDS, 2021: the same caps persona, back for another cruise",
    "flags": [
     "content_review"
    ]
@@ -83,13 +289,17 @@
    ]
   }
  ],
- "notes": "Joshua named 'the cruise-ship thread' but not which one, so these are the candidates, most likely first. (1) The man who has been on 11, then 12, then 14 gay cruises without sex: three threads, 2024 to 2026, a recurring DL saga. (2) 'Patti LuPone reports: Gay cruise denied access to Turkish ports' (2026). (3) The 'Cruises: Classier or Trashier' series (2021 to 2025, four parts). (4) Two older persona threads, a THANKSGIVING CRUISE UPDATE in caps and a Christmas cruise rant; both are comic but turn on non-consensual sex, so content_review. Not offered: the Atlantis 'Omicron of the Seas' thread (600 replies, COVID, §9) and the cruise news (a Norway evacuation, deaths, a missing teen).",
+ "notes": "Joshua, 5 Dec: 'just pull cruises and cruise-related content'. Every cruise thread with 15+ posts that passes §9, ranked: the gay-cruise saga first (11, then 12, then 14 cruises without sex, 2024 to 2026), then gay cruises generally, the 'Cruises: Classier or Trashier' series (five parts), cruise lines and ships, cruise mishaps, ocean liners, and The Love Boat. Left out under §9: the Atlantis 'Omicron of the Seas' threads (COVID), the mask-cruise thread (COVID), and the cruise news (an evacuation off Norway, deaths aboard, a toddler's death, a missing teen, 'murder at sea'). The two caps persona posts turn on non-consensual sex: content_review.",
  "method": {
-  "keyword": "cruise ship|cruise line|\\bon a cruise\\b|gay cruise|atlantis|carnival cruise|royal caribbean|norovirus",
+  "keyword": "(?<!tom )(?<!tom )\\bcruises\\b|\\bon a cruise\\b|\\bcruise (ship|line|vacation|director|port|terminal)s?|\\bwent on a cruise|\\b(christmas|thanksgiving|gay|all-gay|disney|alaska|caribbean|mediterranean|river|world) cruise|cruise ship|cruise line|gay cruise|atlantis (events|cruise)|\\brsvp (cruise|vacations)|carnival (cruise|ship)|royal caribbean|norwegian cruise|princess cruise|celebrity cruise|disney cruise|virgin voyages|cunard|queen mary 2|\\bqm2\\b|\\bshore excursion|\\bcabin steward|\\bbuffet on the ship|norovirus|love boat|\\bat sea\\b",
   "semantic": [
    "horror story from a cruise ship",
    "gay cruise experience",
-   "stuck on a cruise ship"
+   "stuck on a cruise ship",
+   "are cruises classy or trashy",
+   "the Love Boat TV show",
+   "Atlantis or RSVP all-gay cruise",
+   "my vacation on a cruise ship, the buffet and the cabin"
   ],
   "clusters": [],
   "series": null,

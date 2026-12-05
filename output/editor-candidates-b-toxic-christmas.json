@@ -89,9 +89,51 @@
    "posts": 159,
    "why": "Annie Lennox ruined Christmas (2010, 159): her Christmas album 'is dire'",
    "flags": []
+  },
+  {
+   "thread_id": 33674661,
+   "title": "Let's be a WASP family welcoming their gay son's ethnic lover for the very first time",
+   "date": "2023-11",
+   "posts": 106,
+   "why": "Let's be a WASP family welcoming their gay son's ethnic lover for the holidays (2023, 106): 'adding a bay leaf to the soup'",
+   "flags": []
+  },
+  {
+   "thread_id": 35125915,
+   "title": "King Charles Slammed for Brutal Christmas Rejection of Prince Harry",
+   "date": "2024-12",
+   "posts": 183,
+   "why": "King Charles slammed for his Christmas snub of Prince Harry (2024, 183): the royal family Christmas, year two",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 18111248,
+   "title": "I'm pissed off",
+   "date": "2016-12",
+   "posts": 90,
+   "why": "I'm pissed off (2016): 50 good Christmas cards mailed to family, about 10 back",
+   "flags": []
+  },
+  {
+   "thread_id": 35963125,
+   "title": "How To Politely Decline Gift Card",
+   "date": "2025-10",
+   "posts": 21,
+   "why": "How to politely decline a gift card (2025): the ex-colleague's $50 Barnes & Noble card, ten years running",
+   "flags": []
+  },
+  {
+   "thread_id": 33679391,
+   "title": "Has the Christmas shit always started this early?",
+   "date": "2023-11",
+   "posts": 27,
+   "why": "Has the Christmas shit always started this early? (2023): decorations up November 1st",
+   "flags": []
   }
  ],
- "notes": "Cluster #52 is a post-level cluster: its sampled posts belong to threads that are mostly not about Christmas, so it didn't anchor anything at thread level. The set was built from title/keyword plus semantic search. Range: family wars, gift wars, the grouch, the royal version, and a camp one (Annie Lennox). Dropped under §9: 'My cousin is coming into town for the holidays' (abuse), 'Christmas is a tragic time of year for me' (abuse), 'My husband and his family voted for Trump, so I'm cancelling Thanksgiving' (politics). Also skipped: the Tori Spelling Christmas card thread (389 replies), whose venom is aimed at her children's looks.",
+ "notes": "Joshua, 5 Dec: keep this keyword + semantic set; where #52 posts sit inside broader Christmas threads, those threads go to editor-candidates-b-christmas-for-later.json (flag has_toxic_family_posts), not here. Five more toxic threads were added under 'all the Christmas material'. Cluster #52 is a post-level cluster: its sampled posts belong to threads that are mostly not about Christmas, so it didn't anchor anything at thread level. The set was built from title/keyword plus semantic search. Range: family wars, gift wars, the grouch, the royal version, and a camp one (Annie Lennox). Dropped under §9: 'My cousin is coming into town for the holidays' (abuse), 'Christmas is a tragic time of year for me' (abuse), 'My husband and his family voted for Trump, so I'm cancelling Thanksgiving' (politics). Also skipped: the Tori Spelling Christmas card thread (389 replies), whose venom is aimed at her children's looks.",
  "method": {
   "keyword": "christmas|xmas|holiday",
   "semantic": [

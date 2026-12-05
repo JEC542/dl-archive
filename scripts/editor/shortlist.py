@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import editor_lib as E
 from queue_entries import ENTRIES
 out = E.R / "cache/shortlists"; out.mkdir(parents=True, exist_ok=True)
-MIN_POSTS = 15
+MIN_POSTS = int(__import__("os").environ.get("MIN_POSTS", 15))
 for slug in (sys.argv[1:] or ENTRIES):
     e = ENTRIES[slug]; score, src = {}, {}
     def add(t, s, why): score[t] = score.get(t, 0) + s; src.setdefault(t, []).append(why)
@@ -32,5 +32,5 @@ for slug in (sys.argv[1:] or ENTRIES):
         (dropped if x else rows).append({**r, **({"excluded": x} if x else {})})
     rows.sort(key=lambda r: -r["score"]); dropped.sort(key=lambda r: -r["score"])
     json.dump({"slug": slug, **{k: e[k] for k in ("queue_entry", "bucket")}, "pool": len(score),
-               "top": rows[:45], "excluded_top": dropped[:15]}, open(out / f"{slug}.json", "w"), indent=1)
+               "top": rows[:int(__import__("os").environ.get("TOP", 45))], "excluded_top": dropped[:15]}, open(out / f"{slug}.json", "w"), indent=1)
     print(f"{slug}: pool {len(score)}, eligible {len(rows)}, excluded {len(dropped)}")

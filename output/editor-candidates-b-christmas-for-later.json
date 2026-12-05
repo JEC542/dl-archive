@@ -1,0 +1,319 @@
+{
+ "queue_entry": "Christmas, for later (Joshua, 5 Dec)",
+ "bucket": "Seasonal (occasion:winter)",
+ "candidates": [
+  {
+   "thread_id": 20183174,
+   "title": "Crazy/ bad holiday memories of your family.",
+   "date": "2017-12",
+   "posts": 147,
+   "why": "Crazy/bad holiday memories of your family (2017, 147): also the toxic set's anchor; the most #52 posts of any thread",
+   "flags": [
+    "has_toxic_family_posts"
+   ]
+  },
+  {
+   "thread_id": 29804291,
+   "title": "Your favorite version of \"A Christmas Carol\"",
+   "date": "2021-11",
+   "posts": 115,
+   "why": "Your favorite version of \"A Christmas Carol\" (2021, 115): also in warm",
+   "flags": [
+    "has_toxic_family_posts"
+   ]
+  },
+  {
+   "thread_id": 32178814,
+   "title": "Dateline Port Charles:  O Charmin-baum",
+   "date": "2022-12",
+   "posts": 286,
+   "why": "Dateline Port Charles: O Charmin-baum (2022, 286): Esme's toilet-paper Christmas tree gets its own thread",
+   "flags": []
+  },
+  {
+   "thread_id": 36112995,
+   "title": "Dateline Port Charles: Dear Santa, Bring Me A Man This Christmas",
+   "date": "2025-12",
+   "posts": 278,
+   "why": "Dateline Port Charles: Dear Santa, Bring Me A Man This Christmas (2025, 278)",
+   "flags": []
+  },
+  {
+   "thread_id": 24996052,
+   "title": "Celebrating the holidays in Bay City, Oakdale and Springfield",
+   "date": "2019-11",
+   "posts": 256,
+   "why": "Celebrating the holidays in Bay City, Oakdale and Springfield (2019, 256): also in warm [exclusion filter matched term 'Murder'; judged a false positive]",
+   "flags": [
+    "override_exclusion"
+   ]
+  },
+  {
+   "thread_id": 35014614,
+   "title": "I Want to Be Underwhelmed🎄Holiday Season 2024",
+   "date": "2024-11",
+   "posts": 198,
+   "why": "I Want to Be Underwhelmed: Holiday Season 2024 (198): the long-running underwhelm thread, holiday edition",
+   "flags": []
+  },
+  {
+   "thread_id": 29899766,
+   "title": "I want to be underwhelmed—Holiday edition - PART 2",
+   "date": "2021-12",
+   "posts": 16,
+   "why": "I want to be underwhelmed, holiday edition, Part 2 (2021)",
+   "flags": []
+  },
+  {
+   "thread_id": 19963935,
+   "title": "Hickory Farms Insider",
+   "date": "2017-11",
+   "posts": 186,
+   "why": "Hickory Farms Insider (2017, 186): an underemployed eldergay works the holiday kiosk",
+   "flags": []
+  },
+  {
+   "thread_id": 27571520,
+   "title": "Tammy & the cake",
+   "date": "2020-12",
+   "posts": 150,
+   "why": "Tammy & the cake (2020, 150): the white chocolate coconut bundt cake Tom Cruise sends at the holidays",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 29948495,
+   "title": "Tom Daley To Deliver Alternative Queen's Speech",
+   "date": "2021-12",
+   "posts": 134,
+   "why": "Tom Daley to deliver the alternative Queen's Christmas message (2021, 134)",
+   "flags": []
+  },
+  {
+   "thread_id": 29964562,
+   "title": "Christmas kisses from the Beckhams!",
+   "date": "2021-12",
+   "posts": 340,
+   "why": "Christmas kisses from the Beckhams! (2021, 340): 'David is standing on tiptoes'",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 25175613,
+   "title": "Brad attends Jen's X-Mas party; Last to leave",
+   "date": "2019-12",
+   "posts": 123,
+   "why": "Brad attends Jen's X-Mas party; last to leave (2019, 123)",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 35115244,
+   "title": "My Christmas Gift to You: Prince Charming in the flesh !",
+   "date": "2024-12",
+   "posts": 144,
+   "why": "'My Christmas Gift to You: Prince Charming in the flesh!' (2024, 144): the dating-show star in NYC",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 35096693,
+   "title": "It's sad when families grow apart and Christmas traditions fall by the wayside....",
+   "date": "2024-12",
+   "posts": 61,
+   "why": "It's sad when families grow apart and Christmas traditions fall by the wayside (2024): the royals' pre-Christmas lunch",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 36049924,
+   "title": "Ya'll Ready For Meghan's Holiday Special",
+   "date": "2025-11",
+   "posts": 23,
+   "why": "Y'all ready for Meghan's holiday special? (2025)",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 20213917,
+   "title": "Do They Know It's Christmas? (1984)",
+   "date": "2017-12",
+   "posts": 65,
+   "why": "Do They Know It's Christmas? (1984) (2017): 'not the Christmas season until you hear it'; replies split",
+   "flags": []
+  },
+  {
+   "thread_id": 33722666,
+   "title": "Lana Del Rey covers \"Unchained Melody\" for the NBC Christmas at Graceland special",
+   "date": "2023-12",
+   "posts": 27,
+   "why": "Lana Del Rey covers 'Unchained Melody' for NBC's Christmas at Graceland (2023)",
+   "flags": []
+  },
+  {
+   "thread_id": 33746758,
+   "title": "Chrissy Metz singing on Christmas at The Opry.",
+   "date": "2023-12",
+   "posts": 44,
+   "why": "Chrissy Metz singing on Christmas at the Opry (2023): 'Why, oh why God hast thou forsaken me?'",
+   "flags": []
+  },
+  {
+   "thread_id": 33679108,
+   "title": "Odious holiday ads",
+   "date": "2023-11",
+   "posts": 34,
+   "why": "Odious holiday ads (2023): their own thread, so they aren't buried",
+   "flags": []
+  },
+  {
+   "thread_id": 33680284,
+   "title": "What are you buying others for Xmas? 🎄",
+   "date": "2023-11",
+   "posts": 28,
+   "why": "What are you buying others for Xmas? (2023): $5 Old Navy sweaters, fake Taylor Swift tickets",
+   "flags": []
+  },
+  {
+   "thread_id": 32159669,
+   "title": "MY SON BILL WILL COME HOME FOR CHRISTMAS",
+   "date": "2022-12",
+   "posts": 35,
+   "why": "MY SON BILL WILL COME HOME FOR CHRISTMAS (2022): an all-caps mother persona; 'NOW I HAVE TO COOK. A LOT.'",
+   "flags": []
+  },
+  {
+   "thread_id": 29538738,
+   "title": "Welp.  We have a month until Thanksgiving and two months until Christmas.",
+   "date": "2021-10",
+   "posts": 58,
+   "why": "Welp. A month until Thanksgiving and two until Christmas (2021): 'Excited? Anxious? Depressed?'",
+   "flags": []
+  },
+  {
+   "thread_id": 36080951,
+   "title": "Santa isn't so jolly and nice.",
+   "date": "2025-12",
+   "posts": 26,
+   "why": "Santa isn't so jolly and nice (2025): 'He was terrible to both Rudolph and Hermie'",
+   "flags": []
+  },
+  {
+   "thread_id": 27367357,
+   "title": "Yet Another HGTV Thread: A holiday blast of charm and character",
+   "date": "2020-11",
+   "posts": 23,
+   "why": "Yet Another HGTV Thread: a holiday blast of charm and character (2020)",
+   "flags": []
+  },
+  {
+   "thread_id": 26789141,
+   "title": "The Christmas Moose Now Has His Own Ride!",
+   "date": "2020-08",
+   "posts": 23,
+   "why": "The Christmas Moose Now Has His Own Ride! (2020): a returning seasonal persona, like the Christmas Mouse",
+   "flags": []
+  },
+  {
+   "thread_id": 27405365,
+   "title": "Tasteful Friends, A RHONJ Has a Fever Dream about Santa’s Workshop",
+   "date": "2020-11",
+   "posts": 16,
+   "why": "Tasteful Friends: a RHONJ has a fever dream about Santa's workshop (2020): the house-tour thread",
+   "flags": [
+    "image_thread"
+   ]
+  },
+  {
+   "thread_id": 27694298,
+   "title": "Merry Christmas from Mark Kurian, Keebler Elf to the Cockgobblers",
+   "date": "2021-01",
+   "posts": 20,
+   "why": "Merry Christmas from Mark Kurian, Keebler Elf to the Cockgobblers (2021)",
+   "flags": []
+  },
+  {
+   "thread_id": 33732059,
+   "title": "Babs Hires Christmas Help for Basement Mall.",
+   "date": "2023-12",
+   "posts": 17,
+   "why": "Babs hires Christmas help for the basement mall (2023): 'Welcome ashore amigos!'",
+   "flags": []
+  },
+  {
+   "thread_id": 30054225,
+   "title": "Henry Cavill shares photos from Florida Christmas",
+   "date": "2022-01",
+   "posts": 41,
+   "why": "Henry Cavill shares photos from a Florida Christmas (2022)",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 20216232,
+   "title": "Anderson Cooper and Don Lemon pose with their bfs in a pic together at Anderson's xmas party",
+   "date": "2017-12",
+   "posts": 48,
+   "why": "Anderson Cooper and Don Lemon pose with their boyfriends in a Christmas picture",
+   "flags": [
+    "label_review",
+    "date_estimated"
+   ]
+  },
+  {
+   "thread_id": 11128667,
+   "title": "Anonymous donors pay off Kmart layaway accounts",
+   "date": "2011-12",
+   "posts": 68,
+   "why": "Anonymous donors pay off Kmart layaway accounts (2011): the Christmas-layaway news story",
+   "flags": []
+  },
+  {
+   "thread_id": 31266194,
+   "title": "Does anybody like Panettone?",
+   "date": "2022-07",
+   "posts": 88,
+   "why": "Does anybody like panettone? (2022): last Christmas's, found in the freezer",
+   "flags": []
+  },
+  {
+   "thread_id": 35029542,
+   "title": "Doormen tipping etiquette",
+   "date": "2024-11",
+   "posts": 60,
+   "why": "Doormen tipping etiquette (2024): first year in a doorman building, the holiday tip",
+   "flags": []
+  },
+  {
+   "thread_id": 35953314,
+   "title": "Gremlins (1984)",
+   "date": "2025-10",
+   "posts": 44,
+   "why": "Gremlins (1984) (2025): the Christmas-set black comedy",
+   "flags": []
+  },
+  {
+   "thread_id": 28978306,
+   "title": "Can we discuss The Hallmark channel?",
+   "date": "2021-07",
+   "posts": 86,
+   "why": "Can we discuss the Hallmark Channel? (2021): 'Christmas movies all fucking year long'",
+   "flags": []
+  }
+ ],
+ "notes": "Joshua, 5 Dec: Christmas threads to circulate later. Two kinds: (1) broader Christmas threads that hold toxic-family (#52) posts, flagged has_toxic_family_posts; (2) every other Christmas thread with 15+ posts that passes §9 but is not clearly warm, toxic or lonely (gossip, soaps, TV specials, royals, ads). The #52-bearing Christmas threads are few: 'Crazy/bad holiday memories of your family' (already the toxic anchor), 'Your favorite version of A Christmas Carol' (kept in warm, flagged), and one excluded under §9 (George Michael's sister's death). Left out under §9 or as politics: Karen Pence's Christmas craft, Ben Shapiro on holiday movies, Lauren Boebert's Christmas card, the Charlie Kirk Christmas falling-out, the SNL White House Xmas sketch, celebrity deaths at Christmas, the Berlin market attack, and the Tori Spelling card thread (its venom is aimed at her children).",
+ "method": {
+  "keyword": "christmas|xmas|x-mas|holiday",
+  "semantic": [],
+  "clusters": [],
+  "series": null,
+  "shortlist": "cache/shortlists/b-christmas-for-later.json"
+ }
+}

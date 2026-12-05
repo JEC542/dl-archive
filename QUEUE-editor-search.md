@@ -26,10 +26,10 @@ _Show what the place IS by running one strong example of each mode. Most map to 
 
 ## B. Winter-holidays occasion set (LAUNCH SPINE, §25) — do most carefully; span the register
 _Joshua: toxic family Christmas YES, "but maybe there are nice stories too." Not only the dark stuff — warm / lonely / chosen-family too._
-- [x] **Toxic family Christmas** — cluster #52 "toxic family Christmas stories" (exists, 51 threads) is the anchor.
+- [x] **Toxic family Christmas** — cluster #52 "toxic family Christmas stories" (exists, 51 threads) is the anchor. _Joshua 5 Dec: keep the keyword set; Christmas threads holding #52 posts go to `editor-candidates-b-christmas-for-later.json`. All Christmas material pulled, no quotas._
 - [x] **Warm / nostalgic Christmas** — chosen-family holidays, traditions, "what are you cooking," decorating, good memories. (KEYWORD search — may not be its own cluster.)
 - [x] **Lonely-at-the-holidays** — single/estranged/grieving register. (KEYWORD; handle with care.)
-- [x] **Hanukkah** — _CC 5 Dec: no Hanukkah thread in the capture; Kwanzaa Cake offered as adjacent._ (KEYWORD; Jewish-identity cluster #23 may have adjacent material.)
+- [x] **Hanukkah** — _CC 5 Dec: no Hanukkah thread in the capture, checked by every spelling and against each year's Hanukkah dates; the Chanukah-cake confession listed as adjacent. Kwanzaa is now its own entry (Joshua)._ (KEYWORD; Jewish-identity cluster #23 may have adjacent material.)
 - [x] **Thanksgiving** — "disastrous Thanksgivings" (Joshua's example) + the warm counterpart. (KEYWORD.)
 - [x] **New Year's** — resolutions, parties, "Predictions for <year>" series (2018/2019/2020 exist).
 
@@ -43,7 +43,7 @@ _Joshua: toxic family Christmas YES, "but maybe there are nice stories too." Not
 ## D. Editor's-hand one-off keyword examples (Joshua's own, §25)
 - [x] **Patti LuPone** — Broadway/divas; the "Patti vs Bernadette" thread is a known one.
 - [x] **"Disastrous Thanksgivings"** — (see §B)
-- [x] **"The cruise-ship thread"** — Joshua referenced a specific one; CC to locate. _CC 5 Dec: candidates ranked; which one did you mean?_
+- [x] **"The cruise-ship thread"** — Joshua referenced a specific one; CC to locate. _Joshua 5 Dec: pull all cruise-related content; 34 threads in `editor-candidates-d-cruise-ship.json`._
 
 ## E. Subject-rotation buckets (§26) — candidates get sorted into these (NOT searches)
 - **Thirst / body** · **Celebrity & Hollywood** · **Divas & camp** · **Ships & speculation** ·

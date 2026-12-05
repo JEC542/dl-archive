@@ -6,7 +6,17 @@
  "mentions": 9,
  "example_quote": "Where did 'I like blue' originate from? I know it's Joey Luft, but that's where it ends.",
  "claimed_origin": "Where did 'I like blue' originate from?",
- "origin_disputed_in_seed": "n",
+ "origin_disputed_in_seed": "y",
+ "origins": [
+  {
+   "claim": "Joey Luft as a little boy on Judy Garland's TV show",
+   "source": "R46 in 36594766"
+  },
+  {
+   "claim": "a reply in one of the first 9/11 threads",
+   "source": "R63 in 29469752"
+  }
+ ],
  "sources": [
   "28830852/R190",
   "29469752/R39",
@@ -52,5 +62,564 @@
    "sources": "36594766/R46"
   }
  ],
- "notes": "Glossary entry, not a thread. The seed marks origin_disputed 'n', but its own rows give two origins: Joey Luft as a little boy on Judy's show (R46 in 36594766), and a reply in one of the first 9/11 threads (R63 in 29469752). The queue's 'disputed' is right; the seed's flag should be 'y'. Variants: 'me yike blue', 'I like the shapes that aren't circles'. Its source threads (28830852, 29469752, 36594766) are DL history threads and could back the card."
+ "threads_discussed": [
+  {
+   "thread_id": 15639302,
+   "title": "If Datalounge had its own furtune cookies",
+   "date": "2015-07",
+   "posts": 96,
+   "why": "'If Datalounge had its own fortune cookies': 'I like blue - Joey Luft'"
+  },
+  {
+   "thread_id": 27178119,
+   "title": "Lorna Luft: I Was Molested",
+   "date": "2020-10",
+   "posts": 23,
+   "excluded_for_feed": "term 'Molested'",
+   "why": "'Lorna Luft: I Was Molested': 'What is this joke all about?'"
+  },
+  {
+   "thread_id": 28830852,
+   "title": "The Datalounge Dictionary",
+   "date": "2021-07",
+   "posts": 392,
+   "why": "a glossary source thread (R190)"
+  },
+  {
+   "thread_id": 29469752,
+   "title": "DL inside jokes you don't get, understand or know their meaning.",
+   "date": "2021-10",
+   "posts": 108,
+   "why": "DL inside jokes you don't get: 'I don't understand how the Joey Luft \"I like blue\" posts started'"
+  },
+  {
+   "thread_id": 29762441,
+   "title": "I Like Blue: Joey's Story",
+   "date": "2021-11",
+   "posts": 10,
+   "why": "'I Like Blue: Joey's Story', a mock musical about the joke"
+  },
+  {
+   "thread_id": 29915205,
+   "title": "What's wrong with Joey Luft?",
+   "date": "2021-12",
+   "posts": 29,
+   "why": "'What's wrong with Joey Luft?'"
+  },
+  {
+   "thread_id": 32046274,
+   "title": "Lorna Luft turns 70 today!",
+   "date": "2022-11",
+   "posts": 62,
+   "excluded_for_feed": "term 'molested'",
+   "why": "'Lorna Luft turns 70': 'It's just one person who posts it' / 'And where did that start?'"
+  },
+  {
+   "thread_id": 33542363,
+   "title": "Who molested Lorna Luft?",
+   "date": "2023-10",
+   "posts": 12,
+   "excluded_for_feed": "term 'molested'",
+   "why": "'Who molested Lorna Luft?': 'I don't get the joke either, OP'"
+  },
+  {
+   "thread_id": 33941502,
+   "title": "Tired of Vivian Vance - Retire Reference",
+   "date": "2024-01",
+   "posts": 130,
+   "why": "'Tired of Vivian Vance': asks to retire 'the I like blue troll/s'"
+  },
+  {
+   "thread_id": 34499416,
+   "title": "DL phrases that always make you laugh",
+   "date": "2024-07",
+   "posts": 227,
+   "why": "'DL phrases that always make you laugh'"
+  },
+  {
+   "thread_id": 35812571,
+   "title": "What things are extremely funny to dataloungers",
+   "date": "2025-08",
+   "posts": 165,
+   "why": "'What things are extremely funny to Datalounge?'"
+  },
+  {
+   "thread_id": 36090238,
+   "title": "The Datalounge Awards 2026",
+   "date": "2025-12",
+   "posts": 27,
+   "why": "'The Datalounge Awards 2026': a category for 'Best Ubiquitous Insertion of I Like Blue'"
+  },
+  {
+   "thread_id": 36251504,
+   "title": "I need clarification on some Datalounge 'running gags'",
+   "date": "2026-02",
+   "posts": 602,
+   "excluded_for_feed": "term 'molested'",
+   "why": "'I need clarification on some Datalounge running gags'"
+  },
+  {
+   "thread_id": 36555256,
+   "title": "DL phrases you use in real life",
+   "date": "2026-06",
+   "posts": 32,
+   "why": "'DL phrases you use in real life'"
+  },
+  {
+   "thread_id": 36594766,
+   "title": "Long-running Datalounge jokes you never understood during all your time here",
+   "date": "2026-07",
+   "posts": 126,
+   "excluded_for_feed": "term 'molested'",
+   "why": "Long-running DL jokes you never understood: names both, I like blue and I was molested"
+  }
+ ],
+ "threads_used": [
+  {
+   "thread_id": 11190334,
+   "title": "Frank Gumm, Judy Garland's Father Made Sexual Advances Towards Male Ushers And They Had To Flee The State",
+   "date": "2012-01",
+   "posts": 31,
+   "context": ". Source(s): \"Get Happy\"-biography of Judy Garland Long time Judy Garland fan | I like blue. | Joey, it's time for juice now. | \"Flee\" is such a dramat"
+  },
+  {
+   "thread_id": 15470868,
+   "title": "Best picture of Judy Garland and family... Evah!",
+   "date": "2015-06",
+   "posts": 37,
+   "excluded_for_feed": "term 'missing'",
+   "context": "t see all the 'blues' in that black and white photo. | R3 My thought exactly. | I like blue. | Judy was a mess but she loved her kids! | Judy was a mes"
+  },
+  {
+   "thread_id": 15488874,
+   "title": "When I was five, i used the GREEN crayon to draw myself.",
+   "date": "2015-06",
+   "posts": 4,
+   "context": "s an old Braniff Airlines 747. I still haven't decided my favourite pronouns. | I like blue."
+  },
+  {
+   "thread_id": 15497084,
+   "title": "New Fad---Colouring Books For Adults",
+   "date": "2015-06",
+   "posts": 54,
+   "context": "ho cares? They found an inexpensive hobby that reduces stress, good for them. | I like blue. | It helped me with depression once. | R2 is right. Who th"
+  },
+  {
+   "thread_id": 15593963,
+   "title": "Tim & Tyne Daly",
+   "date": "2015-07",
+   "posts": 32,
+   "context": "sexual and sued by a male lover? | Tyne loves Norway. It's shaped like a spoon. I like blue. | Bisexual R12? Oh my sides! | I made Tyne. | Have you see"
+  },
+  {
+   "thread_id": 15648387,
+   "title": "Are you an emotional person?",
+   "date": "2015-08",
+   "posts": 15,
+   "excluded_for_feed": "term 'beaten'",
+   "context": "arently unfounded. It was another lion that was killed. By the way, R6, are you Joey Luft? | [R6] Who's Joey Luft? I'm Dan. | R8 ............. I thin"
+  },
+  {
+   "thread_id": 15904805,
+   "title": "Columbo. It still holds up. I adore it.",
+   "date": "2015-10",
+   "posts": 89,
+   "context": "y didn't have much in common but that they both like the color blue. OOOOOHHHH! I like blue! | A friend of mine had a job as a waiter at a country club"
+  },
+  {
+   "thread_id": 16154213,
+   "title": "Lowe's vs. Home Depot",
+   "date": "2015-12",
+   "posts": 116,
+   "context": "I also think the selection at Lowe’s is better. | I prefer Lowe's because, like Joey Luft, I like blue. | There is only one Lowe's near me and it's a"
+  },
+  {
+   "thread_id": 16665559,
+   "title": "\"No! No. No. It's not supposed to happen this way!\"",
+   "date": "2016-03",
+   "posts": 44,
+   "context": "an amazing performance. | I think she did a great job. | I like Sally in movie. Me yike blue. | Yes, I can definitely see shades of Sybil in that scene."
+  },
+  {
+   "thread_id": 17372960,
+   "title": "Maria Carey gave her kids Fetal Alcohol Syndrome",
+   "date": "2016-08",
+   "posts": 50,
+   "context": "g and scary. | Explain how Josh Henderson is so hot then? | Me too! Me too! And I like blue! | That is one fug Ozzie | There They're Their - Is confusi"
+  },
+  {
+   "thread_id": 17513333,
+   "title": "Aspergers in the work place",
+   "date": "2016-08",
+   "posts": 74,
+   "context": " | Many cause acrimony in the office | In other shocking news, the sky is blue. I like blue. | I have one where I work, he keeps talking about his ugly"
+  },
+  {
+   "thread_id": 20014356,
+   "title": "Judy Garland was sexually abused by Louis B Mayer, per her autobiography manuscript",
+   "date": "2017-11",
+   "posts": 28,
+   "excluded_for_feed": "term 'abused'",
+   "context": "o the importance of parental guidance. Rest in Peace, Judy. | I was molested. | I like blue. | And it's worth nothing that Shirley Temple came out and "
+  },
+  {
+   "thread_id": 21944253,
+   "title": "What's the difference between baby blue and powder blue?",
+   "date": "2018-08",
+   "posts": 30,
+   "context": "looks a lot like Cambridge Blue. | R20 I am guessing Feng Shui is grey brown. | I like blue. | So, powder blue is just a lighter version than baby blue"
+  },
+  {
+   "thread_id": 24732889,
+   "title": "Why'd Judy Garland and Sid Luft's marriage fail?",
+   "date": "2019-09",
+   "posts": 21,
+   "context": "Sid Luft's marriage fail? He comes across as pretty reasonable in the new film. I like blue. | Good question! | He wasn’t an FOD (Friend of Dick) | Jud"
+  },
+  {
+   "thread_id": 26595003,
+   "title": "Regis Philbin is Dead to me!",
+   "date": "2020-07",
+   "posts": 357,
+   "excluded_for_feed": "term 'Dead'",
+   "context": "smiling (and drunk). | Oh no, not Regish! | Drunk Sissy says Mister Regis died. I still yike blue. | Has Larry King announced the closure of the St. Regis Ho"
+  },
+  {
+   "thread_id": 27420332,
+   "title": "DataLounge in The Olden Days",
+   "date": "2020-11",
+   "posts": 20,
+   "context": " see interesting topics. Precisely. | the sky was so blue | the sky was so blue I like blue. | I just wish we could all get along like we used to in mi"
+  },
+  {
+   "thread_id": 27847113,
+   "title": "Subway tuna is not tuna, lawsuit alleges",
+   "date": "2021-01",
+   "posts": 77,
+   "context": "en? | It’s shredded telephone books and Best Foods mayonnaise. | I hate tuna. | I like blue. | That's what you get for ordering a tuna salad sub from S"
+  },
+  {
+   "thread_id": 27985213,
+   "title": "What is the nerdiest thing about you?",
+   "date": "2021-02",
+   "posts": 113,
+   "context": "tellaris with the Star Trek mod. Maybe .0000001% people know what that means. | I like blue. | I love Gilbert & Sullivan operas. | Learning about plane"
+  },
+  {
+   "thread_id": 28319459,
+   "title": "Tell me about Peter Lawford",
+   "date": "2021-04",
+   "posts": 291,
+   "context": "y in an apartment down the street. BTW, Christopher was born on the same day as Joey Luft and in the same hospital. Peter Lawford would watch his own"
+  },
+  {
+   "thread_id": 28458405,
+   "title": "My poop was blue",
+   "date": "2021-05",
+   "posts": 35,
+   "context": "as green when I was younger. I'm still here. | and I still see blue velvet... | I like blue. | I got nothing. | Sky blue, navy blue, royal blue, powder"
+  },
+  {
+   "thread_id": 28599160,
+   "title": "DL Celebrity Fragrances, 2021 edition",
+   "date": "2021-05",
+   "posts": 473,
+   "context": "y Whipped by the Duke of Sussex | J’accuse, by the Duchess of $u$$ex | Blue, by Joey Luft. \"You'll like it, too.\" | I see the racist royalists have a"
+  },
+  {
+   "thread_id": 28620979,
+   "title": "Datalounge is dead to me!!",
+   "date": "2021-05",
+   "posts": 60,
+   "excluded_for_feed": "term 'dead'",
+   "context": "n an upcoming auction? | It's fine! It sends its love! | The sky was so blue. | I like blue. | Is this the new 2021 Prediction thread? | Arlene Golonka"
+  },
+  {
+   "thread_id": 28766953,
+   "title": "List all the celebs and social media \"famous\" people who responded to Datalounge threads about them",
+   "date": "2021-06",
+   "posts": 110,
+   "context": "y Cohn | Mary Quant | Sheldon Leonard, over the \"wrap it with bacon\" scandal. | Joey Luft asked Lorna to get a rep to complain that someone here clai"
+  },
+  {
+   "thread_id": 28918860,
+   "title": "Were Lorna Luft's and Joey Luft's Performances in Judy Garland's \"I Could Go On Singing\" their best?",
+   "date": "2021-07",
+   "posts": 4,
+   "excluded_for_feed": "term 'poll'",
+   "context": "Were Lorna Luft's and Joey Luft's Performances in Judy Garland's \"I Could Go On Singing\" th"
+  },
+  {
+   "thread_id": 29390686,
+   "title": "yaas",
+   "date": "2021-09",
+   "posts": 43,
+   "context": "I'd hit it! | I'd hit it! ooh he must be thrilled! | I'm increasingly getting a Joey Luft vibe from him each time. Just Rocco I'm talking about regar"
+  },
+  {
+   "thread_id": 29489761,
+   "title": "Judy Garland & Barbra Streisand singing together..",
+   "date": "2021-10",
+   "posts": 84,
+   "context": "m. | In the beginning, God created Judy. Then Barbra. | A part of her was a mom I like blue. | What show was this? Ted Mack’s Original Amateur Hour | H"
+  },
+  {
+   "thread_id": 29550092,
+   "title": "Hobbies",
+   "date": "2021-10",
+   "posts": 43,
+   "context": "ou would want the pieces to be from Ireland too. | Shit piss wipe repeat | r1 = Joey Luft | Edging | I am studying classical guitar. I also enjoy eat"
+  },
+  {
+   "thread_id": 29556655,
+   "title": "Liza Loves The Piano",
+   "date": "2021-10",
+   "posts": 21,
+   "context": "e her to perform. | OP- In your photo Liza looks like a SPECIAL NEEDS person. | I like blue. | Liza is a national treasure. | She looks like a little d"
+  },
+  {
+   "thread_id": 29560883,
+   "title": "Welcome Aboard Datalounge Airlines",
+   "date": "2021-10",
+   "posts": 12,
+   "context": "t more can we do?!?\" | Please note the blue water do not dissolve a hair weave. I like blue."
+  },
+  {
+   "thread_id": 29755535,
+   "title": "Alexander Skarsgard - Something is definitely amiss with him",
+   "date": "2021-11",
+   "posts": 120,
+   "context": "! | I just care about his looks not his sexuality. | Perhaps he was molested. | I like blue. | I could die a happy man if Alexander would 'Moves Like J"
+  },
+  {
+   "thread_id": 29764770,
+   "title": "Miss Gulch",
+   "date": "2021-11",
+   "posts": 146,
+   "context": " movement for added warmth, are my favorites. Just lovely. Yes, I know, Mary! | I like blue. | I think it's mentioned in the Harmetz book, but Hamilton"
+  },
+  {
+   "thread_id": 29770908,
+   "title": "Jason Gould Gonna Drop His New Single...",
+   "date": "2021-11",
+   "posts": 14,
+   "context": " too! His album is called \"Dark Grey Skies,\" but as far as colors for skies go, I like blue! | Ba da bump | Mama Can You Hear Me? | Sold exclusively in"
+  },
+  {
+   "thread_id": 30061587,
+   "title": "Tyler Posey SILENT On Death Of Bob Saget",
+   "date": "2022-01",
+   "posts": 89,
+   "excluded_for_feed": "term 'Death'",
+   "context": "b molest Tyler? Is that what you are implying, op? | Has Susan Dey commented? | I like blue. | R4 Bob Saget stabbed Tyler Posey father in the back | Ho"
+  },
+  {
+   "thread_id": 30181766,
+   "title": "Liza Minnelli and Lorna Luft Share Memories From Their Home Life With Mom Judy Garland (Exclusive)",
+   "date": "2022-01",
+   "posts": 333,
+   "excluded_for_feed": "term 'died'",
+   "context": " if you told me it was some woman and her mother. | Honest question - why isn't Joey Luft ever interviewed or seen? Did I dream this or did he have a"
+  },
+  {
+   "thread_id": 30966290,
+   "title": "Judy Garland was born 100 years ago!",
+   "date": "2022-06",
+   "posts": 33,
+   "context": "nd your name are part of the problem, R7! | I was molested. | I like..... | And I like blue. | I like blue face. | I poo blue. | JPG, we thought you di"
+  },
+  {
+   "thread_id": 31042368,
+   "title": "Judy Garland says she's watching the House Committee's January 6 hearings. Seconals, Insurrection, and Treason Thread #69.",
+   "date": "2022-06",
+   "posts": 22,
+   "excluded_for_feed": "term 'January 6'",
+   "context": " did goofballs with Madison Cawthorn and Matt Gaetz? | This is bearking news! | I like blue! | Her eyes have seen the glory... | Mama. MAMA! THassh ish"
+  },
+  {
+   "thread_id": 32158463,
+   "title": "American Twink Goes Missing In France",
+   "date": "2022-12",
+   "posts": 279,
+   "excluded_for_feed": "term 'Missing'",
+   "context": "n men? | The New York Post article said he was last seen wearing blue plants. | I like blue. | His mother was whining on CNN about the fact the housemo"
+  },
+  {
+   "thread_id": 32591453,
+   "title": "***The Way We Wore*** a thread about threads",
+   "date": "2023-03",
+   "posts": 22,
+   "context": "han Jessica Harper? She's in 2 of my fave movies ever but unsexy is thy name. | I like blue. | Well, r15, it worked in Pennies. | That's truly spectacu"
+  },
+  {
+   "thread_id": 33187531,
+   "title": "Will Smith bizarrely roasts son Jaden, 25, on his birthday for not having any kids yet",
+   "date": "2023-07",
+   "posts": 126,
+   "context": " the surrogate, dad? | I have alopecia. | I like cock. | He's a real asshole. | I like blue. | No comment. | Jaden looks too frail to complete an act o"
+  },
+  {
+   "thread_id": 33453549,
+   "title": "Your most uncultured opinions",
+   "date": "2023-09",
+   "posts": 288,
+   "context": "for over 20 years. It’s been the most incredible 20 years of pointless bliss. | I like the shapes that aren’t circles. | I love bubble gum. I love blowing bubbles and popping th"
+  },
+  {
+   "thread_id": 33683831,
+   "title": "Code words",
+   "date": "2023-11",
+   "posts": 4,
+   "context": "Code words Ok. Orange means sex. I like blue. | That means “perfume” | Do you want to rethink that, OP?"
+  },
+  {
+   "thread_id": 33731846,
+   "title": "Minor miracles",
+   "date": "2023-12",
+   "posts": 9,
+   "context": "t seem to be working! | What of God was one of us? | I fart and people leave. | I like blue. | I forgive your typo my child, R2 | Thank you, Lord! | Wh"
+  },
+  {
+   "thread_id": 34185072,
+   "title": "Happy Eashter, Bishes!",
+   "date": "2024-03",
+   "posts": 4,
+   "context": "r pill hunt to help mommy find her stash 🤪 Your new daddy, the fag, will help | I like blue"
+  },
+  {
+   "thread_id": 34191853,
+   "title": "I like my balls held",
+   "date": "2024-04",
+   "posts": 13,
+   "context": "body! | Oh look. Another Trump Thread. | I like Crystal Light Concord Grape 🍇 | I like blue. | Held or squeezed? Big diff. | my balls were molested. | "
+  },
+  {
+   "thread_id": 34221048,
+   "title": "Does anyone else think that golfer Rory McIlroy is really hot?",
+   "date": "2024-04",
+   "posts": 33,
+   "context": "love. He also has a great body and a nice ass. Right? He is in that pic! | R1 = Joey Luft | R2, huh? | Rory is good looking, but he has aged quite a "
+  },
+  {
+   "thread_id": 34419322,
+   "title": "Is this supposed to be shocking, wagging one's pussy at every good-Iooking stud who walks by?",
+   "date": "2024-06",
+   "posts": 13,
+   "context": "ur mussy moist because the pussy is cage meat? | Is this an UN elaborate EST? | I like blue | I like grabbing wagging pussy | I'll wag my pussy! | I ca"
+  },
+  {
+   "thread_id": 34425228,
+   "title": "They used to be called purple onions",
+   "date": "2024-06",
+   "posts": 21,
+   "context": "imes called Chinese gooseberries. And cilantro can be called Chinese parsley. | I like blue, r5. | Blueberries, blue grapes, blue carrots, blue corn, B"
+  },
+  {
+   "thread_id": 34525149,
+   "title": "Lorna Luft was in the running to play Iola Boylan in “Mama’s Family”",
+   "date": "2024-07",
+   "posts": 15,
+   "context": "nk God we were spared the “Iola was molested” subplot. | “Iola liked green, but I like blue!” | She almost had it, too but Beverly Archer came in and e"
+  },
+  {
+   "thread_id": 34927136,
+   "title": "Muriel! You fixted my Datalounge!",
+   "date": "2024-10",
+   "posts": 62,
+   "context": "a Stuart you shouldn't be singing a Hun song! | I actually had to work today! | I like BLUE! | This was Sum Ting Wong's first day as DL webmaster. | i "
+  },
+  {
+   "thread_id": 35108110,
+   "title": "Luigi serves preppy realness in Manhattan Criminal Court",
+   "date": "2024-12",
+   "posts": 290,
+   "context": " guilty! | If he’s fit, you must acquit! | Burgundy/Maroon is my favorite color I like blue. | Do you know where you're going to . . .? | … do you like"
+  },
+  {
+   "thread_id": 35136087,
+   "title": "I enjoy male satisfaction",
+   "date": "2025-01",
+   "posts": 14,
+   "context": " CAFTANS | I enjoy being a girl. | Then you have come to the right place, OP. | I like blue. | I enjoy driving my women, seeing them crushing before me"
+  },
+  {
+   "thread_id": 35639793,
+   "title": "Bananas baseball",
+   "date": "2025-06",
+   "posts": 8,
+   "context": "est, plus that's tired and worn out at this point. Give it a rest. | turn blue. I like blue. | You do realize all these perfectly synchronized and chor"
+  },
+  {
+   "thread_id": 35757601,
+   "title": "For Crissakes, do NOT answer the question!",
+   "date": "2025-07",
+   "posts": 21,
+   "context": "whom we do not speak, have you not spoken of that about which we do not talk? | I like blue. | R11 Chronology is a colonial construct. The memory of th"
+  },
+  {
+   "thread_id": 35846054,
+   "title": "Lorna Luft and family at The Wizard of Oz at the Sphere",
+   "date": "2025-08",
+   "posts": 15,
+   "context": "erves to have representation there. X | Mean Sissy wore blue! Family wore blue! I like blue. | I see \"baby gays\" in the front row. | You too, r4, that "
+  },
+  {
+   "thread_id": 36096334,
+   "title": "The 10th Official Post of Naked Men - Kick-Off to 2026",
+   "date": "2025-12",
+   "posts": 454,
+   "context": " | Yes R24. It's him. | r/ladyboners A truly disgusting name for a subreddit. | I like blue! | Beer can stoner | Sexy | More! | Morning light | Long do"
+  },
+  {
+   "thread_id": 36556569,
+   "title": "Let's be future Datalounge threads that will never be....",
+   "date": "2026-06",
+   "posts": 64,
+   "excluded_for_feed": "term 'President'",
+   "context": "r goal weight! Academy Award winning actress Jennifer Lopez finds love at last! Joey Luft Admits: My favorite color is NUDE!!!!!!! | Mama Cass finall"
+  },
+  {
+   "thread_id": 36565615,
+   "title": "Let's program the Datalounge Farewell Concert!",
+   "date": "2026-06",
+   "posts": 44,
+   "context": "CHTILL HERE” | Blue Bayou/Don't It Make MyBown Eyes Blue/Blue Velvet- medley by Joey Luft | k.d. Lang singing Alelluia to close the evening out | Mar"
+  },
+  {
+   "thread_id": 36569736,
+   "title": "\"Liza! at 80: A Celebration in Song and Dance\"",
+   "date": "2026-06",
+   "posts": 16,
+   "context": "ff the clothes.\" | Did Liza attend? | No, she was too busy working with clay. | I like blue. | Photos: Kristin Chenoweth, Donna Murphy and More in LIZA"
+  },
+  {
+   "thread_id": 36569743,
+   "title": "Judy Garland - Talk show host?",
+   "date": "2026-06",
+   "posts": 51,
+   "context": "s Mabley was one of the guests and I think Margaret Hamilton was too. | ^Moms | I like blue. | I believe she would have had great success as a recurrin"
+  },
+  {
+   "thread_id": 36585168,
+   "title": "Do you sample fresh fruit in the grocery store?",
+   "date": "2026-07",
+   "posts": 96,
+   "context": "ght it was stealing, they'd post guards and have people arrested for it. | R6 = Joey Luft | I will sample *a* grape or *a* cherry to check them befor"
+  },
+  {
+   "thread_id": 36628472,
+   "title": "Bisexuals are actually a wonderful proof that same sex attraction is pretty common, and normal.",
+   "date": "2026-07",
+   "posts": 24,
+   "context": "t 3 on the Kinsey scale or 50/50 is probably quite rare. Most are 1,2 or 4,5. | I like blue. | Boyfriends/girlfriends of bi people get apoplectic becau"
+  },
+  {
+   "thread_id": 36662196,
+   "title": "The final Liza! Thread",
+   "date": "2026-07",
+   "posts": 16,
+   "context": "s very good! In her 80th year I wish her all the best!! | One more time Liza! | I like blue. | I was molested! | I like drunk sissy more than mean siss"
+  }
+ ],
+ "notes": "Glossary entry, not a thread. Origin disputed (Joshua, 5 Dec: keep both origins; the seed's origin_disputed is now 'y'). Variants: 'me yike blue', 'I like the shapes that aren't circles', and 'R1 = Joey Luft'. threads_discussed: threads about the joke itself (what it means, where it began, who posts it), read by CC. threads_used: every other thread where it is posted, found over cached OPs and earliest replies (so a lower bound); literal uses ('I like blue states', 'blueberries', 'blue hair') are filtered out. Threads marked excluded_for_feed fail §9 and are listed for the record only. The joke travels with 'I was molested' (Lorna Luft), which several of these threads pair it with: label_review before any public card."
 }

@@ -46,7 +46,14 @@ ENTRIES = {
    series=r"predictions"),
  "d-patti-lupone": dict(queue_entry="Patti LuPone", bucket="Divas & camp",
    kw=r"lupone|\bpatti\b", sem=["Patti LuPone diva behavior", "Patti LuPone versus Bernadette Peters"]),
- "d-cruise-ship": dict(queue_entry="The cruise-ship thread", bucket="DL-native absurdist",
-   kw=r"cruise ship|cruise line|\bon a cruise\b|gay cruise|atlantis|carnival cruise|royal caribbean|norovirus",
-   sem=["horror story from a cruise ship", "gay cruise experience", "stuck on a cruise ship"]),
+ "d-cruise-ship": dict(queue_entry="Cruises (all cruise-related; Joshua, 5 Dec)", bucket="DL-native absurdist",
+   kw=r"(?<!tom )(?<!tom )\bcruises\b|\bon a cruise\b|\bcruise (ship|line|vacation|director|port|terminal)s?|\bwent on a cruise|\b(christmas|thanksgiving|gay|all-gay|disney|alaska|caribbean|mediterranean|river|world) cruise|cruise ship|cruise line|gay cruise|atlantis (events|cruise)|\brsvp (cruise|vacations)|"
+      r"carnival (cruise|ship)|royal caribbean|norwegian cruise|princess cruise|celebrity cruise|disney cruise|virgin voyages|"
+      r"cunard|queen mary 2|\bqm2\b|\bshore excursion|\bcabin steward|\bbuffet on the ship|norovirus|love boat|\bat sea\b",
+   sem=["horror story from a cruise ship", "gay cruise experience", "stuck on a cruise ship", "are cruises classy or trashy",
+        "the Love Boat TV show", "Atlantis or RSVP all-gay cruise", "my vacation on a cruise ship, the buffet and the cabin"]),
+ "b-kwanzaa": dict(queue_entry="Kwanzaa (its own entry; Joshua, 5 Dec)", bucket="Seasonal (occasion:winter)",
+   kw=r"kwanzaa|kwanza\b|sandra lee", sem=["Sandra Lee's Kwanzaa cake", "celebrating Kwanzaa"]),
+ "b-christmas-for-later": dict(queue_entry="Christmas, for later (Joshua, 5 Dec)", bucket="Seasonal (occasion:winter)",
+   kw=r"christmas|xmas|x-mas|holiday", sem=[]),
 }

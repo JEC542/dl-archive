@@ -1,0 +1,53 @@
+{
+ "queue_entry": "Kwanzaa (its own entry; Joshua, 5 Dec)",
+ "bucket": "Seasonal (occasion:winter)",
+ "candidates": [
+  {
+   "thread_id": 5702379,
+   "title": "Annual Kwanzaa Cak thread",
+   "date": "2007-11",
+   "posts": 39,
+   "why": "Annual Kwanzaa Cak thread (2007): 'Break out the corn nuts!', a yearly DL ritual",
+   "flags": [
+    "content_review"
+   ]
+  },
+  {
+   "thread_id": 9950485,
+   "title": "The Making of the Infamous Kwanzaa Cake",
+   "date": "2010-12",
+   "posts": 59,
+   "why": "The Making of the Infamous Kwanzaa Cake (2010): a mock confession from the recipe's 'author'",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 32222751,
+   "title": "Sandra Lee’s NOEL CAKE",
+   "date": "2022-12",
+   "posts": 143,
+   "why": "Sandra Lee's NOEL CAKE (2022, 143): spice cake and chocolate cake 'TOGETHER WITH ALL THAT STORE BOUGHT ICING'",
+   "flags": []
+  },
+  {
+   "thread_id": 33681055,
+   "title": "Kwanzaa is only a month away!",
+   "date": "2023-11",
+   "posts": 12,
+   "why": "Kwanzaa is only a month away! (2023, 12 posts, under the usual 15): 'I think I'll try to make Sandra Lee's Kwanzaa cake'",
+   "flags": []
+  }
+ ],
+ "notes": "Its own entry (Joshua, 5 Dec: 'Kwanzaa is its own thing but we should include it'). The corpus's Kwanzaa is Sandra Lee's Kwanzaa Cake legend and the yearly threads it spawned; no thread is about celebrating Kwanzaa itself. The 2007 thread's replies argue about whether the cake is racist (content_review). Not offered: 'Sandra Lee NUDE!' (6 posts).",
+ "method": {
+  "keyword": "kwanzaa|kwanza\\b|sandra lee",
+  "semantic": [
+   "Sandra Lee's Kwanzaa cake",
+   "celebrating Kwanzaa"
+  ],
+  "clusters": [],
+  "series": null,
+  "shortlist": "cache/shortlists/b-kwanzaa.json"
+ }
+}

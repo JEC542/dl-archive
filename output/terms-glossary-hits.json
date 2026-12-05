@@ -1,0 +1,5116 @@
+{
+ "method": "glossary-driven; counts over cached OP + earliest replies (lower bounds); fragment_suspect = a seed row that looks like a cut-off fragment or a plain English word, so its count is not the term's",
+ "terms": [
+  {
+   "term": "i like blue",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 9,
+   "origin_disputed": "n",
+   "instances": 77,
+   "threads": 66,
+   "first_seen": {
+    "thread_id": 11190334,
+    "date": "2012-01-09"
+   },
+   "examples": [
+    {
+     "thread_id": 11190334,
+     "date": "2012-01-09",
+     "title": "Frank Gumm, Judy Garland's Father Made Sexual Advances Towards Male Ushers And They Had To",
+     "context": " be a star. Source(s): \"Get Happy\"-biography of Judy Garland Long time Judy Garland fan | I like blue. | Joey, it's time for juice now. | \"Flee\" is such a dramatic term! I think they took the"
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "ake, cak, Shitbra, Little Shitty Ann Don't forget Cane Face and Poo Shoes! Also, graxy. | I like blue. | Is a running gag still a running gag if no uses it anymore? If not, you can strike eve"
+    },
+    {
+     "thread_id": 36096334,
+     "date": "2025-12-08",
+     "title": "The 10th Official Post of Naked Men - Kick-Off to 2026",
+     "context": "ick | Blue | Yes R24. It's him. | r/ladyboners A truly disgusting name for a subreddit. | I like blue! | Beer can stoner | Sexy | More! | Morning light | Long dong hold | Draconblue's massive"
+    }
+   ]
+  },
+  {
+   "term": "i was molested",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 6,
+   "origin_disputed": "n",
+   "instances": 158,
+   "threads": 145,
+   "first_seen": {
+    "thread_id": 14836994,
+    "date": "2015-01-16"
+   },
+   "examples": [
+    {
+     "thread_id": 14836994,
+     "date": "2015-01-16",
+     "title": "I Came Back From Hell",
+     "context": "ell us your tale(s) of triumphing over adversity in your life. What a load of malarkey. | I was molested. | Oh nobody moleshted you, Lorna. All you knew were fagsh and your daddy'sh whoresh! | D"
+    },
+    {
+     "thread_id": 36553611,
+     "date": "2026-06-22",
+     "title": "A Note from Muriel",
+     "context": "ntly on July 31, 2026 ((((((((MMMMMAAAAAAAAARRRRYYYYYYYYYYY!!!!!))))))))))))) | Bummer. | I was molested. | Is that a threat, or a promise? | I am legit very, very sad about this. I LOVE YOU, BI"
+    },
+    {
+     "thread_id": 33730785,
+     "date": "2023-12-03",
+     "title": "THEATRE GOSSIP #545: The \"Merrily We Roll Along, Roll Along\" Edition",
+     "context": "pe, etc. Don't forget the commercials hawking her hits collections. | her 1974 rape, etc. I was molested. Where's MY jukebox musical? You can use Mama'"
+    }
+   ]
+  },
+  {
+   "term": "let",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 6,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 10323,
+   "threads": 8068,
+   "first_seen": {
+    "thread_id": 5469940,
+    "date": "2007-09-27"
+   },
+   "examples": [
+    {
+     "thread_id": 5469940,
+     "date": "2007-09-27",
+     "title": "Taboo Sex",
+     "context": "only resumed in a monogamous relationship of twenty years. I was one of the lucky ones. | Let a guy I had a crush on tie me up... thought it sounded fun and kinky. Then he brutally ra"
+    },
+    {
+     "thread_id": 15445587,
+     "date": "2015-06-07",
+     "title": "Jon Kortajarena Parte 10",
+     "context": "till has a lot of growing up to do before he's a ten. | Well just to lift everyone's mood let us admire miguel angel (jon's friend from his birthday party) dancing and making out in s"
+    },
+    {
+     "thread_id": 15445045,
+     "date": "2015-06-07",
+     "title": "THEATRE GOSSIP 173:  \"AND THE TONY GOES TO ... GASP!  IT'S...\" Edition",
+     "context": "She does not disappoint. Nor do the smart minds that put up the show. No one sets out to \"let's put up a bad show and see if we can get away with it,\" so what you see is what you get,"
+    }
+   ]
+  },
+  {
+   "term": "once around the garden",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 6,
+   "origin_disputed": "n",
+   "instances": 28,
+   "threads": 23,
+   "first_seen": {
+    "thread_id": 12262027,
+    "date": "2012-12-22"
+   },
+   "examples": [
+    {
+     "thread_id": 12262027,
+     "date": "2012-12-22",
+     "title": "What were some of the most memorable threads on Datalounge?",
+     "context": "HOUT MY FROSTING! | Danny/Denny and his suitcase visit NYC Azmodeus the possessed lesbian Once Around the Garden Unfortunately, all three were posted by the same troll who later confessed to his doings."
+    },
+    {
+     "thread_id": 24120696,
+     "date": "2019-06-14",
+     "title": "All Our Yesterdays: A Dl'er looks back",
+     "context": "ze his book? Remember Kirker of the no discernible job but leisurely lifestyle? Remember \"Once Around the Garden\" vs. \"Autumn Harvest\"? Remember what happened to the cake frosting? Remember? I remember "
+    },
+    {
+     "thread_id": 34707253,
+     "date": "2024-08-23",
+     "title": "Let's Be Things in the DL Archive!",
+     "context": "rlfriend sadly eating out of tupperware on the porch by herself. | I'm the best | I'm the Once Around the Garden Salad Bar! | I'm the torrid love affair between Dominic Monaghan and Elijah Wood | I'm Ga"
+    }
+   ]
+  },
+  {
+   "term": "julianne moore, seriously",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 5,
+   "origin_disputed": "n",
+   "instances": 16,
+   "threads": 14,
+   "first_seen": {
+    "thread_id": 26138400,
+    "date": "2020-05-14"
+   },
+   "examples": [
+    {
+     "thread_id": 26138400,
+     "date": "2020-05-14",
+     "title": "Famous Jews That Pretend Not To Be",
+     "context": "pretend...oops. | Jesus Christ | Lucy was Jewish, but Gary Morton talked her out of it. | Julianne Moore, seriously. | The Dalai Lama | BILL TAYLOR | Erna | Cheryl | Dorothy Zbornak | Hitler | ^^^^ I knew "
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "ngs, OP. | I don't understand the question and refuse to answer | OP, you should just ask Julianne Moore, seriously. | RUNNING GAGSH! | Pics please. | OP, I should have known you'd know where to find the r"
+    },
+    {
+     "thread_id": 26908918,
+     "date": "2020-09-07",
+     "title": "What's My Datalounge Line?",
+     "context": " there more than one of you? | Are you now or have you ever been on assistance? | Are you Julianne Moore, seriously? | Are you known primarily for your pointless bitchery? | Judging from that reception, am"
+    }
+   ]
+  },
+  {
+   "term": "boris & natasha",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 4,
+   "origin_disputed": "n",
+   "instances": 4,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 27389815,
+    "date": "2020-11-16"
+   },
+   "examples": [
+    {
+     "thread_id": 27389815,
+     "date": "2020-11-16",
+     "title": "Datalounge-isms that make you chuckle",
+     "context": "Datalounge-isms that make you chuckle The obsession with \"foreign trolls\", and \"Boris & Natasha\". Like Russian trolls are posting on this obscure site (but maybe they are) Sizemeat veri"
+    },
+    {
+     "thread_id": 30108430,
+     "date": "2022-01-18",
+     "title": "I Love my Cat",
+     "context": ", but the cats LOATHED the gay guys. I met the cats, I love cats, so the cats adopted me. Boris & Natasha. Merlin the dog loves them, esp Boris (they chase each other, then nap). I love cats, tal"
+    }
+   ]
+  },
+  {
+   "term": "dear lord in heaven",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 4,
+   "origin_disputed": "n",
+   "instances": 65,
+   "threads": 64,
+   "first_seen": {
+    "thread_id": 13564182,
+    "date": "2014-01-09"
+   },
+   "examples": [
+    {
+     "thread_id": 13564182,
+     "date": "2014-01-09",
+     "title": "Porn where twinks fuck daddies",
+     "context": "e often. | The dad and son flip fuck in this one. | Twink pounds tattooed daddy: | Bump | Dear Lord in Heaven! | Hot daddy Ken Mack gets fucked by a student: | Hot! | It's depressing when the 'daddy'"
+    },
+    {
+     "thread_id": 21350424,
+     "date": "2018-06-05",
+     "title": "KATE SPADE - SUICIDE",
+     "context": " for the rest of her life. | Shocking.. | Wow, you just never know, huh? | So sad, RIP. | Dear Lord in Heaven! | Did she have a history of depression/mental illness? | It's odd that this happens when"
+    },
+    {
+     "thread_id": 22493226,
+     "date": "2018-11-15",
+     "title": "Predictions for 2019",
+     "context": "o jail. | Why not wait til New Year's Eve, like Art Bell used to do? | Art Bell's dead. | Dear lord in heaven I hope the fucking lunatics with their you-tube tarot posts do not clog up this thread wi"
+    }
+   ]
+  },
+  {
+   "term": "don",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 4,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 42806,
+   "threads": 22479,
+   "first_seen": {
+    "thread_id": 3831484,
+    "date": "2006-09-19"
+   },
+   "examples": [
+    {
+     "thread_id": 3831484,
+     "date": "2006-09-19",
+     "title": "Sows at the trough",
+     "context": "gnore me on a regular basis. A couple of people are friendly but for the most part if you don't have a direct professional relationship with them, they treat you like dirt. I've learn"
+    },
+    {
+     "thread_id": 7767894,
+     "date": "2009-04-15",
+     "title": "Ryan Seacrest",
+     "context": " once. Stay tuned! Seriously, I would never ever believe this guy ever was near vagina. I don't know whom he's fucking, but I'm sure this person has a dick. Probably huge. Probably bl"
+    },
+    {
+     "thread_id": 3975809,
+     "date": "2006-10-23",
+     "title": "Post your scary real-life occult stories here!",
+     "context": " unreal... I've seen UFOs in several cities: Rio de Janeiro, Vancouver, Mexico City. They don't seem malicious just really strange. Every time, the people around me saw them as well. "
+    }
+   ]
+  },
+  {
+   "term": "i've had sufficient",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 4,
+   "origin_disputed": "n",
+   "instances": 51,
+   "threads": 46,
+   "first_seen": {
+    "thread_id": 18022808,
+    "date": "2016-12-06"
+   },
+   "examples": [
+    {
+     "thread_id": 18022808,
+     "date": "2016-12-06",
+     "title": "Big Brother Caleb Dick Pics",
+     "context": "n Big Brother. | Isn't that a bit like saying: 'Slimmest cast member of TV's Roseanne'? | I've had sufficient, r2. | Meh. It has the pink, uncooked meat look. | Trashtastic. Everyone is a whore it se"
+    },
+    {
+     "thread_id": 31223800,
+     "date": "2022-07-13",
+     "title": "New Paul Newman/Joanne Woodward doc…",
+     "context": "me. I can't wait to watch. But, yeah, six hours seems like too much. I'm all set to say, \"I've had sufficient\" after hour two. | infinitely *interesting* to me... | Ernest Hemingway got six hours. | "
+    },
+    {
+     "thread_id": 31636991,
+     "date": "2022-09-16",
+     "title": "Interview With The Vampire 2022: The Series",
+     "context": " thanks OP. I will watch it. I read all the books. | The film was excellent. I have that. I’ve had sufficient. | I think Sam Reid is sexy, so might give it a whirl. | Was a big fan of the books and t"
+    }
+   ]
+  },
+  {
+   "term": "stinkfish",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 4,
+   "origin_disputed": "n",
+   "instances": 32,
+   "threads": 30,
+   "first_seen": {
+    "thread_id": 8250343,
+    "date": "2009-08-27"
+   },
+   "examples": [
+    {
+     "thread_id": 8250343,
+     "date": "2009-08-27",
+     "title": "WEHT Jeff Palmer?",
+     "context": "d she be taking the deadly poison \"HIV/AID$\" drugs, Miss r2? | Oh good lord. Mrs. Patrick Stinkfish is back with her aids denial bullshit. | Taken 5.22.09 (according to his web site) | Mr. "
+    },
+    {
+     "thread_id": 23277431,
+     "date": "2019-03-02",
+     "title": "Johnny Depp has sued former wife Amber Heard for $50m",
+     "context": " probably does, R5, but this is not the way to get it. | It would be nice to see a greedy stinkfish forced to pay out for a change! | Where does he suppose she's going to get $50 million to"
+    },
+    {
+     "thread_id": 22191947,
+     "date": "2018-10-02",
+     "title": "Datalounge University!",
+     "context": "hat stank of shit and piss, in my life. | Bachelor in Aquatic Biology with a specialty in stinkfish | Masters in the Fine Arts of Fisting | A Bachelor of Science degree for fucking the hunk"
+    }
+   ]
+  },
+  {
+   "term": "ask me anything",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 36,
+   "threads": 31,
+   "first_seen": {
+    "thread_id": 17142013,
+    "date": "2016-06-24"
+   },
+   "examples": [
+    {
+     "thread_id": 17142013,
+     "date": "2016-06-24",
+     "title": "Tubitha here.  Ask me anything.",
+     "context": "Tubitha here.  Ask me anything. Except if I'm sucking in my gut. If it was socially acceptable would you wear a girdle w"
+    },
+    {
+     "thread_id": 17712990,
+     "date": "2016-10-08",
+     "title": "On the set of American Horror Story",
+     "context": "e woman although reserved, the show sort of saved her life and dug her out of depression. Ask me anything. What about Matt Bomer? | What was your job, and how did you come by such intimate knowle"
+    },
+    {
+     "thread_id": 33934193,
+     "date": "2024-01-27",
+     "title": "I’ve seen Nicole S’s “SUNSET BLVD.” five times. Ask me anything.",
+     "context": "I’ve seen Nicole S’s “SUNSET BLVD.” five times. Ask me anything. The Lighting in the show is incredible. Where did you see it? | Is Tom Francis family? |"
+    }
+   ]
+  },
+  {
+   "term": "autumn harvest",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 9,
+   "threads": 9,
+   "first_seen": {
+    "thread_id": 14424021,
+    "date": "2014-09-24"
+   },
+   "examples": [
+    {
+     "thread_id": 14424021,
+     "date": "2014-09-24",
+     "title": "What Is The Funniest Post On DL That You Have Ever Read?",
+     "context": "guy who claimed he and his partner had a restaurant with a salad bar: something about the Autumn Harvest vs. Once 'Round the Garden options. | The African Baby Catalogue thread, which appeared w"
+    },
+    {
+     "thread_id": 24120696,
+     "date": "2019-06-14",
+     "title": "All Our Yesterdays: A Dl'er looks back",
+     "context": "of the no discernible job but leisurely lifestyle? Remember \"Once Around the Garden\" vs. \"Autumn Harvest\"? Remember what happened to the cake frosting? Remember? I remember all of that. I used t"
+    },
+    {
+     "thread_id": 28426418,
+     "date": "2021-04-29",
+     "title": "Bad, bad movies that you can watch over and over again",
+     "context": "n okay blaxploitation movie (with DL fave Shelley Winters chewing scenery like it was the Autumn Harvest option at the salad buffet), but the second one, set in Hong Kong, mixes the blaxploitati"
+    }
+   ]
+  },
+  {
+   "term": "chambo",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 34,
+   "threads": 17,
+   "first_seen": {
+    "thread_id": 19853226,
+    "date": "2017-10-19"
+   },
+   "examples": [
+    {
+     "thread_id": 19853226,
+     "date": "2017-10-19",
+     "title": "Timothée Chalamet thread part 2",
+     "context": "rawled out of a Goodwill dumpster. | We don't care what you think, r16. Go back your bro, Chambo, or Colto threads and suck one of their asses. May they have diarrhea and their shit get "
+    },
+    {
+     "thread_id": 23112484,
+     "date": "2019-02-08",
+     "title": "Chambo No. 12 - The Ongoing Chandler Massey Thread",
+     "context": "Chambo No. 12 - The Ongoing Chandler Massey Thread Another 600 posts for Chambo fans to discuss "
+    },
+    {
+     "thread_id": 26288559,
+     "date": "2020-06-10",
+     "title": "If you could fuck one actor for one whole day...",
+     "context": "had Everett in the past, Kirk Acevedo in the present. | The answer is always Chris Pine | Chambo | For me it Hass to be one of the Chris’. I think this week I’ll pick Evans over pine and"
+    }
+   ]
+  },
+  {
+   "term": "cheryl is a cunt",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 6,
+   "threads": 6,
+   "first_seen": {
+    "thread_id": 9239525,
+    "date": "2010-05-20"
+   },
+   "examples": [
+    {
+     "thread_id": 9239525,
+     "date": "2010-05-20",
+     "title": "From the guy who worked in a gay bath house and saw these men come in and have fun!",
+     "context": " This week? Ever? Cause I can smell the stench from the screen when your post scrolls by. Cheryl is a cunt. | Go away Frau at r.5. To begin with, saying someone is married does not debunk any gay "
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "ght. She had a heated exchange with another authenticated poster named Iola. Iola posted 'Cheryl is a cunt'. From then on whenever Cheryl posted anything, "
+    },
+    {
+     "thread_id": 34508718,
+     "date": "2024-07-03",
+     "title": "Cheryl Ladd publishing a tell all book",
+     "context": "h does not have a name or release date yet\" \"Mall Rat\" | Gawd Jaclyn is a shit actress. | Cheryl is a cunt. | She wasn't in the BEAMISH episode so who the fuck cares? | When her face work was new,"
+    }
+   ]
+  },
+  {
+   "term": "follies",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 187,
+   "threads": 122,
+   "first_seen": {
+    "thread_id": 8707178,
+    "date": "2009-12-31"
+   },
+   "examples": [
+    {
+     "thread_id": 8707178,
+     "date": "2009-12-31",
+     "title": "\"Into the Woods\"",
+     "context": " second act (in the case of Into the Woods it becomes too psychobabbling). My favorite is Follies. | I really would love to love A Little Night Music as much as so many people here do. Bu"
+    },
+    {
+     "thread_id": 15466903,
+     "date": "2015-06-13",
+     "title": "THEATRE GOSSIP #175: \"RING OF KEYS....to Stevie's dungeon...\"",
+     "context": "s me so happy I'm strummin' my banjo and hummin' a tune! Smooches to you all! And.....go! FOLLIES! | Too soon, OP. We're only on 584 on the real one. And you need to take a class in writi"
+    },
+    {
+     "thread_id": 26623977,
+     "date": "2020-07-29",
+     "title": "THEATRE GOSSIP #397 - The First Follies-Free Thread Edition!",
+     "context": "THEATRE GOSSIP #397 - The First Follies-Free Thread Edition! Oh, who are we kidding? Back to the Winter Garden we go... Christian"
+    }
+   ]
+  },
+  {
+   "term": "grease fires",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 8,
+   "threads": 8,
+   "first_seen": {
+    "thread_id": 10700879,
+    "date": "2011-08-01"
+   },
+   "examples": [
+    {
+     "thread_id": 10700879,
+     "date": "2011-08-01",
+     "title": "The message of \"A Streetcar named Desire\"",
+     "context": "rch, but, tonight, you will all be transformed from dead-eyed suburbanites into white hot grease fires of pure entertainment! | r6 / r10 Yes, that's exactly what I meant. | That title --- melo"
+    },
+    {
+     "thread_id": 34526693,
+     "date": "2024-07-08",
+     "title": "Things that annoy you",
+     "context": "for people to go around them. | I agree, OP. The cunts who back in to parking spaces need grease fires. I also agree about people/kids not using headphones in public when they’re watching vide"
+    },
+    {
+     "thread_id": 32100492,
+     "date": "2022-11-30",
+     "title": "Signs you've been on Data Lounge way too long",
+     "context": "e Lange Loon is still able to post here after being banned from other websites. | I start grease fires. | Telling a first date they’d look fabulous in a caftan. | I realized I was molested, li"
+    }
+   ]
+  },
+  {
+   "term": "i did not like heath ledger in his role as",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 22,
+   "threads": 21,
+   "first_seen": {
+    "thread_id": 14846846,
+    "date": "2015-01-19"
+   },
+   "examples": [
+    {
+     "thread_id": 14846846,
+     "date": "2015-01-19",
+     "title": "Am I in Australia today?",
+     "context": "een are olto ayes, but that's the kind of world we live in these days. | Punta del Este | I did not like Heath Ledger in his role as \"Joker\". | Quiet now -- here's some nice toast with Vegemite. | Antipodean | Oh my. | R6 "
+    },
+    {
+     "thread_id": 32317193,
+     "date": "2023-01-14",
+     "title": "Men at their Most Beautiful",
+     "context": "Men at their Most Beautiful Heath Ledger. Gisele looks very happy with herself. I did not like Heath Ledger in his role as “Joker”. | Birthday boy (40) Julian Morris | Cesar Romero Glamor Shot | Brendan | I never"
+    },
+    {
+     "thread_id": 34499416,
+     "date": "2024-07-01",
+     "title": "DL phrases that always make you laugh",
+     "context": " political trolls here. | Senatrice | girlina, still makes me giggle. | Dat’s da suckjob! I did not like Heath Ledger in his role as “Joker.” She/he sho is ugly! - Shug Avery | \"Mighty Joe Biden\" | Crying as I type this | "
+    }
+   ]
+  },
+  {
+   "term": "i have sufficient",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 35,
+   "threads": 34,
+   "first_seen": {
+    "thread_id": 15645242,
+    "date": "2015-08-01"
+   },
+   "examples": [
+    {
+     "thread_id": 15645242,
+     "date": "2015-08-01",
+     "title": "What are some lines, you like to repeat over and over again?",
+     "context": "s a house on you. | What I am, Michael, is a 32 year old Jew fairy | \"Eat my pussy!!!!\" | I have sufficient. | I thought it was my mother's douche bag, but that's in Ohio. | I should have known you"
+    },
+    {
+     "thread_id": 27644489,
+     "date": "2020-12-26",
+     "title": "Vivian Vance and Desi Arnaz",
+     "context": "You're sorely needed. | ... but not wrong, r28 | r29 For the umpteent time, the quote is \"I HAVE sufficient.\" | r22 obviously didn't get it... | r22 is either humor-impaired "
+    },
+    {
+     "thread_id": 35004585,
+     "date": "2024-11-20",
+     "title": "What would your DL-inspired rock band be called?",
+     "context": "e Soft Butch Sous Chefs! | (Blatino) Husbear | It's a toss up between Ginny in Billing or I Have Sufficient . LOL | The Puny Cocklettes! | Cooper and the Dykettes | The C"
+    }
+   ]
+  },
+  {
+   "term": "i’m telling you now so i don",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 2,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 36564575,
+    "date": "2026-06-25"
+   },
+   "examples": [
+    {
+     "thread_id": 36564575,
+     "date": "2026-06-25",
+     "title": "Suggest Titles for Muriel's Upcoming Autobiography",
+     "context": " to Muriel | Thirty Years Straight Down the Shitter, My Life with DataLounge by Muriel. | I’m Telling You Now So I Don’t Have To Tell You Later | Sugar Tits, and the Balls to Match | Die In a Grease Fire! Mur"
+    }
+   ]
+  },
+  {
+   "term": "jackie on assistance",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 37,
+   "threads": 29,
+   "first_seen": {
+    "thread_id": 15751969,
+    "date": "2015-08-28"
+   },
+   "examples": [
+    {
+     "thread_id": 15751969,
+     "date": "2015-08-28",
+     "title": "Jackie On Assistance",
+     "context": "Jackie On Assistance I saw her going through the discounted dented can cart at a D'Agostino in NYC in 1975. Sh"
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "gag in my mouth while I was being molested. You knew Milton Berle. YOU KNEW | <- #metoo | Jackie On Assistance This came into being thanks to autocorrect. The poster meant to type Jackie Onassis, of c"
+    },
+    {
+     "thread_id": 35004585,
+     "date": "2024-11-20",
+     "title": "What would your DL-inspired rock band be called?",
+     "context": "L-inspired rock band be called? My choices:: The Bellagio Horror Graxy Elaborate Scenario Jackie on Assistance | Pint-sized Harlots | Darfur Orphans. | WHET | The Mahfuckerz | Sharon's Weave | Gin and"
+    }
+   ]
+  },
+  {
+   "term": "karen",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "y",
+   "fragment_suspect": true,
+   "instances": 830,
+   "threads": 493,
+   "first_seen": {
+    "thread_id": 9588715,
+    "date": "2010-09-02"
+   },
+   "examples": [
+    {
+     "thread_id": 9588715,
+     "date": "2010-09-02",
+     "title": "Karen Lynn Gorney",
+     "context": "Karen Lynn Gorney Who was she before Saturday Night Fever and what happened to her afterwards? "
+    },
+    {
+     "thread_id": 15466903,
+     "date": "2015-06-13",
+     "title": "THEATRE GOSSIP #175: \"RING OF KEYS....to Stevie's dungeon...\"",
+     "context": " These endless Theatre Gossip threads no longer need to be re-started. | I've worked with Karen before. She's gracious, a lovely person and very talented. | I want to know more about An"
+    },
+    {
+     "thread_id": 21070379,
+     "date": "2018-04-25",
+     "title": "Possible Golden State Killer / EARONS Arrest!",
+     "context": "This podcast is saying there will be a press conference at noon. | And more discussion on Karen Kilgariff's Twitter feed, with links to Reddit and FB threads. | Yesterday it was reporte"
+    }
+   ]
+  },
+  {
+   "term": "mafucken",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 35572057,
+    "date": "2025-05-25"
+   },
+   "examples": [
+    {
+     "thread_id": 35572057,
+     "date": "2025-05-25",
+     "title": "I’m sick of the Tom Cruise hate on this site",
+     "context": "| OP = Xenu | OP-sad little CLAM who worships Tiny Tom Cruise. | Well, smell you OP! | OP=mafucken TeaCUNT Figures | Any man who would turn against his own child simply because some cult l"
+    }
+   ]
+  },
+  {
+   "term": "mary",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "y",
+   "instances": 2733,
+   "threads": 1757,
+   "first_seen": {
+    "thread_id": 5580719,
+    "date": "2007-10-24"
+   },
+   "examples": [
+    {
+     "thread_id": 5580719,
+     "date": "2007-10-24",
+     "title": "Jeremy Northam married....to a woman??",
+     "context": "Ioan Griffuid | - | and I know being married goes for nothing so don't go down that road. Mary, please. | Uncut - he admitted this in an interview I read years ago. | He's gay but alwa"
+    },
+    {
+     "thread_id": 16732662,
+     "date": "2016-04-09",
+     "title": "The satanic side of the entertainment industry",
+     "context": "ll (100%) of the high profile celebrities, past and present) are caught in this web. From Mary Pickford, Fatty Arbuckle, Paul Robeson down to Bob Hope and now the Kardashians. They've "
+    },
+    {
+     "thread_id": 36553611,
+     "date": "2026-06-22",
+     "title": "A Note from Muriel",
+     "context": "at a threat, or a promise? | I am legit very, very sad about this. I LOVE YOU, BITCHES. | MARY!!!! | Is this for real? | Where to go for stories of food? | Damn, Muriel. All we wanted "
+    }
+   ]
+  },
+  {
+   "term": "oh dear",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 411,
+   "threads": 368,
+   "first_seen": {
+    "thread_id": 6409862,
+    "date": "2008-05-04"
+   },
+   "examples": [
+    {
+     "thread_id": 6409862,
+     "date": "2008-05-04",
+     "title": "ANT is now a Scientologist!",
+     "context": "ties? Does ANY just not know how anti-gay the cult is? Or his he just plain moronic. Bi?! Oh dear, I think all the weight he lost must be from his brain. Sad - I actually kind of liked hi"
+    },
+    {
+     "thread_id": 23127166,
+     "date": "2019-02-10",
+     "title": "THEATRE GOSSIP #243: “Pantie Get Your Gun!” edition",
+     "context": "ought of TOOTSIE and BEETLEJUICE | I want it to run so that Brooks can get a Tony nom!! | oh dear god. | I saw Gertrude Berg in A Majority of One. No film version would be better than the"
+    },
+    {
+     "thread_id": 21631815,
+     "date": "2018-07-14",
+     "title": "Part 4: Dangling Tendrils, Ill-Fitting Gowns, Is It Time for a Style Intervention for New ",
+     "context": "he tight buns and hair pulled back. She doesn't have beautiful thick hair like Kate. | R8 Oh dear. She has no idea how to dress to different functions. She should have watched pictures or"
+    }
+   ]
+  },
+  {
+   "term": "oh, dear",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 722,
+   "threads": 648,
+   "first_seen": {
+    "thread_id": 8721462,
+    "date": "2010-01-04"
+   },
+   "examples": [
+    {
+     "thread_id": 8721462,
+     "date": "2010-01-04",
+     "title": "Scrooge goes gay in New Hampshire \"Christmas Carol\"",
+     "context": "audience knew the exact year when \"A Christmas Carol\" was published? That's impressive. | Oh, dear. Sounds like an atrocious Christmas Carol dramaturged by a lunatic queen. Is Roger DeBris"
+    },
+    {
+     "thread_id": 31899325,
+     "date": "2022-10-27",
+     "title": "REVENGE Part 13 - Tell All Books, Scandals and Royal Gossip",
+     "context": "ility. | He recorded the audio book HIMSELF. So, you can actually hear him tell his tale. Oh, dear. Dare we hope he includes how he started drinking at an early age (as he has said) after "
+    },
+    {
+     "thread_id": 19222925,
+     "date": "2017-07-08",
+     "title": "*Official Prince Harry Engagement Watch Thread\"* Friends (Read: Harry) Leak to Media He's ",
+     "context": "? | And remind me....who is zac efron again? | We are like sooooooooooooooo not amused. | Oh, dear, the prince is turning 32! Get him mawwied, stat! | Errr....they're waiting for Randy And"
+    }
+   ]
+  },
+  {
+   "term": "people who poop in stores",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 4,
+   "threads": 4,
+   "first_seen": {
+    "thread_id": 15527075,
+    "date": "2015-07-01"
+   },
+   "examples": [
+    {
+     "thread_id": 15527075,
+     "date": "2015-07-01",
+     "title": "The Dead on Datalounge",
+     "context": "g, \"You're being visited by all the souls from 9/11\" | I think Bea Arthur's ghost is the \"People Who Poop in Stores\" troll. | How do think Mrs. Patsy Ramsey, formerly of Boulder, CO communicates with us, i"
+    },
+    {
+     "thread_id": 36553737,
+     "date": "2026-06-22",
+     "title": "Datalounge's Greatest Hits, Thread #1",
+     "context": "the DL so let's just get into it now! Freaks You Work With Sows at the Trough | Noodles | People Who Poop In Stores | An eldergay hissed at me tonight | The Michfest threads, forever. | The Tina Turner Wal"
+    },
+    {
+     "thread_id": 30043342,
+     "date": "2022-02-27",
+     "title": "Best DL Thread",
+     "context": " do this thread all the time and I reiterate each time The best DL thread of all time was People Who Poop In Stores and the webmaster deleted it. | An Eldergay Hissed At Me Tonight | The original poo shoes"
+    }
+   ]
+  },
+  {
+   "term": "said no one ever",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 23,
+   "threads": 23,
+   "first_seen": {
+    "thread_id": 15483218,
+    "date": "2015-06-18"
+   },
+   "examples": [
+    {
+     "thread_id": 15483218,
+     "date": "2015-06-18",
+     "title": "Canada",
+     "context": "breaks. So yes we do benefit--from American greed. R12 Americans, welcome to our country--said no one ever. | Canada steals jobs but isn't greedy... Canada thumps it's chest at every chance about "
+    },
+    {
+     "thread_id": 35150178,
+     "date": "2025-01-05",
+     "title": "Golden Globes 2025 - Official Thread",
+     "context": "...for days! | Rooting for Demi Moore and Pamela Anderson. | Rooting for Jamie Lee Curtis said no one ever. | Laverne Cox is off The Red Carpet. She claims she quit. Uh huh. | My globes busted.. |"
+    },
+    {
+     "thread_id": 26610870,
+     "date": "2020-07-27",
+     "title": "“Ellen” Show Formally Under Investigation",
+     "context": " time for her to take off the toupee and fold up her dentures. | Bring back Bonnie Hunt! —Said no one ever Lol. Truly the worst talk show ever. A live sleeping pill. Runner up worst interviewer: M"
+    }
+   ]
+  },
+  {
+   "term": "see",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 21743,
+   "threads": 14649,
+   "first_seen": {
+    "thread_id": 3975809,
+    "date": "2006-10-23"
+   },
+   "examples": [
+    {
+     "thread_id": 3975809,
+     "date": "2006-10-23",
+     "title": "Post your scary real-life occult stories here!",
+     "context": "ng boosting me up by my ass. I'll never forget the experience. And it was real. | did you see anything at all? what was the sensation like? | Once I was watching a World War 2 program"
+    },
+    {
+     "thread_id": 7767894,
+     "date": "2009-04-15",
+     "title": "Ryan Seacrest",
+     "context": "t Ryan dirty dancing with some waitress. Now New York Post (guess who owner?) wrote this (see link). Next - Rupert Murdoch doing breaking news and announcing that he personally saw Ry"
+    },
+    {
+     "thread_id": 15445045,
+     "date": "2015-06-07",
+     "title": "THEATRE GOSSIP 173:  \"AND THE TONY GOES TO ... GASP!  IT'S...\" Edition",
+     "context": "P 173:  \"AND THE TONY GOES TO ... GASP!  IT'S...\" Edition Only you, you're the only one I see ... Tony! Tony! In the 1960s, it was \"Which twin has the Toni?\" Now, it's \"Which K gets t"
+    }
+   ]
+  },
+  {
+   "term": "shit brickhouse",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 43,
+   "threads": 30,
+   "first_seen": {
+    "thread_id": 18642942,
+    "date": "2017-03-31"
+   },
+   "examples": [
+    {
+     "thread_id": 18642942,
+     "date": "2017-03-31",
+     "title": "I was assaulted by a top - should I call the cops",
+     "context": " by a top - should I call the cops I picked up a trick at the Ripcord. 6'3\", built like a shit brickhouse, thick, hairy, bearded, really masc. Sweaty, a little ball sweat, a little ass funk. We d"
+    },
+    {
+     "thread_id": 28660107,
+     "date": "2021-06-05",
+     "title": "Texas Bear FATSHAMED by Indochino",
+     "context": "n store goes up to a 56 but you can get any size online. | I was pretty sure this was the Shit Brickhouse Troll, and the Indochino associate was going to measure his cocklet or something... | “ I"
+    },
+    {
+     "thread_id": 34497009,
+     "date": "2024-06-30",
+     "title": "A stranger fat-shamed me while I was grocery shopping",
+     "context": "| It had a promising start and I thought it was going to turn into another chapter in the shit brickhouse troll saga. Alas, it did not. | Datalounge people - I think our FRAU here is suggesting t"
+    }
+   ]
+  },
+  {
+   "term": "straight",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 8878,
+   "threads": 4826,
+   "first_seen": {
+    "thread_id": 29058,
+    "date": "2001-09-11"
+   },
+   "examples": [
+    {
+     "thread_id": 29058,
+     "date": "2001-09-11",
+     "title": "World Trade Center",
+     "context": "ey thought the plane had passengers. | Find out who did it and nuke their fucking country straight to hell. | It's like Pearl Harbor. I can hear F-16's flying overhead. | Hopefully it wasn"
+    },
+    {
+     "thread_id": 13587945,
+     "date": "2014-01-16",
+     "title": "Hugh Jackman is definitely gay",
+     "context": "le source. \"This comes from the mouths of Capetonian production teams. Today's post comes straight from spies in the on-set crew. Here it is...apparently one of Hollywood's best-kept secre"
+    },
+    {
+     "thread_id": 18563375,
+     "date": "2017-03-15",
+     "title": "Gossip no one in Hollywood will say out loud ~~ Part 4",
+     "context": "is the same butthurt fangirl who's been all over the Zac Efron thread screaming that he's straight. She's also prone to calling everyone \"queens\" and \"fags.\" Good riddance, troll. ******* "
+    }
+   ]
+  },
+  {
+   "term": "this will end in tears",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 68,
+   "threads": 59,
+   "first_seen": {
+    "thread_id": 15463771,
+    "date": "2015-06-12"
+   },
+   "examples": [
+    {
+     "thread_id": 15463771,
+     "date": "2015-06-12",
+     "title": "Truce Between Radical Feminists and Transwomen",
+     "context": "adFems don't want Transwomen in their restrooms and such. Can Transwomen agree to that? | This will end in tears because many of the radfems on this site don't like the fact that transwomen even EXIST. "
+    },
+    {
+     "thread_id": 30096818,
+     "date": "2022-01-16",
+     "title": "Atlantis Events’ cruise on Omicron of the Seas sails today from Miami with 5500 guys",
+     "context": "n an Atlantis Cruise. Just hot men. | The SS Petri Dish sets sail! | Eh, thin the herd. | This will end in tears. | R9 Those aren't tears | Cough...exciting and new Come aboard, we're infecting yooooouu"
+    },
+    {
+     "thread_id": 36276187,
+     "date": "2026-02-15",
+     "title": "Savannah Guthrie's Mother is Missing -Part 4- The Search for Mother Guthrie continues...",
+     "context": "ike) the gloves worn by the guy in the video… sigh, this thing is never getting solved. | This will end in tears. | "
+    }
+   ]
+  },
+  {
+   "term": "unlimited visits",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 2,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 36594766,
+    "date": "2026-07-04"
+   },
+   "examples": [
+    {
+     "thread_id": 36594766,
+     "date": "2026-07-04",
+     "title": "Long-running Datalounge jokes you never understood during all your time here",
+     "context": "traction. There were TWO prices, and the customer got to choose either the higher priced \"unlimited visits\" option, or the cheaper \"one visit and that's it\" option, which was called \"Once Around t"
+    }
+   ]
+  },
+  {
+   "term": "verificata",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "y",
+   "instances": 25,
+   "threads": 20,
+   "first_seen": {
+    "thread_id": 18354496,
+    "date": "2017-02-05"
+   },
+   "examples": [
+    {
+     "thread_id": 18354496,
+     "date": "2017-02-05",
+     "title": "What male soap actors are gay? Part 2",
+     "context": "r is a gay, but not on Days. He has a huge chocolate stick. He's out & proud! | Can I see verificata of chocolate stick an"
+    },
+    {
+     "thread_id": 32907424,
+     "date": "2023-05-11",
+     "title": "THEATRE GOSSIP #525: The “Alison Pill Will NOT be Posting in This Thread” Edition",
+     "context": "areer in the Wiz | For Audra... | Awesome, R12. | I just don't think Gavin is hung... any verificata?....It was average in HAIR but maybe he’s a grower not a shower. I remember Will Swenson "
+    },
+    {
+     "thread_id": 28559208,
+     "date": "2021-05-20",
+     "title": "What are Your Pet Peeves?",
+     "context": "o continue to post insipid phrases in every thread, believing them to be clever. Sizemeat Verificata comes immediately to mind. | Sizemeat Verificata I HATE that one | People with no sense o"
+    }
+   ]
+  },
+  {
+   "term": "verificatia",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "instances": 140,
+   "threads": 128,
+   "first_seen": {
+    "thread_id": 8595471,
+    "date": "2009-12-01"
+   },
+   "examples": [
+    {
+     "thread_id": 8595471,
+     "date": "2009-12-01",
+     "title": "Is 7 Inches, big?",
+     "context": "n intended) above average. We'll need a picture, of course, to say for sure. | We require verificatia of ten inches minimum to determine sizemeat status. | Yes. A real seven inches according "
+    },
+    {
+     "thread_id": 28428523,
+     "date": "2021-04-29",
+     "title": "Josh Duggar Arrested!",
+     "context": " But he's a wonderful Christian!!!\" | American religious people are hilarious! | Sizemeat Verificatia? | This is a terrible way to hide your homosexuality, in terms of how many kids he spawne"
+    },
+    {
+     "thread_id": 31114714,
+     "date": "2022-06-27",
+     "title": "Is Carl Nassib husband material ？",
+     "context": "n one can conclude your daddy never accepted your \"lifestyle\" | JFC, he’s unattractive. | Verificatia of sizemeat? | With that ass, no verificatia needed for me. | He's hot but straight. | He"
+    }
+   ]
+  },
+  {
+   "term": "woke",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 3,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1205,
+   "threads": 849,
+   "first_seen": {
+    "thread_id": 8289253,
+    "date": "2009-09-06"
+   },
+   "examples": [
+    {
+     "thread_id": 8289253,
+     "date": "2009-09-06",
+     "title": "I'm in the mood for some thug duck",
+     "context": "I'm in the mood for some thug duck I woke up this morning craving thug dick. Just a big ole thug to ravage my hole, but I have no i"
+    },
+    {
+     "thread_id": 34698763,
+     "date": "2024-08-21",
+     "title": "Democratic National Convention, Tuesday, Wednesday, Thursday combined thread",
+     "context": "s need to hammer that Division thing hard. That's Trump's imagined strength (Patriots vs. Woke Radical Socialist Antifas) is really his weakness. People are tired of the strife. We wan"
+    },
+    {
+     "thread_id": 35128448,
+     "date": "2024-12-30",
+     "title": "BREAKING:  Linda Lavin Dies",
+     "context": "sy neighbor. | My first favorite actress! I named my first goldfish after her, and when I woke up the next day and ran to go check on my new pet, my older brother sat me down and expla"
+    }
+   ]
+  },
+  {
+   "term": "it was popular at the time but it",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "'who gives a flying fuck",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "80s",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 2322,
+   "threads": 1706,
+   "first_seen": {
+    "thread_id": 5639558,
+    "date": "2007-11-08"
+   },
+   "examples": [
+    {
+     "thread_id": 5639558,
+     "date": "2007-11-08",
+     "title": "\"Queer Misogyny\"",
+     "context": "le, you'd know that this has been an acknowledged problem for some time. Back in the late 80s/early 90s it was discussed ALL THE TIME in gay activist circles, and all sorts of efforts"
+    },
+    {
+     "thread_id": 26574474,
+     "date": "2020-07-22",
+     "title": "Christopher Street. NYC. 1978",
+     "context": "d were replaced by cargo shorts. | Those left are now all ElderGays in their 60s, 70s and 80s ... Bugger ye rosebuds while ye may ... | Love those tube socks! | That photo looks like "
+    },
+    {
+     "thread_id": 33816979,
+     "date": "2023-12-28",
+     "title": "Celebrity insider gossip. What do you know that hasn't been printed?",
+     "context": "ut am curious. | Bruce Jenner was out in the open more than we realized. His name in the ‘80s was always associated with bad plastic surgery that was feminizing his features. Little d"
+    }
+   ]
+  },
+  {
+   "term": "as in",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 518,
+   "threads": 466,
+   "first_seen": {
+    "thread_id": 4909858,
+    "date": "2007-05-12"
+   },
+   "examples": [
+    {
+     "thread_id": 4909858,
+     "date": "2007-05-12",
+     "title": "The Closeted Hollywwod Celebs",
+     "context": "elebs Are they out to their family and friends? Do they lead relatively \"open\" gay lives. As in they have boyfriends, gay friends, even mere acquaintances know their sexuality. Or by cl"
+    },
+    {
+     "thread_id": 22789373,
+     "date": "2018-12-27",
+     "title": "ALAM WERNICK PART TWO",
+     "context": "hat I saw him at the gym. I’ve seen him there a few times and he looks the same in person as in the photos. I don’t think he can help it- he naturally looks staged, lol. He’s cartoonish"
+    },
+    {
+     "thread_id": 19166799,
+     "date": "2017-06-28",
+     "title": "The face of the most prolific Republican-spamming troll on DataLounge",
+     "context": "net? | R2, not R1. | Enough, OP. Doxxing isn't good unless the sin is *really* egregious, as in real-world impact egregious. Matt does himself enough damage with his posts here. I don't"
+    }
+   ]
+  },
+  {
+   "term": "cheryl",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 351,
+   "threads": 237,
+   "first_seen": {
+    "thread_id": 5760873,
+    "date": "2007-12-10"
+   },
+   "examples": [
+    {
+     "thread_id": 5760873,
+     "date": "2007-12-10",
+     "title": "Do you all know about this?  Probably NSFW",
+     "context": " lots and lots of holes. How interesting. Where do they keep their keys? | The drawing of Cheryl's has wavy lines on it because, as we all know, Cheryl's pussy stinks. | Look at one that"
+    },
+    {
+     "thread_id": 29846794,
+     "date": "2021-12-06",
+     "title": "Jussie Smollett Hate Crime Hoax Trial - Part 2",
+     "context": "Jussie Smollett Hate Crime Hoax Trial - Part 2 Brought to you by shady ass court artist CHERYL Cook's rendering Whew chile 🤣 PART 1 | Whew chile I love white gay wokes. | Monsieur Juic"
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "gs' Straight me , *kisses doll*, Lorna Luft (\"I was molested\"), Susan Dey, , Larrie, Nan, Cheryl, Muriel, Peg, Teacake, cak, Shitbra, Little Shitty Ann Don't forget Cane Face and Poo Sho"
+    }
+   ]
+  },
+  {
+   "term": "cockgobbler",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 104,
+   "threads": 77,
+   "first_seen": {
+    "thread_id": 14932298,
+    "date": "2015-02-07"
+   },
+   "examples": [
+    {
+     "thread_id": 14932298,
+     "date": "2015-02-07",
+     "title": "Aaron Schock, a Lawmaker Used to Attention, Draws a Little More Than He Wanted",
+     "context": "inst marriage equality and against the repeal of Don't Ask Don't Tell. Come on, NY Times! Cockgobbler Aaron Schock, OP. | Her Royal Dowager Cockgobbler Aaron Schock - R (Downton) | Schock can"
+    },
+    {
+     "thread_id": 23962720,
+     "date": "2019-05-26",
+     "title": "La Belle Cockgobbler is ON THE PROWL!",
+     "context": "La Belle Cockgobbler is ON THE PROWL! Aaron Schock’s hookup app pic surfaces Duck lips? Gurleen, wut?? | There"
+    },
+    {
+     "thread_id": 30511719,
+     "date": "2022-03-24",
+     "title": "La Belle Cockgobbler attached at the hip to Nick Topel now",
+     "context": "La Belle Cockgobbler attached at the hip to Nick Topel now Are they both outcall massage together or something"
+    }
+   ]
+  },
+  {
+   "term": "dat",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 183,
+   "threads": 169,
+   "first_seen": {
+    "thread_id": 9166640,
+    "date": "2010-04-25"
+   },
+   "examples": [
+    {
+     "thread_id": 9166640,
+     "date": "2010-04-25",
+     "title": "Dress Shoes on Male Celebrities",
+     "context": "at it, I have another question: Is datalounge's first syllable pronounced like \"date\" or \"dat\"? And no, I'm not ignoring the current thread. For the record, I think dress shoes are ug"
+    },
+    {
+     "thread_id": 22848592,
+     "date": "2019-01-04",
+     "title": "Hot Dudes in Underwear, Part 4",
+     "context": " Bryson Cornethan | Jase Stevens | Alpha | Alistair Morrell | R94 wow | Paul Marron | Who dat? | ^^^ Luis Morales | Cody Callahan | Matthew Camp | Paul Kanu | Roger Snipes | Jeff Leec"
+    },
+    {
+     "thread_id": 23126102,
+     "date": "2019-02-10",
+     "title": "Big Booty Garrett Clayton",
+     "context": "Big Booty Garrett Clayton Other thread is full. Can't get past dat ass... I want to shove three fingers in there...(to start) | She knows her best side. | W"
+    }
+   ]
+  },
+  {
+   "term": "dog fucks baby in the ass",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "y",
+   "instances": 4,
+   "threads": 3,
+   "first_seen": {
+    "thread_id": 15647454,
+    "date": "2015-08-02"
+   },
+   "examples": [
+    {
+     "thread_id": 15647454,
+     "date": "2015-08-02",
+     "title": "Sows at the trough",
+     "context": "ians everywhere makes for a happier life. | bump | OP, tl;dr. Was there smoked salmon? | \"Dog fucks baby in the ass!\" | \"Pot luck for a wedding reception permissible?\" | \"The Official Hillary Clinton Conce"
+    },
+    {
+     "thread_id": 30043342,
+     "date": "2022-02-27",
+     "title": "Best DL Thread",
+     "context": " because it was INSANE. | Once Around the Garden vs Autumn Harvest | Sows at the Trough | Dog Fucks Baby In The Ass and all the Larry King threads. | I forget what it was called by that one about Julia Rob"
+    },
+    {
+     "thread_id": 35303731,
+     "date": "2025-02-21",
+     "title": "Patient sues Kaiser Permanente, says he was touched sexually during surgery",
+     "context": " | \"He was kind of ornery\" Apparently, kind of HORNY. | Doctor fucks patient in the arm < dog fucks baby in the ass | This guy got more action than I've had all year! | Are DLer's beli"
+    }
+   ]
+  },
+  {
+   "term": "dollface thread",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 167,
+   "threads": 146,
+   "first_seen": {
+    "thread_id": 25988860,
+    "date": "2020-04-22"
+   },
+   "examples": [
+    {
+     "thread_id": 25988860,
+     "date": "2020-04-22",
+     "title": "DL:Meet Gyra the deadliest kitty of them all 🐈",
+     "context": "re, kitty cat, here, let Momma pet you….AHHHHHHHHHHHH! | How hasn't this been tagged as a Dollface Thread? | My kitteh can’t even catch moths. | Deadly dollface thread | Indeed. | Cute | That pus"
+    },
+    {
+     "thread_id": 33981105,
+     "date": "2024-02-08",
+     "title": "New Kittens!",
+     "context": "ake delivery of them early next month. Any tips, suggestions, or advice will be welcomed. Dollface thread. | Are they rescue cats? | But are they two beautiful Bengal rescue kittens? | They are b"
+    },
+    {
+     "thread_id": 34235954,
+     "date": "2024-04-14",
+     "title": "Baby Reindeer",
+     "context": "eries and thought it was amazing! | When I saw the thread title I thought this would be a dollface thread. | A bit painful to watch at times, but yes, a relatable story about abuse, loneliness, s"
+    }
+   ]
+  },
+  {
+   "term": "dyatlov right",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 16,
+   "threads": 14,
+   "first_seen": {
+    "thread_id": 23289019,
+    "date": "2019-03-03"
+   },
+   "examples": [
+    {
+     "thread_id": 23289019,
+     "date": "2019-03-03",
+     "title": "Someone requested a thread about the Dyatlov Pass Incident...",
+     "context": "o you think? I personally think it was some military exercise gone wrong... | Omg. | Omg. Dyatlov right? | “Someone Requested”... No they fucking well did not. | OMG OP this is the very first I"
+    },
+    {
+     "thread_id": 30134193,
+     "date": "2022-01-22",
+     "title": "Why are men's backsides so goddamn attractive?",
+     "context": "the back side every time. Anyone else feel the same? Omg, I think you might be gay. | Omg Dyatlov right? | Omg, R1, I think you might be right! 😆 | Women's asses are also attractive. Asses are "
+    },
+    {
+     "thread_id": 34427338,
+     "date": "2024-06-10",
+     "title": "NYT - Glen Powell",
+     "context": "trying hard to welcome friends I have yet to know | OMG! The way my jaw dropped... | OMG! Dyatlov right? | I like him. He seems refreshingly male without being obnoxious. His live scenes with w"
+    }
+   ]
+  },
+  {
+   "term": "dyatlov, right",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 3,
+   "threads": 3,
+   "first_seen": {
+    "thread_id": 26856487,
+    "date": "2020-08-31"
+   },
+   "examples": [
+    {
+     "thread_id": 26856487,
+     "date": "2020-08-31",
+     "title": "Two teen boys ‘tortured, raped and buried alive’ in Sweden",
+     "context": " boys is not known, but both are underage. The legal age of consent in Sweden is 15. OMG! Dyatlov, right? | Muslims | Yeah right...they were killed for refusing to buy drugs? Most likely they st"
+    },
+    {
+     "thread_id": 35611373,
+     "date": "2025-06-09",
+     "title": "Mysteries that we still don’t know the answer to",
+     "context": "nt into seclusion. What type of cancer Kate Middleton had. Who was Jeff Gannon fucking? | Dyatlov, right? | What’s Dyatlov, R2? | Some mysteries are simply not worth the least effort toward solv"
+    },
+    {
+     "thread_id": 36594766,
+     "date": "2026-07-04",
+     "title": "Long-running Datalounge jokes you never understood during all your time here",
+     "context": "e conversation. Even if making the most unsubstantial contribution. | I never understood \"Dyatlov, right?\" I know about the Dyatlov Pass incident but I don't get the joke here. | I need a recap "
+    }
+   ]
+  },
+  {
+   "term": "eldergay",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 373,
+   "threads": 316,
+   "first_seen": {
+    "thread_id": 11047730,
+    "date": "2011-11-20"
+   },
+   "examples": [
+    {
+     "thread_id": 11047730,
+     "date": "2011-11-20",
+     "title": "Has a sitting president ever run for re-election and not won?",
+     "context": "ip. Why don't you just help them out instead of bitching at them? It's one thing to be an eldergay, it's another to be an eldershithead. | R10, you're an idiot if you can't realize the ans"
+    },
+    {
+     "thread_id": 29192769,
+     "date": "2021-08-23",
+     "title": "Let's be things found in the home of an Eldergay",
+     "context": "Let's be things found in the home of an Eldergay I'm the Vanity Fair magazines fanned out on the coffee table. I'm the DVC collection on t"
+    },
+    {
+     "thread_id": 19492153,
+     "date": "2017-08-22",
+     "title": "Almost Like Being in Love: Judy at Carnegie Hall. Does anyone come close to this brilliant",
+     "context": "10! Truly alone in her greatness! | Or just alone r12...... | Did they save the toilet? | Eldergay thread alert. | Liza was interviewed on the Joy Behar show a couple of years ago. Joy: Wh"
+    }
+   ]
+  },
+  {
+   "term": "facts of life",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 97,
+   "threads": 70,
+   "first_seen": {
+    "thread_id": 9244193,
+    "date": "2010-05-22"
+   },
+   "examples": [
+    {
+     "thread_id": 9244193,
+     "date": "2010-05-22",
+     "title": "70s and 80s Kids:  Did you ever record something by holding the recorder up to a stereo or",
+     "context": "ckyard. Getting all frightened. | Yes, of course. NEXT! | MOM! SHHHHH! Ugh, you ruined my Facts of Life tape!! | This 70's highschooler recorded Bette Midler's \"Bicentennial\" HBO concert on a p"
+    },
+    {
+     "thread_id": 34586946,
+     "date": "2024-07-24",
+     "title": "Facts of Life DRAMA!",
+     "context": "Facts of Life DRAMA! Apparently a revival was being discussed and one of the \"girls\" threw the others u"
+    },
+    {
+     "thread_id": 23318920,
+     "date": "2019-03-07",
+     "title": "Jon Hamm",
+     "context": "Almost none can. It’s like Mr Drummond from Diffrent Strokes or any of the girls from The Facts of Life. He is and will be a relic of the Obama era. Hope he saved! | Far less likable and univer"
+    }
+   ]
+  },
+  {
+   "term": "fat whore",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 247,
+   "threads": 203,
+   "first_seen": {
+    "thread_id": 15522370,
+    "date": "2015-06-30"
+   },
+   "examples": [
+    {
+     "thread_id": 15522370,
+     "date": "2015-06-30",
+     "title": "Fat Frau county clerk resigns over gay marriage",
+     "context": "Fat Frau county clerk resigns over gay marriage Eat your feelings, you fat whore! Good for her. Give her job to some skinny queen. | Stank whore in TX still says no, gays"
+    },
+    {
+     "thread_id": 26849297,
+     "date": "2020-08-29",
+     "title": "I Want to be Underwhelmed, Again.",
+     "context": "s and had coffee and an Egg McMuffin for breakfast this morning. Ate it in the car. I’m a fat whore. | I love when Lee Grant screams \"DAAAMIAAAN!\" in Damien Omen II. A true professional. | "
+    },
+    {
+     "thread_id": 28380553,
+     "date": "2021-04-22",
+     "title": "Cruel Summer!! Thoughts? Theories?",
+     "context": "psycho. | If OP did know about the other thread, not cool OP. | OP is CANCELED. | OP is a fat whore. The original thread is linked below. | I didn’t see the other thread. I looked for one b"
+    }
+   ]
+  },
+  {
+   "term": "fat whores rejoice",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 45,
+   "threads": 42,
+   "first_seen": {
+    "thread_id": 15710670,
+    "date": "2015-08-18"
+   },
+   "examples": [
+    {
+     "thread_id": 15710670,
+     "date": "2015-08-18",
+     "title": "Pumpkin Spice Latte comes back early!",
+     "context": "Pumpkin Spice Latte comes back early! Fat whores rejoice! Oh joy. I just love standing in line behind fatasses who are ordering sugar laden drinks"
+    },
+    {
+     "thread_id": 35004585,
+     "date": "2024-11-20",
+     "title": "What would your DL-inspired rock band be called?",
+     "context": "e Tractor Cozies My Black Friend Capes In The Big Apple | Once around the garden | WHET | Fat Whores Rejoice! | The Mini-Bitches | NYC Krime Waive Defacto and the Teafakes The Had Sufficients | Read"
+    },
+    {
+     "thread_id": 34499416,
+     "date": "2024-07-01",
+     "title": "DL phrases that always make you laugh",
+     "context": "ases that always make you laugh Pint sized Jezebel Pint-sized harlot | mincing prisspot | Fat Whores Rejoice | “Gayer than an Ungaro frock in the spring”. An oldie but goody. | I like \"mincing queen"
+    }
+   ]
+  },
+  {
+   "term": "foreign trolls",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 6,
+   "threads": 5,
+   "first_seen": {
+    "thread_id": 27389815,
+    "date": "2020-11-16"
+   },
+   "examples": [
+    {
+     "thread_id": 27389815,
+     "date": "2020-11-16",
+     "title": "Datalounge-isms that make you chuckle",
+     "context": "Datalounge-isms that make you chuckle The obsession with \"foreign trolls\", and \"Boris & Natasha\". Like Russian trolls are posting on this obscure site (but maybe "
+    },
+    {
+     "thread_id": 29958080,
+     "date": "2021-12-25",
+     "title": "What is a deep, dark secret that you have?",
+     "context": "it? Did the killer tell you? | Be weary of disclosing things to DL which is swimming with foreign trolls. Use a burner account aka sock puppet like the trolls do. | And they would report the sec"
+    },
+    {
+     "thread_id": 27560002,
+     "date": "2020-12-13",
+     "title": "A violent night in America",
+     "context": "the same time. | Two new stabbings. OP be like | Who starts threads like this? Seriously? Foreign trolls? | R11 Blame it on Russia, again. Your ignorance is matched by your arrogance. | R12 You "
+    }
+   ]
+  },
+  {
+   "term": "frau",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 1092,
+   "threads": 793,
+   "first_seen": {
+    "thread_id": 6669534,
+    "date": "2008-07-03"
+   },
+   "examples": [
+    {
+     "thread_id": 6669534,
+     "date": "2008-07-03",
+     "title": "It's so strange watching \"Truth or Dare\" now;",
+     "context": "for very long. Eventually, she'll run out of people to use. | and THANK YOU FLYOVER STATE FRAU @ R6. Sweetie, in the big cities, celebrities have their minions sign something entitled "
+    },
+    {
+     "thread_id": 17620314,
+     "date": "2016-09-20",
+     "title": "Brad and Angie are no more!",
+     "context": " | I'll save my tears until another medium picks up on the story. So far, nada. | Typical frau probably thought that discipline is abuse. | They had an open relationship, so unsure if "
+    },
+    {
+     "thread_id": 22327017,
+     "date": "2018-10-22",
+     "title": "Part 17: Dangling Tendrils, Ill-Fitting Gowns, is it Time for a Style Intervention for New",
+     "context": "better part of the weekend straining your brain to make up a moniker?) Buh-bye sad little frau... | That is really trashy looking. | Jessica is such a genius stylist. I'm sure the rate"
+    }
+   ]
+  },
+  {
+   "term": "high society",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 32,
+   "threads": 23,
+   "first_seen": {
+    "thread_id": 15772168,
+    "date": "2015-09-02"
+   },
+   "examples": [
+    {
+     "thread_id": 15772168,
+     "date": "2015-09-02",
+     "title": "Which movies have the best, most quotable camp lines?",
+     "context": "mention of the Women? You know, there's a name for you ladies, but it isn't often used in high society. Outside of a kennel. | The Carol Burnett troll is back. | Dolores Claiborne"
+    },
+    {
+     "thread_id": 31426593,
+     "date": "2022-08-16",
+     "title": "Very short lived TV shows you remember, but are pretty much forgotten",
+     "context": "o the serialized format, but it was too late, and NBC pulled the plug in December 1990. | High Society (1995-96), an Absolutely Fabulous rip-off starring Mary McDonnell and Jean Smart that was"
+    },
+    {
+     "thread_id": 34268613,
+     "date": "2024-04-24",
+     "title": "Princess Grace of Monaco",
+     "context": "h Noon, The Country Girl, Dial M for Murder, Rear Window, To Catch a Thief, The Swan, and High Society. Then, at the height of her career she became a literal princess when she married Rainer "
+    }
+   ]
+  },
+  {
+   "term": "hold me, david",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 21,
+   "threads": 20,
+   "first_seen": {
+    "thread_id": 15650259,
+    "date": "2015-08-03"
+   },
+   "examples": [
+    {
+     "thread_id": 15650259,
+     "date": "2015-08-03",
+     "title": "Radical Feminists vs. Trannies",
+     "context": " Michfest begins in two days. TWO DAYS! Our last Mockfest for Michfest is almost upon us. Hold me, David. | I couldn't get through the article, as it was frankly too much inside baseball on an a"
+    },
+    {
+     "thread_id": 26926359,
+     "date": "2020-09-10",
+     "title": "Matt Bomer: \"Coming Out as Gay Cost Me Opportunities in Hollywood\"",
+     "context": " R4 you are so Africa | “They’re so Africa” will be a quote that I’ll be using IRL now. | Hold me, David. I'm Africa! | Generic looking white guy, zero presence on screen. But sure, he lost role"
+    },
+    {
+     "thread_id": 34966973,
+     "date": "2024-11-09",
+     "title": "Embarrassing crushes you’ve had",
+     "context": "Embarrassing crushes you’ve had Time to come clean. I had a crush on Bonnie Franklin. Hold me, David -- I think I'm going to hurl. | Bert Parks. What a faggot | Bryant Gumbel | Topol | Tom C"
+    }
+   ]
+  },
+  {
+   "term": "homophobia",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "y",
+   "instances": 522,
+   "threads": 400,
+   "first_seen": {
+    "thread_id": 5781159,
+    "date": "2007-12-14"
+   },
+   "examples": [
+    {
+     "thread_id": 5781159,
+     "date": "2007-12-14",
+     "title": "I miss the Gay and Straight Porn Theatres of the 80's!",
+     "context": "ese porn houses make a come back athough that seems very unlikely. Also, there wasn't the homophobia of today. Straight guys watching the movie knew gay guys were playing there too. And the "
+    },
+    {
+     "thread_id": 22691319,
+     "date": "2018-12-13",
+     "title": "Gossip No One In Hollywood Will Say Out Loud Part 16",
+     "context": "Gossip No One In Hollywood Will Say Out Loud Part 16 Homophobia in Hollywood and Fake Girlfriends for Leonardo DiCaprio at '5:00 Okay! Repeating my reque"
+    },
+    {
+     "thread_id": 22988326,
+     "date": "2019-01-23",
+     "title": "Peter Buttigieg. Who the hell is he?",
+     "context": " prefer being rimmed?” | The comments on the youtube seem rather nice and supportive. The homophobia is found only here. I like him but liking him doesn’t fit the anti-gay agenda of this sit"
+    }
+   ]
+  },
+  {
+   "term": "i am telling you now so i don",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "i condole you",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 22,
+   "threads": 22,
+   "first_seen": {
+    "thread_id": 10281755,
+    "date": "2011-03-23"
+   },
+   "examples": [
+    {
+     "thread_id": 10281755,
+     "date": "2011-03-23",
+     "title": "THE EXCLUSIVE ELIZABETH TAYLOR MEMORIAL CONDOLENCE AND MEMORY THREAD - VIPS ONLY, PLEASE",
+     "context": "lieve it!!! | Glaaaadiator!! | Welcome. I've missed you old friend. | So sorry, Cassie. | I condole you. | She was a good beard. | Ooooh, I LOVE R20's post! | SPLLLAAARRRTT! Ooops, sorry! | Iro"
+    },
+    {
+     "thread_id": 29336080,
+     "date": "2021-09-12",
+     "title": "I got banned from shopping at Nordstrom because of my high return rate.",
+     "context": "to place another order…we will see if it works. What did they say in this nasty letter? | I condole you for being found out in your little scamming operation, OP. | Fuck 'em, OP. I'm with you. "
+    },
+    {
+     "thread_id": 32360499,
+     "date": "2023-01-25",
+     "title": "Is anyone else completely depressed by the real estate market?",
+     "context": "the prices that I see. I just can't fathom how middle-class people afford things anymore. I condole you, humble bragger. | You’re being downgraded. The middle class is taking it in the ass. But"
+    }
+   ]
+  },
+  {
+   "term": "i hate him with the heat of 1000 suns",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 2,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 36555256,
+    "date": "2026-06-23"
+   },
+   "examples": [
+    {
+     "thread_id": 36555256,
+     "date": "2026-06-23",
+     "title": "DL phrases you use in real life",
+     "context": "DL phrases you use in real life I use “He sounds exhausting” and “I hate him with the heat of 1000 suns.” I also use Eldergay constantly I tell random people that I like blue, and I call people"
+    }
+   ]
+  },
+  {
+   "term": "i like the shapes that aren",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 3,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 27178119,
+    "date": "2020-10-17"
+   },
+   "examples": [
+    {
+     "thread_id": 27178119,
+     "date": "2020-10-17",
+     "title": "Lorna Luft: I Was Molested",
+     "context": ": I Was Molested What is this joke all about? Did she actually claim that? I like blue. | I like the shapes that aren't circles. | Judy was one of the most talented singers ever. She also had a lot of pain a"
+    },
+    {
+     "thread_id": 33453549,
+     "date": "2023-09-15",
+     "title": "Your most uncultured opinions",
+     "context": "talounger for over 20 years. It’s been the most incredible 20 years of pointless bliss. | I like the shapes that aren’t circles. | I love bubble gum. I love blowing bubbles and popping them. Otherwise I’m ve"
+    }
+   ]
+  },
+  {
+   "term": "i'm not a prostatute",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 2,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 29486930,
+    "date": "2021-10-10"
+   },
+   "examples": [
+    {
+     "thread_id": 29486930,
+     "date": "2021-10-10",
+     "title": "Brandon Drops Out of College",
+     "context": "don's real name. | I thought he attended collage and not college? | Is he the one of the “I’m not a prostatute” fame? | Can't you tell by his spelling here? | DREAMS AND ASPERSIONS Is this another Rya"
+    },
+    {
+     "thread_id": 36346835,
+     "date": "2026-03-18",
+     "title": "DL's fave \"not a prostatute\" is back!",
+     "context": "e to folks who reminded him that he used to fuck guys on camera for Sean Cody, he posted \"I'm not a prostatute!\" as a response. Literacy isn't Brandon's forte. Good thing he's got looks and a body. | "
+    }
+   ]
+  },
+  {
+   "term": "in the ass",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 273,
+   "threads": 252,
+   "first_seen": {
+    "thread_id": 6241309,
+    "date": "2008-03-27"
+   },
+   "examples": [
+    {
+     "thread_id": 6241309,
+     "date": "2008-03-27",
+     "title": "What exactly does the Italian curse \"fongool\" mean",
+     "context": "lian-Americanised mispronunciation of the phrase \"Va'a fare in culo\" (literally \"go do it in the ass\") often shortened to \"vaffanculo\", or just \"fongool\". | R3 is correct, but you have to ta"
+    },
+    {
+     "thread_id": 18029840,
+     "date": "2016-12-08",
+     "title": "Real Housewives of Beverly Hills, Season 7 - Part 2",
+     "context": " party. I wonder how he got in | I was bored by this episode. Doris is going to be a pain in the ass. Boy George? Respect, but could not give less of a damn. The old pop \"star\" was perfectly"
+    },
+    {
+     "thread_id": 28460245,
+     "date": "2021-05-04",
+     "title": "Theatre Gossip #419: The \"Another Opening, Another Show... Another Million Dollars\" Editio",
+     "context": "sion from 418, here's the dish on Loretta Swit as Puffer: In short: Swit was a royal pain in the ass. Total diva. Even the costume designer loathed her! She also became frust"
+    }
+   ]
+  },
+  {
+   "term": "in the know",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 41,
+   "threads": 40,
+   "first_seen": {
+    "thread_id": 10116653,
+    "date": "2011-02-01"
+   },
+   "examples": [
+    {
+     "thread_id": 10116653,
+     "date": "2011-02-01",
+     "title": "How Do You Pronounce \"Texted\"?\\ \\",
+     "context": "clearly indicate the tense. Stop trying to make \"text'd\" happen, Mary. | Well, R21, those in the know pronounce \"asked\" as \"ax'd\". | Let's ask real expert | I'm with r19. Either option f"
+    },
+    {
+     "thread_id": 16591734,
+     "date": "2016-03-09",
+     "title": "Tutorial for identifying our old unwanted Las Vegas maid's threads and posts",
+     "context": "rnatural, conspiracy theories and majick. Long, rambling, pompous posts and claims to be \"in the know\" about any subject she is posting about such as \"I'm trained in the hard sciences and kno"
+    },
+    {
+     "thread_id": 11324121,
+     "date": "2012-02-21",
+     "title": "Which male actors and celebrities are bisexual?",
+     "context": "ooney has not only long been reported to have a long term male partner in Italy by people in the know, that relationship has been the subject of online gossip blogs. | Gale Harold | Alan Cumm"
+    }
+   ]
+  },
+  {
+   "term": "it wasn",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 1665,
+   "threads": 1519,
+   "first_seen": {
+    "thread_id": 29058,
+    "date": "2001-09-11"
+   },
+   "examples": [
+    {
+     "thread_id": 29058,
+     "date": "2001-09-11",
+     "title": "World Trade Center",
+     "context": "traight to hell. | It's like Pearl Harbor. I can hear F-16's flying overhead. | Hopefully it wasn't an air traffic controller error. | Now they're saying the second plane may have been an"
+    },
+    {
+     "thread_id": 23371116,
+     "date": "2019-03-14",
+     "title": "THEATRE GOSSIP #347: \"Sondheim Disses BE MORE CHILL, Seen Wearing Yellow Shoes\" Edition",
+     "context": "aul in an easy chair). And this story has been told better in DREAMGIRLS and JERSEY BOYS. It wasn't as good as Gloria Estafan, but it was better than SUMMER. I suppose there's an audience"
+    },
+    {
+     "thread_id": 31582086,
+     "date": "2022-09-08",
+     "title": "BREAKING: The Queen Under Medical Supervision at Balmoral",
+     "context": "F, but everyone seems love the queen | She wouldn't tweet out her thoughts and prayers if it wasn't serious. | Mika's voice is shaking reporting this. | Verklempt. | Circling the drain! S"
+    }
+   ]
+  },
+  {
+   "term": "just the one, dear",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 16,
+   "threads": 16,
+   "first_seen": {
+    "thread_id": 15606371,
+    "date": "2015-07-22"
+   },
+   "examples": [
+    {
+     "thread_id": 15606371,
+     "date": "2015-07-22",
+     "title": "Marco Rubio On Trump: ‘We Already Have A President Now That Has No Class’",
+     "context": "hove it up his ass? Does someone have a water bottle handy so he can shove it up his ass? Just the one, dear? | Mario .... and Trump is still the GOP's leading candidate and you are not. Bwaaaa Haaa"
+    },
+    {
+     "thread_id": 28830852,
+     "date": "2021-07-02",
+     "title": "The Datalounge Dictionary",
+     "context": "\" These threads signify that a discussion on various real estate offerings is merited. | \"Just the one, dear?\" = You forgot to pluralize something. | Frau - women we hate because we share a lot of t"
+    },
+    {
+     "thread_id": 23865755,
+     "date": "2019-05-14",
+     "title": "New York Social Diary: Zing Into Spring 2019",
+     "context": "heips' cabernet. Hic! | Both 1964 graduates of the Sandy Dennis School of Dramatic Art. | Just the one, dear? | How best to show off a graceful set of gams — in a pair of 1980s pleather skintights, "
+    }
+   ]
+  },
+  {
+   "term": "la belle",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 58,
+   "threads": 37,
+   "first_seen": {
+    "thread_id": 15565858,
+    "date": "2015-07-12"
+   },
+   "examples": [
+    {
+     "thread_id": 15565858,
+     "date": "2015-07-12",
+     "title": "Post your favorite duets between male and female singers",
+     "context": "\"Please Read the Letter\" - Robert Plant & Alison Krauss | Patrick Fiori & Julie Zenatti - La Belle et la Bete (Beauty and the Beast) | 'Surrender To Me' - Ann Wilson & Robin Zander | Joni "
+    },
+    {
+     "thread_id": 23962720,
+     "date": "2019-05-26",
+     "title": "La Belle Cockgobbler is ON THE PROWL!",
+     "context": "La Belle Cockgobbler is ON THE PROWL! Aaron Schock’s hookup app pic surfaces Duck lips? Gurleen, w"
+    },
+    {
+     "thread_id": 19571891,
+     "date": "2017-09-04",
+     "title": "La Belle Pace shares beach body photograph",
+     "context": "La Belle Pace shares beach body photograph I'm shocked he's in such good shape, I was worried sinc"
+    }
+   ]
+  },
+  {
+   "term": "literal violence",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 142,
+   "threads": 134,
+   "first_seen": {
+    "thread_id": 15665082,
+    "date": "2015-08-06"
+   },
+   "examples": [
+    {
+     "thread_id": 15665082,
+     "date": "2015-08-06",
+     "title": "If They Remade the \"Mary Tyler Moore Show\" Today",
+     "context": "nt over his desk! | OP, your wanting to cast the stupidest person on the show as trans is LITERAL VIOLENCE!!!!!! | Eldergays can't think of much "
+    },
+    {
+     "thread_id": 29297060,
+     "date": "2021-09-07",
+     "title": "Theatre Gossip #436, Sweet Sue And Her Syncopated Transition Musicians!!",
+     "context": "6, Sweet Sue And Her Syncopated Transition Musicians!! If you hate this thread title it's LITERAL VIOLENCE!!!! Talk amongst yourselves. I'm Still Hair! | Previous Thread. | can't link i'm shut out"
+    },
+    {
+     "thread_id": 22430394,
+     "date": "2018-11-06",
+     "title": "Alok vaid Menon",
+     "context": "an military? Things don’t end up well for them at times. | He? HE? HE???? Misgendering is literal violence. Especially for those who are gender fluid. Or non-binary. Or whatever the fuck Alok is. "
+    }
+   ]
+  },
+  {
+   "term": "m telling you now so i don",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 2,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 36564575,
+    "date": "2026-06-25"
+   },
+   "examples": [
+    {
+     "thread_id": 36564575,
+     "date": "2026-06-25",
+     "title": "Suggest Titles for Muriel's Upcoming Autobiography",
+     "context": "o Muriel | Thirty Years Straight Down the Shitter, My Life with DataLounge by Muriel. | I’m Telling You Now So I Don’t Have To Tell You Later | Sugar Tits, and the Balls to Match | Die In a Grease Fire! Mur"
+    }
+   ]
+  },
+  {
+   "term": "man on the land",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 15,
+   "threads": 12,
+   "first_seen": {
+    "thread_id": 10373807,
+    "date": "2011-04-23"
+   },
+   "examples": [
+    {
+     "thread_id": 10373807,
+     "date": "2011-04-23",
+     "title": "\"Law & Order: Michfest\"",
+     "context": "he womyn district attorneys who prosecute the offenders. These are their stories. \"Pilot: Man on the Land! Festie Virgin hate-raped and killed by silent penised-person her first night on the Land"
+    },
+    {
+     "thread_id": 26213762,
+     "date": "2020-05-25",
+     "title": "White Transplant Cunt  in Central Park caught falsely reporting Black man threatening her",
+     "context": "being threatened by a man in the br “Man in the bramble” is the straight frau version of “Man on the land!” | Did she admit her shitty panties as evidence? | She had a cunt transplant? | Did the "
+    },
+    {
+     "thread_id": 36648338,
+     "date": "2026-07-21",
+     "title": "I'm thinking of opening a lesbian bar",
+     "context": "abia; Hathaway's; Radclyffe Hall; S Trojan | Trib’s | WOMB | Lizabeth's | Liquor/Lick Her Man on the Land! | New Moon | Nutloafers | Les Bos. | Sensible Shoe"
+    }
+   ]
+  },
+  {
+   "term": "man smells",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 3,
+   "threads": 3,
+   "first_seen": {
+    "thread_id": 15566036,
+    "date": "2015-07-12"
+   },
+   "examples": [
+    {
+     "thread_id": 15566036,
+     "date": "2015-07-12",
+     "title": "I get turned on by guys wearing  Topsiders",
+     "context": "orse cock and a real prep. This was before I was much aware of the kinky possibilities of man smells but I knew his topsiders were both revolting and strangely, pit-in-my-stomach compelling."
+    },
+    {
+     "thread_id": 32119590,
+     "date": "2022-12-03",
+     "title": "Do you guys like that musky scent around balls?",
+     "context": "y I don’t and can’t appreciate it, being a female who prefers women and who doesn’t like ‘man smells’ at all. Actually, I don’t stay with my sister much because I don’t like having to eat or"
+    },
+    {
+     "thread_id": 32439925,
+     "date": "2023-02-12",
+     "title": "Struggled to control myself at HS basketball game",
+     "context": "I knew I couldn't stay long. So i pocketed a couple of used jocks and retreated upstairs. Man smells arouse me to no end. I grew up on a farm, so I am used to strong, animal, alpha smells. M"
+    }
+   ]
+  },
+  {
+   "term": "maroon",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 40,
+   "threads": 34,
+   "first_seen": {
+    "thread_id": 7814343,
+    "date": "2009-04-29"
+   },
+   "examples": [
+    {
+     "thread_id": 7814343,
+     "date": "2009-04-29",
+     "title": "Rep. Virginia Foxx (R-NC): Matthew Shepherd hate crime is a hoax!",
+     "context": " crime, with multiple witnesses testifying to their anti-gay as nice freeper spin. what a maroon. | Oh, I can't wait for Matthew's mother to come in and tear this bitch a new ASSHOLE!!! "
+    },
+    {
+     "thread_id": 33679008,
+     "date": "2023-11-18",
+     "title": "Do you think Barbra’s book will do well? Chapter Two",
+     "context": "of co-stars you spent months working with? Or....Marlon Brando came to dinner, and wore a maroon track suit with white stripes down the side. WHO CARES what he wore? It wasn't a formal d"
+    },
+    {
+     "thread_id": 33595922,
+     "date": "2023-10-27",
+     "title": "THE REAL HOUSEWIVES OF BEVERLY HILLS SEASON 13.",
+     "context": " are you crazy. Dorit isn’t likable at all | Garcelle needs to get a new weave, that deep maroon always looks so tragic on any woman who wears it. Such a trashy color. Got that, Garcelle"
+    }
+   ]
+  },
+  {
+   "term": "me yike blue",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 2,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 16665559,
+    "date": "2016-03-24"
+   },
+   "examples": [
+    {
+     "thread_id": 16665559,
+     "date": "2016-03-24",
+     "title": "\"No! No. No. It's not supposed to happen this way!\"",
+     "context": "hink it's an amazing performance. | I think she did a great job. | I like Sally in movie. Me yike blue. | Yes, I can definitely see shades of Sybil in that scene. In an instant, she goes from "
+    },
+    {
+     "thread_id": 35846054,
+     "date": "2025-08-31",
+     "title": "Lorna Luft and family at The Wizard of Oz at the Sphere",
+     "context": "How many singles and when will they be released? | old Old OLD! | Wizard of Oz royalty. | Me yike blue. | Vaygush shfeer. | I was molested in a sphere. | I misspoke. I was molested BY a sphere"
+    }
+   ]
+  },
+  {
+   "term": "mighty joe biden",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 21,
+   "threads": 19,
+   "first_seen": {
+    "thread_id": 26406127,
+    "date": "2020-06-28"
+   },
+   "examples": [
+    {
+     "thread_id": 26406127,
+     "date": "2020-06-28",
+     "title": "Trump wrote “Joe Biden is shot” in a Tweet",
+     "context": "ws no bounds. | Who knows? The moron was probably trying to write \"Joe Biden is short\". | Mighty Joe Biden is now under the protection of the Secret Service. We don’t have to worry about anybody s"
+    },
+    {
+     "thread_id": 27137750,
+     "date": "2020-10-11",
+     "title": "Mighty Joe Biden Continues to Lead in Pennsylvania, Michigan and Wisconsin Part II",
+     "context": "Mighty Joe Biden Continues to Lead in Pennsylvania, Michigan and Wisconsin Part II The road to 270 elector"
+    },
+    {
+     "thread_id": 33433555,
+     "date": "2023-09-09",
+     "title": "Dem Prez Candidates Are Afraid to Take on Mighty Joe Biden",
+     "context": "Dem Prez Candidates Are Afraid to Take on Mighty Joe Biden The author asks “Why isn’t a mainstream Democrat challenging the president?” The answer i"
+    }
+   ]
+  },
+  {
+   "term": "move it along, toots",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 17,
+   "threads": 15,
+   "first_seen": {
+    "thread_id": 15401075,
+    "date": "2015-05-26"
+   },
+   "examples": [
+    {
+     "thread_id": 15401075,
+     "date": "2015-05-26",
+     "title": "The deed is done.  Bruce is officially Brucilla",
+     "context": "ecially since you've posted it on 5,000 other threads. We know you hate trans people. Now move it along, toots. | “Bruce’s kids have never seen him so happy. They just wish he would publicly start liv"
+    },
+    {
+     "thread_id": 36390944,
+     "date": "2026-04-07",
+     "title": "MS NOW—Part 73",
+     "context": "We shall have order here! | Order has been ESTABLISHED! | Have we reached 600 in Part 72? Move it along, toots! | Yes, and Pat 72 shows closed but none of my posts are showing up there. OR HERE | I've"
+    },
+    {
+     "thread_id": 31069744,
+     "date": "2022-06-20",
+     "title": "What's the best part of \"The Birds\"?",
+     "context": "tchy neighbor, Richard Deacon. He gives her the gay stink-eye and basically tells her to 'move it along, toots.' | Purely superficial reasons ala Tippi and Annie: Rod Taylor's hot body. Nice phat ass "
+    }
+   ]
+  },
+  {
+   "term": "nacreous layer of permacum",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 10,
+   "threads": 10,
+   "first_seen": {
+    "thread_id": 10055949,
+    "date": "2011-01-16"
+   },
+   "examples": [
+    {
+     "thread_id": 10055949,
+     "date": "2011-01-16",
+     "title": "Do you think that gym management are aware of the sexual activity that goes on in their gy",
+     "context": "e your money for it. | and Bally's is the worst ...everyone of them is a bathhouse. | The nacreous layer of permacum on the floor was my first clue. | Wait, really?! All gyms are like this? | please GYM ATT"
+    },
+    {
+     "thread_id": 36590612,
+     "date": "2026-07-03",
+     "title": "Patti Lupone reports:  Gay cruise denied access to Turkish ports",
+     "context": "ur ticket sweetie. | Someone needs to produce a horror movie set aboard a gay cruise. | A nacreous layer of permacum is notoriously difficult to capture on film. | Cruises are already floating toilets. Gay "
+    },
+    {
+     "thread_id": 35180005,
+     "date": "2025-01-13",
+     "title": "BREAKING NEWS: British sex worker, Bonnie Blue, fucked 1,057 guys in a SINGLE DAY!",
+     "context": "ker Lily Phillips who had been planning to break the same record in Februa I'll take your nacreous layer of permacum and raise you... \"Men who were put into groups of five had two minutes with Bonnie collec"
+    }
+   ]
+  },
+  {
+   "term": "never",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 25182,
+   "threads": 16043,
+   "first_seen": {
+    "thread_id": 3831484,
+    "date": "2006-09-19"
+   },
+   "examples": [
+    {
+     "thread_id": 3831484,
+     "date": "2006-09-19",
+     "title": "Sows at the trough",
+     "context": "s out of their chairs and huffed into that break room like it was the last food on earth! Never mind that they have no interaction with any of the vendors anyway and are in no position "
+    },
+    {
+     "thread_id": 7767894,
+     "date": "2009-04-15",
+     "title": "Ryan Seacrest",
+     "context": "personally saw Ryan kissing three playboy bunnies at once. Stay tuned! Seriously, I would never ever believe this guy ever was near vagina. I don't know whom he's fucking, but I'm sure "
+    },
+    {
+     "thread_id": 28092761,
+     "date": "2021-03-08",
+     "title": "Oprah Markle Viewing Thread",
+     "context": "t flowers. | Of course there is a separate standard for the future queen versus the 'will never be near a throne' Meghan. | What did Kate do? | Always with the layers | Kate is a CUNT |"
+    }
+   ]
+  },
+  {
+   "term": "no problem",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 305,
+   "threads": 286,
+   "first_seen": {
+    "thread_id": 8720159,
+    "date": "2010-01-03"
+   },
+   "examples": [
+    {
+     "thread_id": 8720159,
+     "date": "2010-01-03",
+     "title": "Why doesn't Tom Hanks help Meg Ryan",
+     "context": "er over a long period of time. That info didn't come directly from Meg but her family had no problem discussing Dennis. | I think Meg and Sandy Bullock would be great, absolutely great in a "
+    },
+    {
+     "thread_id": 21992024,
+     "date": "2018-09-04",
+     "title": "Part 10: Dangling Tendrils, Ill-Fitting Gowns, Is It Time for a Style Intervention for New",
+     "context": " Meghan was clearly invisible to everyone. I think it's interesting that the aristos have no problem ghosting her when she's standing right there. Someone posted that Jessica Mulroney fantas"
+    },
+    {
+     "thread_id": 19420680,
+     "date": "2017-08-09",
+     "title": "REAL HOUSEWIVES OF NEW YOR CITY SEASON 9 THREAD 7, DAHLINGS!",
+     "context": " particular when is comes to good looking guys. She threw away the hot young 24 year old, no problem. Tinsley is looking for stability, and the new guy can give it to her. A stable home, a l"
+    }
+   ]
+  },
+  {
+   "term": "omg",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1474,
+   "threads": 1287,
+   "first_seen": {
+    "thread_id": 5760873,
+    "date": "2007-12-10"
+   },
+   "examples": [
+    {
+     "thread_id": 5760873,
+     "date": "2007-12-10",
+     "title": "Do you all know about this?  Probably NSFW",
+     "context": ", erm, breathing, one. | I still think the face-hugger from Alien looks just like that. | OMG, I work for that company. | Being a doctor, I've had my hands on more pussy than most of "
+    },
+    {
+     "thread_id": 15445587,
+     "date": "2015-06-07",
+     "title": "Jon Kortajarena Parte 10",
+     "context": "m his birthday party) dancing and making out in sense 8. Yum is all I have to say. | R5 , OMG!!!!! What was that ? He is sooooo sexy ! | New thread for a new chapter. That is sorta un"
+    },
+    {
+     "thread_id": 28092761,
+     "date": "2021-03-08",
+     "title": "Oprah Markle Viewing Thread",
+     "context": "ng about Harry or the RF. SURE. | Did you hear Meghan just audibly fart? Or was it Oprah? OMG | Those high heels must be 5 inches. | Not as boring as your hastily composed thread head"
+    }
+   ]
+  },
+  {
+   "term": "once around the garden, ma",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "one visit and that",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 2,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 36594766,
+    "date": "2026-07-04"
+   },
+   "examples": [
+    {
+     "thread_id": 36594766,
+     "date": "2026-07-04",
+     "title": "Long-running Datalounge jokes you never understood during all your time here",
+     "context": "ustomer got to choose either the higher priced \"unlimited visits\" option, or the cheaper \"one visit and that's it\" option, which was called \"Once Around the Garden\" (the salad bar). The controversy "
+    }
+   ]
+  },
+  {
+   "term": "op is worse than hitler",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 19,
+   "threads": 17,
+   "first_seen": {
+    "thread_id": 15598160,
+    "date": "2015-07-20"
+   },
+   "examples": [
+    {
+     "thread_id": 15598160,
+     "date": "2015-07-20",
+     "title": "Gawker / Geithner Media Meltdown Part 3",
+     "context": " Part 3 By requwat. Part 2 at link Shit. That was \"by request.\" Sorry. | New thread go! | OP is worse than Hitler, Natasha VC and Sam Biddle's Twitter feed. | Bunp 3 | Cort Jefferson was cute. What happe"
+    },
+    {
+     "thread_id": 28830852,
+     "date": "2021-07-02",
+     "title": "The Datalounge Dictionary",
+     "context": "ear! Datalounge's response to a typo or punctuation error such as \"perforative\" in R1. | \"OP is worse than Hitler\" The OP has posted a thread on a topic that already has a thread. | “Grand maul seizure” "
+    },
+    {
+     "thread_id": 20695412,
+     "date": "2018-02-24",
+     "title": "CDC Scientist Goes Missing After Falling Ill",
+     "context": "ccine | I recently was in the hospital and everyone is critical of this year's vaccine. | OP is worse than Hitler and Ebola. | R7, elaborate on your posting. | The rate of new infections is falling. We'v"
+    }
+   ]
+  },
+  {
+   "term": "option, which was called",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 36594766,
+    "date": "2026-07-04"
+   },
+   "examples": [
+    {
+     "thread_id": 36594766,
+     "date": "2026-07-04",
+     "title": "Long-running Datalounge jokes you never understood during all your time here",
+     "context": "her the higher priced \"unlimited visits\" option, or the cheaper \"one visit and that's it\" option, which was called \"Once Around the Garden\" (the salad bar). The controversy was the OUTRAGE created when pe"
+    }
+   ]
+  },
+  {
+   "term": "partridge family",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "y",
+   "instances": 35,
+   "threads": 29,
+   "first_seen": {
+    "thread_id": 5944724,
+    "date": "2008-01-24"
+   },
+   "examples": [
+    {
+     "thread_id": 5944724,
+     "date": "2008-01-24",
+     "title": "Resolved: The 70s were the best decade for crotch-watching on television",
+     "context": "do. P.S. Don't call Mary Kate. She's no help. | Ever noticed DAvid CAssidy's bulge in the Partridge Family? He's rumored to have a HUGE dick and those tight pants really prove it. I can't believe "
+    },
+    {
+     "thread_id": 27372616,
+     "date": "2020-11-14",
+     "title": "Name this Band [Wrong Answers Only]",
+     "context": "is Danny and Barron is Chris. So the out of work Trump children can tour the country as a Partridge Family Cover band. Oh course they’ll never be able to do one of my favorites, “I’ll Meet You Hal"
+    },
+    {
+     "thread_id": 27752203,
+     "date": "2021-01-10",
+     "title": "WandaVision to premiere on Disney+ on Jan. 15th",
+     "context": "m living in settings akin to different sitcoms, such as \"The Dick van Dyke Show\" and \"The Partridge Family.\" I assume Wanda's reality-warping powers will be somehow behind these weird locales, but"
+    }
+   ]
+  },
+  {
+   "term": "pills",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 382,
+   "threads": 288,
+   "first_seen": {
+    "thread_id": 8600513,
+    "date": "2009-12-02"
+   },
+   "examples": [
+    {
+     "thread_id": 8600513,
+     "date": "2009-12-02",
+     "title": "What year did doctors begin telling women they couldn't drink or smoke during pregnancy?",
+     "context": "e tried to quit everything and eventually went back to cigarettes and pot, but stayed off pills and booze. Her child appeared to be OK when he was born, but of course there are a lot of"
+    },
+    {
+     "thread_id": 34828092,
+     "date": "2024-09-27",
+     "title": "The Official Walz/Vance Debate Thread",
+     "context": "t, r11. Vance and Republicans are utterly devoid of humor because they're miserable, sour pills. And Walz seems to be able to extract the irony, and, yes, irrational weirdness and humor"
+    },
+    {
+     "thread_id": 29656254,
+     "date": "2021-11-06",
+     "title": "At Least 8 Dead at Houston Music Festival After Crowd Surge Causes ‘Panic’",
+     "context": "D. Wonder if they will refund the ticket prices. | On Twitter there were reports of laced pills being passed around all over the place. Also, there are videos of people overwhelming sec"
+    }
+   ]
+  },
+  {
+   "term": "prancing ponies",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 22,
+   "threads": 13,
+   "first_seen": {
+    "thread_id": 6662565,
+    "date": "2008-07-02"
+   },
+   "examples": [
+    {
+     "thread_id": 6662565,
+     "date": "2008-07-02",
+     "title": "Gay hookups on the set",
+     "context": " happens quite a bit Kevin Spacey probably done it with an extra on set. | i can hear the prancing ponies coming. | much more common among lesbians. | Lee Pace fucked me. I'm crew member on the s"
+    },
+    {
+     "thread_id": 35520037,
+     "date": "2025-05-06",
+     "title": "OG's of DATALOUNGE",
+     "context": "namon Rolls. | I can barely remember last week, but I know I started on DL sometime after Prancing Ponies and before the 2008 election, so probably twenty years. | How is Let’s Roll Cinnamon Roll"
+    },
+    {
+     "thread_id": 34707253,
+     "date": "2024-08-23",
+     "title": "Let's Be Things in the DL Archive!",
+     "context": "lounge website improvement plans 2009\". | I'm Danny Thomas' glass coffee table! | I'm the prancing ponies | I'm the fixded cheeseburger. | *kisses doll* | Archives? Nothing that happens on DL isn"
+    }
+   ]
+  },
+  {
+   "term": "present hole",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 111,
+   "threads": 106,
+   "first_seen": {
+    "thread_id": 15552461,
+    "date": "2015-07-08"
+   },
+   "examples": [
+    {
+     "thread_id": 15552461,
+     "date": "2015-07-08",
+     "title": "What are somethings you do to prevent being raped?",
+     "context": "wine etc, if you left it while you powdered your nose. Always get a fresh drink. | Do not present hole. | Grandma always said \"Don't scrub down there, honey: it will at least keep the rapists "
+    },
+    {
+     "thread_id": 23250404,
+     "date": "2019-02-26",
+     "title": "Dateline Genoa City: 400 Years of Nikki Newman!",
+     "context": "s like four hundred. Waiting to see if Rey can make JaBottom pregnant too.....if Fen will present hole.....if the A word will really return to GC....and if anyone will give two shits about any"
+    },
+    {
+     "thread_id": 27187175,
+     "date": "2020-10-19",
+     "title": "Jeffrey Toobin from the New Yorker and CNN shows his dick on Zoom, gets suspended",
+     "context": " But maybe that's just me. | If this was truly an accident, they should move on. | Did he present hole? | I bet it's fat. | They will, R12. With something like this there's always the initial "
+    }
+   ]
+  },
+  {
+   "term": "pron",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 163,
+   "threads": 136,
+   "first_seen": {
+    "thread_id": 11621022,
+    "date": "2012-05-26"
+   },
+   "examples": [
+    {
+     "thread_id": 11621022,
+     "date": "2012-05-26",
+     "title": "Male celebrities that you don't buy as straight?",
+     "context": "yur's Wranglers! | Anyone who claims to be \"straight\" or is marketed as \"Straight\" in gay pron. | R10, you might enjoy this interview with Tony Randall's widow. | Zac Efron Taylor Laut"
+    },
+    {
+     "thread_id": 22482797,
+     "date": "2018-11-13",
+     "title": "Gay Porn Theaters",
+     "context": "made me a mixed tape of love songs that I still have. A sweetie, for sure. | My first gay pron experience was at the Bijou in Chicago. Saw Casey Donovan's \"Boys in the Sand.\" Talk abou"
+    },
+    {
+     "thread_id": 32024787,
+     "date": "2022-11-18",
+     "title": "Dylan covers the latest issue of UK magazine “Man About Town”",
+     "context": "alian? | Great pics | WHO????? | Pepperoni nips, I approve. | Why hasn’t he just done the Pron already? | Those tattoos and the fact that he started dating/fucking women despite claimi"
+    }
+   ]
+  },
+  {
+   "term": "question troll",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 4,
+   "threads": 3,
+   "first_seen": {
+    "thread_id": 30975469,
+    "date": "2022-06-05"
+   },
+   "examples": [
+    {
+     "thread_id": 30975469,
+     "date": "2022-06-05",
+     "title": "I've been reading about the health benefits of all types of nuts",
+     "context": "e swayed me from my true destiny? Will I start to care when somebody calls me the \"honest question troll\"? So many things to wonder about. ENLIGHTEN ME :-) PeaNUTS Can Help Prevent Genetic “Mist"
+    },
+    {
+     "thread_id": 32343598,
+     "date": "2023-01-21",
+     "title": "Click here to see the best-looking person of all time!",
+     "context": "inness Book Of World Records as the most beautiful person ever. | 1995 R34. | I think the question troll is back at large. Just an observation. He was always SO annoying. | He's the worst thing "
+    },
+    {
+     "thread_id": 36577952,
+     "date": "2026-06-29",
+     "title": "Did the Tin Man & Scarecrow have penises?",
+     "context": " penises, but it was the witch who had the basket. | You know what Lorna would say. | The question troll returns. He won’t be missed. | I have always had a secret desire to backdoor Mike Pence, "
+    }
+   ]
+  },
+  {
+   "term": "rites of spring",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "running gag",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 17,
+   "threads": 15,
+   "first_seen": {
+    "thread_id": 9293547,
+    "date": "2010-06-08"
+   },
+   "examples": [
+    {
+     "thread_id": 9293547,
+     "date": "2010-06-08",
+     "title": "Barbara Bush",
+     "context": " | To be honest, I really know of her from her terrible assessment of Katrina victims/ DL running gag. I know she's a cunt, I do. But can somebody share with me her history of cuntitude? | Ro"
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "ittle Shitty Ann Don't forget Cane Face and Poo Shoes! Also, graxy. | I like blue. | Is a running gag still a running gag if no uses it anymore? If not, you can strike everything from this li"
+    },
+    {
+     "thread_id": 26663724,
+     "date": "2020-08-04",
+     "title": "Marlo Thomas in \"That Girl\"",
+     "context": " discusses creating \"That Girl\" | So is the DL obsession with Marlo Thomas being a cunt a running gag, or was there a legitimate reason for it? I've always wondered, because I like her, and w"
+    }
+   ]
+  },
+  {
+   "term": "s a joke i don",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s lopsided tits and irene cara",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s new year",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 6,
+   "threads": 6,
+   "first_seen": {
+    "thread_id": 12769101,
+    "date": "2013-05-11"
+   },
+   "examples": [
+    {
+     "thread_id": 12769101,
+     "date": "2013-05-11",
+     "title": "I am a Datalounge Webmaster",
+     "context": "have 6 cats. Any questions, bitches? I'll never forgive you for deleting my Bea Benadaret's New Year's Eve Party thread. That is all. | Yeah. I do have a question. Why is DL now allowing thi"
+    },
+    {
+     "thread_id": 29993857,
+     "date": "2021-12-31",
+     "title": "Hot Black Dudes 2022 🔥",
+     "context": " pose? | Zeros | Alpha | R24 is a perfect specimen of a gorgeous man. | Let’s be Marshall’s New Year’s resolutions. #1 shoot a video going from completely soft to completely hard | Perfect |"
+    },
+    {
+     "thread_id": 35116986,
+     "date": "2024-12-26",
+     "title": "How will DLer’s be celebrating New Years Eve?",
+     "context": "she will go home to her apartment and we will talk on the phone while watching Dick Clark's New Year's Rockin' Eve and try to figure out who the fuck those people are. | Get together with a "
+    }
+   ]
+  },
+  {
+   "term": "s off buying hellman",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "smell her",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 29,
+   "threads": 28,
+   "first_seen": {
+    "thread_id": 15477187,
+    "date": "2015-06-16"
+   },
+   "examples": [
+    {
+     "thread_id": 15477187,
+     "date": "2015-06-16",
+     "title": "Would you ever stay in a dirty cheap motel while traveling?",
+     "context": "irty cheap motel while traveling? I only stay at hotels owned under the Hilton portfolio. Smell her! | Awwww. OP thinks Hilton is glamorous and likely has never been in one. | No dirty, but"
+    },
+    {
+     "thread_id": 26681497,
+     "date": "2020-08-06",
+     "title": "Words you never hear straight guys say",
+     "context": "eply. | Lovely | Divine! \"my potato salad recipe\" Hisssssssss!!!! Miss Thing Gurlina Well smell her! Mauve/Puce/Cerulian [TBH I rarely hear gay men say these words. They're mostly things I'"
+    },
+    {
+     "thread_id": 35981683,
+     "date": "2025-10-24",
+     "title": "Video of Britney driving erratically, getting high, and looking like shit",
+     "context": "ver? It was a little nerve-wracking to watch. At least she had her headlights on. | I can smell her nappy pussy…. | I love it when dear Alberta makes an appearance. | It's Judy all over aga"
+    }
+   ]
+  },
+  {
+   "term": "so young",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 246,
+   "threads": 221,
+   "first_seen": {
+    "thread_id": 7311498,
+    "date": "2008-12-14"
+   },
+   "examples": [
+    {
+     "thread_id": 7311498,
+     "date": "2008-12-14",
+     "title": "San Francisco in the 70s",
+     "context": ". What was so heartbreaking is that most of my friends back then are long gone. They died so young. | Read Jack Fritscher's \"Gay San Francisco: Eyewitness Drummer,\" a memoir of his experie"
+    },
+    {
+     "thread_id": 31582086,
+     "date": "2022-09-08",
+     "title": "BREAKING: The Queen Under Medical Supervision at Balmoral",
+     "context": "athbed. If he was in CA the distance would have made it easy for him to just stay away. | So young .Gone too soon! | Did I hear right, that the PM was told during the statement, and he lef"
+    },
+    {
+     "thread_id": 30740206,
+     "date": "2022-04-30",
+     "title": "Naomi Judd is DEAD TO ME",
+     "context": " on suddenly and if it’s bad enough, I could see acting on it very quickly. It’s scary. | So young! | The Judds were to be inducted into the Country Music Hall of Fame tomorrow. | Poor "
+    }
+   ]
+  },
+  {
+   "term": "special",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 2586,
+   "threads": 2086,
+   "first_seen": {
+    "thread_id": 5580719,
+    "date": "2007-10-24"
+   },
+   "examples": [
+    {
+     "thread_id": 5580719,
+     "date": "2007-10-24",
+     "title": "Jeremy Northam married....to a woman??",
+     "context": " go r5! | \"he's billed way down on The Tudors.\" Well he comes at the end of the cast in a special position doesn't he? | about four years ago my bf popped into a bar on E. 4th St. for a b"
+    },
+    {
+     "thread_id": 34828092,
+     "date": "2024-09-27",
+     "title": "The Official Walz/Vance Debate Thread",
+     "context": "ing asylum seekers with people coming from insane asylums, I would hope that Walz makes a special appeal to Jewish voters by educating the debate audience that, because the asylum law was"
+    },
+    {
+     "thread_id": 22439885,
+     "date": "2018-11-07",
+     "title": "Part 21: Dangling Tendrils - All Things Meghan Markle",
+     "context": "t their crazed desire for all things Meghan makes her somewhat interesting. She must be a special lady to occupy so much space in the fat fraus heads. | R6 - is that what they used to cal"
+    }
+   ]
+  },
+  {
+   "term": "t get fucked because they",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 2,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 35116392,
+    "date": "2024-12-26"
+   },
+   "examples": [
+    {
+     "thread_id": 35116392,
+     "date": "2024-12-26",
+     "title": "Which DL obsessions leave you bemused?",
+     "context": "orothy Kilgallen. WTF??? 2. The Golden Girls | The fangirl shit is straight cunts who can't get fucked because they're so ugly, their vages stink like roadkill and rotten fish | Farms markets | Madonna as "
+    }
+   ]
+  },
+  {
+   "term": "t poo shoes connected to the bellagio? that",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "t think i",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 402,
+   "threads": 376,
+   "first_seen": {
+    "thread_id": 5760873,
+    "date": "2007-12-10"
+   },
+   "examples": [
+    {
+     "thread_id": 5760873,
+     "date": "2007-12-10",
+     "title": "Do you all know about this?  Probably NSFW",
+     "context": "in front of my eyes so that I could only see the top of the page. I'm still safe. | I don't think I've ever seen a real life vagina in my life, with the possible exception at birth, but the"
+    },
+    {
+     "thread_id": 26169758,
+     "date": "2020-05-18",
+     "title": "THEATRE GOSSIP #390: \"Quiet Does Not Rhyme With Riot, Not Really\" Edition",
+     "context": "find that discussion of trivial matters helps keep me sane at a time like this, and I don't think I'm alone in that. | By the way, what is that image posted by the OP? Looks like a producti"
+    },
+    {
+     "thread_id": 16450531,
+     "date": "2016-02-09",
+     "title": "The Herbert Ross Troll Part \"10\"",
+     "context": "mething even I knew not to bring up when talking to a mentor): \"The Sunshine Boys\". I don't think I have ever seen it. | Speaking of... remember the rumors of Joan Hackett and Marsha Mason "
+    }
+   ]
+  },
+  {
+   "term": "the miracle worker",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 13,
+   "threads": 11,
+   "first_seen": {
+    "thread_id": 15716287,
+    "date": "2015-08-19"
+   },
+   "examples": [
+    {
+     "thread_id": 15716287,
+     "date": "2015-08-19",
+     "title": "Cast Taye Diggs In A New Successful Broadway Role!",
+     "context": "title role in ANNIE. | AGNES OF GOD as the young novitiate | Helen Keller in a revival of THE MIRACLE WORKER | How did he miss out on The Wiz? Does he have other TV commitments? | SAINT JOAN | Eliza"
+    },
+    {
+     "thread_id": 20556174,
+     "date": "2018-02-03",
+     "title": "Mid 1950's to Mid 60's *** STARLETS *** STARLETS *** STARLETS ***",
+     "context": "mine in conversation told Douglas Carter Beane that Suzanne Pleshette played Broadway in \"The Miracle Worker\" He said, \"She found all the laughs.\" | You’re quite a number, dollface. | I think it was"
+    },
+    {
+     "thread_id": 33670162,
+     "date": "2023-11-15",
+     "title": "Whom Do You Consider The Greatest Kid Actor  In Movie History? Not TV. Repeat: No TV",
+     "context": "and had \"The Bad Seed\" signed. But I have to vote for Patty Duke who I also met and have \"The Miracle Worker\" signed. | Dean Stockwell was great in \"The Boy with Green Hair\" and \"The Secret Garden.\""
+    }
+   ]
+  },
+  {
+   "term": "thoughts and prayers",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 145,
+   "threads": 135,
+   "first_seen": {
+    "thread_id": 15475617,
+    "date": "2015-06-16"
+   },
+   "examples": [
+    {
+     "thread_id": 15475617,
+     "date": "2015-06-16",
+     "title": "Mississippi LGBT org’s founder resigns amid trans controversy",
+     "context": "f its founder and executive director, Jeff White. “We ask that you please keep us in your thoughts and prayers as we work through picking up the pieces over the coming weeks,” Mississippi Gulf Coast R"
+    },
+    {
+     "thread_id": 31582086,
+     "date": "2022-09-08",
+     "title": "BREAKING: The Queen Under Medical Supervision at Balmoral",
+     "context": " may not all love the BRF, but everyone seems love the queen | She wouldn't tweet out her thoughts and prayers if it wasn't serious. | Mika's voice is shaking reporting this. | Verklempt. | Circling t"
+    },
+    {
+     "thread_id": 23222981,
+     "date": "2019-02-23",
+     "title": "LA anchor overdoses on meth while being fisted",
+     "context": " from pouring cocaine on your genitals. He went out playing hard, that much is certain. | Thoughts and prayers | At least he d"
+    }
+   ]
+  },
+  {
+   "term": "too young",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 322,
+   "threads": 286,
+   "first_seen": {
+    "thread_id": 7026363,
+    "date": "2008-09-29"
+   },
+   "examples": [
+    {
+     "thread_id": 7026363,
+     "date": "2008-09-29",
+     "title": "Ari Shapiro from NPR on Lehrer right now",
+     "context": "E most annoying nasal voice. | He comes across as uber-pretentious. | My heavens, they're TOO YOUNG to get married! | Didn't he used to date Walter Brennan? | He is on the left, R18. Not cu"
+    },
+    {
+     "thread_id": 21275895,
+     "date": "2018-05-25",
+     "title": "Let's be 1978",
+     "context": "l's eggs | I’m 19 days old and still in an incubator. | I was just born.. | You gurls are too young to play. | I was conceived in September. | Oh, God - I'm now the oldest person left stand"
+    },
+    {
+     "thread_id": 15872043,
+     "date": "2015-09-27",
+     "title": "Herbert Ross",
+     "context": " fun. Have said many times how much I loved Winona Ryder (whom Herbert wanted but she was too young to pull off the baby stuff). Loved Rosanna Arquette who took my hand and put it on her gr"
+    }
+   ]
+  },
+  {
+   "term": "why are straight men so stupid",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 2,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "*kisses doll",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 11,
+   "threads": 11,
+   "first_seen": {
+    "thread_id": 11264308,
+    "date": "2012-02-02"
+   },
+   "examples": [
+    {
+     "thread_id": 11264308,
+     "date": "2012-02-02",
+     "title": "Jill learns about Periods!",
+     "context": " Is it just me, or does the first 10 seconds of the YouTube video seem like it's what the *kisses doll* gi"
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "I need clarification on some Datalounge 'running gags' Straight me , *kisses doll*, Lorna Luft (\"I was molested\"), Susan Dey, , Larrie, Nan, Cheryl, Muriel, Peg, Teacake, "
+    },
+    {
+     "thread_id": 34707253,
+     "date": "2024-08-23",
+     "title": "Let's Be Things in the DL Archive!",
+     "context": "ny Thomas' glass coffee table! | I'm the prancing ponies | I'm the fixded cheeseburger. | *kisses doll* | Archives? Nothing that happens on DL isn’t regurgitated regularly. | I'm the little th"
+    }
+   ]
+  },
+  {
+   "term": "a wise gary morton",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 35527667,
+    "date": "2025-05-09"
+   },
+   "examples": [
+    {
+     "thread_id": 35527667,
+     "date": "2025-05-09",
+     "title": "Why didn’t Senor Wences have more leading man roles?",
+     "context": "ee Marvin (Cat Ballou), Rock Hudson (Ice Station Zebra) and Cliff Robertson (Charly). But a wise Gary Morton talked him out of accepting them. | Taco flavored kisses!!! | Butter | Pink | He frighten"
+    }
+   ]
+  },
+  {
+   "term": "alt-right",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 95,
+   "threads": 64,
+   "first_seen": {
+    "thread_id": 16847562,
+    "date": "2016-05-01"
+   },
+   "examples": [
+    {
+     "thread_id": 16847562,
+     "date": "2016-05-01",
+     "title": "The unfortunate SJW Trigglypuff (Cora Segal) and her accomplished erudite father, Charles ",
+     "context": "ege girl are hilarious. I remember a thread we had a long time ago where all these little alt-right cockroaches just freaked the fuck out at being pegged as being obsessed over this girl. N"
+    },
+    {
+     "thread_id": 21042628,
+     "date": "2018-04-21",
+     "title": "Hart Family Crash - Pt 6 - Pedal to the Metal cont.",
+     "context": "ere There doesn't need to be a part 6 to this thread. It's the same three people from the alt-right troll farm that keep feeding it. Take it to a blog. | Nacho, is that you? | These poor ki"
+    },
+    {
+     "thread_id": 24687860,
+     "date": "2019-09-20",
+     "title": "I'm the \"Angela\" at CDAN. AMA (provided it's funny)",
+     "context": "nality. | [R3] I'm only here to debunk the blind items and have fun at the expanse of the alt-right crowd there. Sure, I was a regular a few years ago, when it was just a gossip blog with a"
+    }
+   ]
+  },
+  {
+   "term": "are italians/ greeks/ poles// irish actually white",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "y",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "barbara, please",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 10,
+   "threads": 10,
+   "first_seen": {
+    "thread_id": 33516797,
+    "date": "2023-10-03"
+   },
+   "examples": [
+    {
+     "thread_id": 33516797,
+     "date": "2023-10-03",
+     "title": "How many people do you think post here regularly on any given day?",
+     "context": "y when the site has problems/errors and rejects your postings for no reason whatsoever. | Barbara, please!! | ...... | Reddit is a poor predictor of size. That is unless there’s evidence to the c"
+    },
+    {
+     "thread_id": 35812571,
+     "date": "2025-08-18",
+     "title": "What things are extremely funny to dataloungers",
+     "context": " \"Buck never would have...\" Buck never would have GOTTEN the exact word sequence wrong. | Barbara, please! | Queen Camilla looks like a horse! Many people find this hilarious. Do I? Neigh. | R14 "
+    },
+    {
+     "thread_id": 34333997,
+     "date": "2024-05-13",
+     "title": "Faye Dunaway got hounded for autographs while at the Nice airport on her way to Cannes",
+     "context": "re her fans. They're life and death to her, baby! They're the ones who really MADE HER! | Barbara, please... | People holding photos with her face on them don’t just wander the airports. This was"
+    }
+   ]
+  },
+  {
+   "term": "be nice",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 285,
+   "threads": 268,
+   "first_seen": {
+    "thread_id": 6736150,
+    "date": "2008-07-18"
+   },
+   "examples": [
+    {
+     "thread_id": 6736150,
+     "date": "2008-07-18",
+     "title": "Tonight's 20/20, John Stossel confronts \"America's War On Sex\"",
+     "context": "ce crackdowns on private behavior between consenting adults. I hope I'm not wrong - would be nice if he actually demonstrates he's the libertarian he claims to be. | ^^\"often\" Sorry, I'm "
+    },
+    {
+     "thread_id": 22789373,
+     "date": "2018-12-27",
+     "title": "ALAM WERNICK PART TWO",
+     "context": "me? I fucked the manson family hun... HE LOOKS FUN AS A BUTTON TAILED BUNNY IN THAT PIC | be nice, He is still just a kid, living large....enjoying havin the world as his feet......like M"
+    },
+    {
+     "thread_id": 20760613,
+     "date": "2018-03-06",
+     "title": "Hollywood Lesbians Part 2",
+     "context": " more about that? I think she's really beautiful and she does kind of ping. Also it would be nice to get some dish on some new blood and not just the usual suspect's. | Apparently she is "
+    }
+   ]
+  },
+  {
+   "term": "best friend, aka",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "bonnie and clyde",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 17,
+   "threads": 14,
+   "first_seen": {
+    "thread_id": 10705672,
+    "date": "2011-08-03"
+   },
+   "examples": [
+    {
+     "thread_id": 10705672,
+     "date": "2011-08-03",
+     "title": "Did Mommie Dearest *really* ruin Faye Dunaway's career?",
+     "context": "h. | Faye had burnt too many bridges. By bridges, I mean blonde Aryan children! | Watched Bonnie and Clyde the other night. She was amazing and incredibly beautiful. What a fall from that to Mommy"
+    },
+    {
+     "thread_id": 35792165,
+     "date": "2025-08-11",
+     "title": "I Finally Watched Chinatown (1974). I Don't Understand Its Acclaim",
+     "context": "lieve What is a great movie? LA Confidential. So much better than Chinatown. | Aside from Bonnie and Clyde, Faye Dunaway seems to play the same character in every movie. There were times during Ch"
+    },
+    {
+     "thread_id": 28726142,
+     "date": "2021-06-15",
+     "title": "People You Are Shocked Are Still Alive",
+     "context": " Liz Sheridan with James Dean | R8 Estelle Harris was very deserving of her Oscar win in \"Bonnie And Clyde\", but more than that, I LOVE her as the haughty cunt sister-in-law in \"For Pete's Sake\". "
+    }
+   ]
+  },
+  {
+   "term": "buck",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 391,
+   "threads": 285,
+   "first_seen": {
+    "thread_id": 5944724,
+    "date": "2008-01-24"
+   },
+   "examples": [
+    {
+     "thread_id": 5944724,
+     "date": "2008-01-24",
+     "title": "Resolved: The 70s were the best decade for crotch-watching on television",
+     "context": " did he become obese? | :-) Gil, his fat balls and thick penis and his atrocious TV show \"Buck Rogers\" were 1979, so he makes the cut. He did later become obese, but has had surgery an"
+    },
+    {
+     "thread_id": 30972486,
+     "date": "2022-06-04",
+     "title": "The Official Queen's Platinum Jubilee Viewing Party Thread - Part III",
+     "context": "III As requested in Part II! Must go out this evening, anyone watching the Big Concert at Buck House . . . keep us informed. | Will Meg. in super short dress(cauz' I have legs for days"
+    },
+    {
+     "thread_id": 29297060,
+     "date": "2021-09-07",
+     "title": "Theatre Gossip #436, Sweet Sue And Her Syncopated Transition Musicians!!",
+     "context": "question. When did the Broadway lose the side advertising space? I think it's charming. | Buck would never cay-uh about a thread like this! | Those ornery subscribers of course just ga"
+    }
+   ]
+  },
+  {
+   "term": "can mean",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 22,
+   "threads": 18,
+   "first_seen": {
+    "thread_id": 10623033,
+    "date": "2011-07-08"
+   },
+   "examples": [
+    {
+     "thread_id": 10623033,
+     "date": "2011-07-08",
+     "title": "What Is 'Smelly Hair Syndrome?'",
+     "context": "ortunate people stricken with a condition known as \"Smelly Hair Syndrome,\" a bad hair day can mean relationship problems, taunts from coworkers and even expulsion from school. Consider the"
+    },
+    {
+     "thread_id": 31234933,
+     "date": "2022-07-15",
+     "title": "It's \"CHAMPING at the bit\" not CHOMPING!",
+     "context": "| Wait -- I thought of another one: it's QUASH, not SQUASH. Those are both real words and can mean basically the same thing. FOUNDERED, not FLOUNDERED Again, both real words bit with simil"
+    },
+    {
+     "thread_id": 20404897,
+     "date": "2018-01-13",
+     "title": "What's it like living in Manhattan?",
+     "context": "e on this wonderful borough If you're rich - wonderful. If you're poor - hell. | And poor can mean earning a 6-figure salary. | I LOVE it! I've been here since I graduated HS in '81, and l"
+    }
+   ]
+  },
+  {
+   "term": "celebrity",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1662,
+   "threads": 1288,
+   "first_seen": {
+    "thread_id": 5702992,
+    "date": "2007-11-24"
+   },
+   "examples": [
+    {
+     "thread_id": 5702992,
+     "date": "2007-11-24",
+     "title": "Name household name UK celebrities who couldn't get arrested in the US",
+     "context": "ans have no fucking taste. | Champagne for Lulu! Kylie certainly has a different level of celebrity in the UK than she does in the US. I saw a fucking brilliant Kylie exhibit at the V & A t"
+    },
+    {
+     "thread_id": 35336423,
+     "date": "2025-03-02",
+     "title": "OFFICIAL THREAD:  Oscars 2025",
+     "context": "n't even know she had a a few years long relationship with a woman. Yet, when some z list celebrity starts dating the same sex, or even the opposite, the news and internet forums are full o"
+    },
+    {
+     "thread_id": 16212876,
+     "date": "2015-12-22",
+     "title": "offering up some of my celebrity dirt",
+     "context": "offering up some of my celebrity dirt I've been lurking this site for years, and never felt the desire to really offer up "
+    }
+   ]
+  },
+  {
+   "term": "cream of the crop",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 8,
+   "threads": 8,
+   "first_seen": {
+    "thread_id": 15505986,
+    "date": "2015-06-25"
+   },
+   "examples": [
+    {
+     "thread_id": 15505986,
+     "date": "2015-06-25",
+     "title": "Being a virgin: would you be ashamed of being a virgin at age 23",
+     "context": " the Virginia Tech massacre & being bullied? Did you talk to her about which field is the cream of the crop? You worry about everything. Maybe if you took it down a few notches you'd find a guy. | "
+    },
+    {
+     "thread_id": 28928432,
+     "date": "2021-07-16",
+     "title": "Lets Chat about  DC",
+     "context": "est place to be, the Metro the cleanest, the bars, the people, the best, tippity-top, the cream of the crop, top drawer, special. It's the international epicenter of self-satisfaction, of patting o"
+    },
+    {
+     "thread_id": 33634901,
+     "date": "2023-11-05",
+     "title": "How much would you pay to get rid of Greg?",
+     "context": " is simple. Curiosity killed the cat lookin ass cunt. Teacake, we’re not dealing with the cream of the crop, here. You are addressing a number of people with learning disabilities. I appreciate you"
+    }
+   ]
+  },
+  {
+   "term": "darkest flyoverstan",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "darkest peru",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "delicate, some would say flower-like",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "draining pasta",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 9,
+   "threads": 8,
+   "first_seen": {
+    "thread_id": 29478378,
+    "date": "2021-10-08"
+   },
+   "examples": [
+    {
+     "thread_id": 29478378,
+     "date": "2021-10-08",
+     "title": "To Drain Pasta or Not?",
+     "context": "u know what? I use soap on my cast iron sometimes, too. | Italians usa a scolapasta. | If draining pasta makes me middle class I oughta start with that, I'll climb socially! | Only Americans use"
+    },
+    {
+     "thread_id": 29964475,
+     "date": "2021-12-26",
+     "title": "Things you will never hear a Datalounger say",
+     "context": "hank you. | “Meryl Streep and Glenn Close? Never heard of them.” | “I have no opinions on draining pasta.” | “I LOVE Sarah Jessica Parker” | “Cheryl! Your pussy smells like a field of spring flo"
+    },
+    {
+     "thread_id": 32533798,
+     "date": "2023-02-28",
+     "title": "What things, concepts or people exist only in Dataloungeland?",
+     "context": "in, bewilderment or confusion in the outside world. Black Hollywood elite takeover. | Not draining pasta | Bai Ling on the roof | size meat | the quest for defining the perfect ratio of booty. |"
+    }
+   ]
+  },
+  {
+   "term": "fat whores, rejoice",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 4,
+   "threads": 4,
+   "first_seen": {
+    "thread_id": 29737521,
+    "date": "2021-11-18"
+   },
+   "examples": [
+    {
+     "thread_id": 29737521,
+     "date": "2021-11-18",
+     "title": "Google Searches That Come Right Back to Datalounge",
+     "context": "rld Trade Center is an insatiable bottom | \"Kisses doll\" | Faye Dunaway-Jane Fonda feud | Fat whores, rejoice! | My pussy stinks. - Cheryl | Laundrymatt Damont | \"Oh, Berry! It's too big!\" | \"Sows at"
+    },
+    {
+     "thread_id": 34611321,
+     "date": "2024-07-30",
+     "title": "Ozempic-like weight loss drugs may protect against Alzheimer's",
+     "context": "ients with Type 2 diabetes. Type 2 diabetes is a known risk factor for the disease. (AKA: Fat whores, rejoice) | Inflammation of any kind ( as come from eating high unhealthy foods when obese), is tu"
+    },
+    {
+     "thread_id": 34727743,
+     "date": "2024-08-28",
+     "title": "Frugal Friday for diners on a budget",
+     "context": "Frugal Friday for diners on a budget Lady makes her own \"Chinese Buffet\" for under $30. Fat whores, rejoice!! This lady's dedication to cooking is impressive. It must have taken ages to prepare all"
+    }
+   ]
+  },
+  {
+   "term": "flower drum song",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 9,
+   "threads": 9,
+   "first_seen": {
+    "thread_id": 12303369,
+    "date": "2013-01-03"
+   },
+   "examples": [
+    {
+     "thread_id": 12303369,
+     "date": "2013-01-03",
+     "title": "James Shigeta - Gay?",
+     "context": "0s. Won as a vocalist on \"Ted Mack's Amateur Hour.\" Starred in two major movie musicals: \"Flower Drum Song\" and the major bomb \"Lost Horizon.\" I can't find any evidence that he married or had kids"
+    },
+    {
+     "thread_id": 35829936,
+     "date": "2025-08-25",
+     "title": "Records your parents had",
+     "context": "mo, Henry Mancini, Nat King Cole, Barbra Streisand) and Broadway musicals (South Pacific, Flower Drum Song, Oklahoma, Cabaret etc.), classics (my favorites: Nutcracker and Peter and the Wolf). The"
+    },
+    {
+     "thread_id": 27360124,
+     "date": "2020-11-12",
+     "title": "Songs about dongs.",
+     "context": "! | Detachable Penis by King Missile | For those of us who fancy Asian men, Pat Suzuki in FLOWER DRUM SONG's 'Grant Avenue, singing Dong Dong You're in Hong Kong Having yourself a time | Grace Sli"
+    }
+   ]
+  },
+  {
+   "term": "from north",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 62,
+   "threads": 48,
+   "first_seen": {
+    "thread_id": 21812719,
+    "date": "2018-08-09"
+   },
+   "examples": [
+    {
+     "thread_id": 21812719,
+     "date": "2018-08-09",
+     "title": "Olive Skinned Scandinavians",
+     "context": "RGE hands). (Think, a young, sun-kissed Perry King.) | Is Scandinavian halitosis distinct from North American halitosis? | Yes, OP, it's like a light olive skin. I (Norwegian/Danish) have lo"
+    },
+    {
+     "thread_id": 30379713,
+     "date": "2022-03-03",
+     "title": "Sexy Naked or Nearly Naked Men Part II - The Disappearing",
+     "context": "4 - sometimes it’s hard to tell on DL! But I wouldn’t say that they’re straight - they’re from North Bondi Surf Club in Sydney which is famously gay and gay friendly. North Bondi is also the"
+    },
+    {
+     "thread_id": 27686411,
+     "date": "2021-01-01",
+     "title": "Do Non-Southern White People not know about Sweet Potato Pie?",
+     "context": " used to travel a lot . | Sweet potatoe pie is old news it’s all about ube pie now. | I'm from North Carolina and I always despised sweet potatoes (aka yams) in every form, even as a child. "
+    }
+   ]
+  },
+  {
+   "term": "from the movie muriel",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "get ahold of yourself",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 2,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 11589354,
+    "date": "2012-05-14"
+   },
+   "examples": [
+    {
+     "thread_id": 11589354,
+     "date": "2012-05-14",
+     "title": "Travolta says  Gay Jews run Hollywood...",
+     "context": ".did they eat the burgers or not? Who was the chef preparing them for? | Blanche, please! Get ahold of yourself! | Blanche, please! Get ahold of yourself! | Let's see plaintiff is a prostitute. Refuses"
+    }
+   ]
+  },
+  {
+   "term": "golden girls",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 444,
+   "threads": 304,
+   "first_seen": {
+    "thread_id": 6060076,
+    "date": "2008-02-19"
+   },
+   "examples": [
+    {
+     "thread_id": 6060076,
+     "date": "2008-02-19",
+     "title": "Stop calling them our leaders...",
+     "context": "d rather come here and complain than take back the country. Now if you will excuse me The Golden Girls is coming on and in this one Blance is extra slutty. | You're right, OP, and that's why i"
+    },
+    {
+     "thread_id": 30694397,
+     "date": "2022-04-22",
+     "title": "Fears surging crime in New York could ‘frighten away’ desperately needed tourists",
+     "context": "ks stumbling away from bars, and he probably was one. | I'm reminded of an episode of THE GOLDEN GIRLS when Blanche gets engaged and is all giddy about honeymooning in NYC "
+    },
+    {
+     "thread_id": 32744651,
+     "date": "2023-04-06",
+     "title": "Jeopardy! #37",
+     "context": "nd, I had no idea that the answer to FJ was rhinestones. Talk about obscure. | Be Arthur, Golden Girls, And Then There's Mod... Tonight's Jeopardy was sponsored by Brian and the DL! | Honestly"
+    }
+   ]
+  },
+  {
+   "term": "how very dare you",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 22,
+   "threads": 22,
+   "first_seen": {
+    "thread_id": 26522426,
+    "date": "2020-07-15"
+   },
+   "examples": [
+    {
+     "thread_id": 26522426,
+     "date": "2020-07-15",
+     "title": "Seriously Define This For Me",
+     "context": "s cis women have \"front holes\". Real women (MTF) have vaginas, and get \"cervical cancer\". HOW VERY DARE YOU! | My google is broken so I can't find out. Also I am a retard. | I prefer to use the all"
+    },
+    {
+     "thread_id": 31018172,
+     "date": "2022-06-12",
+     "title": "What mattress do you all have?",
+     "context": "igh ratings. | Another tempurdedic lover | A pine needle mattress is the way to go, OP. | How very dare you, R2!! | Dirt floor. | Mine's edged with peas. | I have a memory foam mattress which is co"
+    },
+    {
+     "thread_id": 32471838,
+     "date": "2023-02-18",
+     "title": "Let’s be a trendy organic food coop",
+     "context": "l safe sanctuary coop farms, bringing in desperately needed foreign cash. Sorry, Charlie! How very dare you ask if you can buy them at half price. | I’m the $14 Alkaline water. I come in 1 Liter bo"
+    }
+   ]
+  },
+  {
+   "term": "i hear _____ is an insatiable bottom",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "including after her divorce from ari o",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "jeffery",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 31,
+   "threads": 22,
+   "first_seen": {
+    "thread_id": 9100945,
+    "date": "2010-04-05"
+   },
+   "examples": [
+    {
+     "thread_id": 9100945,
+     "date": "2010-04-05",
+     "title": "I'm SICK of Dog Rescue Groups",
+     "context": "now have a separate folder with all my emails, applications and pics of the dogs. I'm not Jeffery Dahmer R3 - I want to adopt the dog, not eat it for dinner. | Bullshit, R4. These animal "
+    },
+    {
+     "thread_id": 18757986,
+     "date": "2017-04-23",
+     "title": "Fire island Pines reality show Episode 1",
+     "context": "s. | Patrick, some guy, and two caterpillars. | Patrick was kind of cute when he was with Jeffery and he was the \"normal\" one of the two... who knew he would turn into such a freaky looki"
+    },
+    {
+     "thread_id": 27187175,
+     "date": "2020-10-19",
+     "title": "Jeffrey Toobin from the New Yorker and CNN shows his dick on Zoom, gets suspended",
+     "context": "his there's always the initial \"we're triggered!\" moment, and then calmer heads prevail | Jeffery Toobin is the son of legendary female newscaster Marlene Sanders | IMO, sounds like he in"
+    }
+   ]
+  },
+  {
+   "term": "karens",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 112,
+   "threads": 80,
+   "first_seen": {
+    "thread_id": 26061008,
+    "date": "2020-05-02"
+   },
+   "examples": [
+    {
+     "thread_id": 26061008,
+     "date": "2020-05-02",
+     "title": "\"The Virgin Suicides\", released 20 years ago this past month",
+     "context": " I like the soundtrack (by Air) and Kirsten Dunst. | Why should i care about a bunch baby Karens who basically killed themselves out of boredom? | Knowing what we know about James Woods "
+    },
+    {
+     "thread_id": 26625277,
+     "date": "2020-07-29",
+     "title": "Things that are trashy",
+     "context": "with \"f*ck\" and \"f*cking\". You can hear Diana do this on the \"squidgy tapes\", IIRC. | All Karens. | Madonna | rolex | Having a mugshot | bottom of line mercedes | Piercings. | 'The YouTu"
+    },
+    {
+     "thread_id": 26610870,
+     "date": "2020-07-27",
+     "title": "“Ellen” Show Formally Under Investigation",
+     "context": "an Mullally and her snooze-fest. | R21 Kelly is probably more acceptable to the fraus and Karens. | Why are many ultra-rich, talented and successful people so miserable? Ellen has everyt"
+    }
+   ]
+  },
+  {
+   "term": "kinder, kirche, und küche",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "klute",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 32,
+   "threads": 17,
+   "first_seen": {
+    "thread_id": 15657359,
+    "date": "2015-08-04"
+   },
+   "examples": [
+    {
+     "thread_id": 15657359,
+     "date": "2015-08-04",
+     "title": "In Your Opinion, The Most Famous Hair-Do in Movie History",
+     "context": "ere, and it was WIDELY imitated by American women... why, I'll never know. Jane Fonda in \"Klute.\" | Stevie Nicks' \"Sara\" Bun of 1979-1980! That was one of my favorite movie hair-dos! | "
+    },
+    {
+     "thread_id": 26014852,
+     "date": "2020-04-26",
+     "title": "Disastrous Casting Considerations",
+     "context": "a Streisand in the early '70s. She was considered for practically everything of import -- Klute, The Exorcist, Chinatown... | Annette Bening was supposed to play Selina Kyle/Catwoman in"
+    },
+    {
+     "thread_id": 36059546,
+     "date": "2025-11-23",
+     "title": "Fonda & Redford in Neil Simon's \"Barefoot in the Park\" 1967",
+     "context": "n the film. | I thought Jane gave a lousy performance. I never thought she was good until Klute and everything after that. | ^ Elizabeth Ashley. | Many people think the \"park\" is Centra"
+    }
+   ]
+  },
+  {
+   "term": "la law",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 23,
+   "threads": 22,
+   "first_seen": {
+    "thread_id": 15732934,
+    "date": "2015-08-23"
+   },
+   "examples": [
+    {
+     "thread_id": 15732934,
+     "date": "2015-08-23",
+     "title": "Kellie Maloney reveals she's a heterosexual woman and dating men is the 'final step' of he",
+     "context": "ictures she looks good and passes well, like Caitlyn Jenner. | drop the T | I remember an LA LAW episode where a tranny was saying on witness stand .. 'I don't want to be a man loving an"
+    },
+    {
+     "thread_id": 18697579,
+     "date": "2017-04-11",
+     "title": "BROADWAY's next big things who weren't",
+     "context": "d a highly successful career in TV over the years, writing and/or producing such shows as LA Law, Brooklyn Bridge, NYPD Blue, Gossip, Criminal Intent, the Russian version of Law & Order "
+    },
+    {
+     "thread_id": 16856444,
+     "date": "2016-05-03",
+     "title": "Hit shows that are now forgotten",
+     "context": "s does not appear to have inspired any interest in anyone other than the few ElderFans. | LA Law Anything from the TGIF lineup Newhart Murphy Brown Hill Street Blues | St. Elsewhere was "
+    }
+   ]
+  },
+  {
+   "term": "larger",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 452,
+   "threads": 414,
+   "first_seen": {
+    "thread_id": 5942757,
+    "date": "2008-01-23"
+   },
+   "examples": [
+    {
+     "thread_id": 5942757,
+     "date": "2008-01-23",
+     "title": "The passing of Heath Ledger and the unsettling brilliance of his signature 2005 performanc",
+     "context": "American West from 1963 to 1983.\") But the homosexuality in the movie was incidental to a larger theme: the random cruelty of the human condition, a condition that allows outside forces "
+    },
+    {
+     "thread_id": 20824339,
+     "date": "2018-03-17",
+     "title": "Prince Harry Refuses To Sign Prenup",
+     "context": "e how much they all got from her, but I believe I read that the Queen Mother left Harry a larger amount than William because she knew that William would come into other sources of income"
+    },
+    {
+     "thread_id": 22480963,
+     "date": "2018-11-14",
+     "title": "Part 23: Dangling Tendrils - All Things Meghan Markle",
+     "context": "ike nude pics. | R13 she's already blown up. Her thighs, butt and mid section are already larger and she's not that far along. She's only 5'3\" so she doesn't have much to work with as to"
+    }
+   ]
+  },
+  {
+   "term": "lift up your caftan and present hole",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "lip gloss and prada queen from dallas",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 2,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 32636581,
+    "date": "2023-03-17"
+   },
+   "examples": [
+    {
+     "thread_id": 32636581,
+     "date": "2023-03-17",
+     "title": "Thoughts on these glasses!??",
+     "context": "toward summer. | The color is great. Treat yourself! I might get a pair for myself! | Op= lip gloss and Prada queen from Dallas. | May I have one of those pretzels, madam? | Do you have matching caftans and earrings? "
+    },
+    {
+     "thread_id": 36555256,
+     "date": "2026-06-23",
+     "title": "DL phrases you use in real life",
+     "context": "ots!\" | I once encountered a seriously annoying Texas-to-NYC transplant and called him a “lip gloss and Prada queen from Dallas”. | FAT WHORE!!!!! | Stinkfish | For reasons that are well known to him/her/them | Stinkf"
+    }
+   ]
+  },
+  {
+   "term": "ll hazard a guess that it",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "lots of people have successful careers after xyz",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "m asking what the origin is of the term",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "m teacake",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 3,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 34827311,
+    "date": "2024-09-27"
+   },
+   "examples": [
+    {
+     "thread_id": 34827311,
+     "date": "2024-09-27",
+     "title": "I keep having to throw up",
+     "context": "breakfast but I’m never drunk drunk that’s why I think it could something more serious. I’m Teacake btw. I feel like I should state that because a lot of people hate on me here and probably"
+    },
+    {
+     "thread_id": 35116392,
+     "date": "2024-12-26",
+     "title": "Which DL obsessions leave you bemused?",
+     "context": "magine the scene from Spartacus but it’s everyone on datalounge standing up and saying “I’m Teacake!” | The horror of uncut penis. | OCD listicles of requirements and deal breakers for sex "
+    }
+   ]
+  },
+  {
+   "term": "mafuckin",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 85,
+   "threads": 62,
+   "first_seen": {
+    "thread_id": 28264985,
+    "date": "2021-04-03"
+   },
+   "examples": [
+    {
+     "thread_id": 28264985,
+     "date": "2021-04-03",
+     "title": "KJ Apa Men’s Health Cover",
+     "context": "body, but I think I'd put more work into my lower body than he seems to have. | I asked a mafuckin question and expect an answer in return. | How does he pass for a teenager?! He looks 40."
+    },
+    {
+     "thread_id": 34808413,
+     "date": "2024-09-21",
+     "title": "Megastar Janet says she heard Kamala Harris isn’t black",
+     "context": "y not brain food. | OP is not lying. She did say it. Wow. I never realized Janet was that mafuckin ignorant. | she obviously doesn't read | Mafuckin!’ I wuz razed rite. | Does this bitch n"
+    },
+    {
+     "thread_id": 34889277,
+     "date": "2024-10-18",
+     "title": "TeaCake's newest alter-ego made its exciting debut yesterday: All hail Prince-Akeem!",
+     "context": "od months ago) | The Greg troll wrote far too eloquent to be one of TeaCunt’s socks | His mafuckin Prince Akeem alt is taking things to the extreme. Teacake is usually aggressive and prett"
+    }
+   ]
+  },
+  {
+   "term": "man goes up inside the man",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 35370658,
+    "date": "2025-03-13"
+   },
+   "examples": [
+    {
+     "thread_id": 35370658,
+     "date": "2025-03-13",
+     "title": "Aaron Rodgers, Walking on the Beach, Contemplating the Rest of His Life",
+     "context": "ay wear that during his next darkness retreat. | A caftan provides more room for when the man goes up inside the man! | Also hides weight gain.. | Miss Rodgers likes: long walks on the beach, a cozy fire wi"
+    }
+   ]
+  },
+  {
+   "term": "marvelous midwestern towns",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 10,
+   "threads": 10,
+   "first_seen": {
+    "thread_id": 20597208,
+    "date": "2018-02-09"
+   },
+   "examples": [
+    {
+     "thread_id": 20597208,
+     "date": "2018-02-09",
+     "title": "Those marvelous Midwestern Towns, 2018 edition #1",
+     "context": "Those marvelous Midwestern Towns, 2018 edition #1 Furs by Christie Brothers! Tune in today and join us as we stroll down t"
+    },
+    {
+     "thread_id": 35193256,
+     "date": "2025-01-17",
+     "title": "Marvelous Midwestern Towns: is it spring cleaning time yet?",
+     "context": "Marvelous Midwestern Towns: is it spring cleaning time yet? You can't borrow any of my vinegar! And no hussies allow"
+    },
+    {
+     "thread_id": 33946570,
+     "date": "2024-01-30",
+     "title": "Yet more news and gossip from our Marvelous Midwestern towns",
+     "context": "Yet more news and gossip from our Marvelous Midwestern towns How did a baroness land in a little place like Springfield? They sure have some pendulous"
+    }
+   ]
+  },
+  {
+   "term": "means",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 2799,
+   "threads": 2419,
+   "first_seen": {
+    "thread_id": 3975809,
+    "date": "2006-10-23"
+   },
+   "examples": [
+    {
+     "thread_id": 3975809,
+     "date": "2006-10-23",
+     "title": "Post your scary real-life occult stories here!",
+     "context": " to go down to the basement and put my laundry in the dryer. Thanks a lot. | I guess that means you don't want to hear my 'haunted basement' tale, R8? | Something wicked this way comes."
+    },
+    {
+     "thread_id": 18563375,
+     "date": "2017-03-15",
+     "title": "Gossip no one in Hollywood will say out loud ~~ Part 4",
+     "context": " Facts are facts. Only idiots, PR shills, or fantards demand actual proof for gossip as a means to discredit and invalidate the gossip itself (because there is no legitimate proof yet f"
+    },
+    {
+     "thread_id": 25745391,
+     "date": "2020-03-16",
+     "title": "Coronavirus Freakout 20: Captain Corelli's Pangolin",
+     "context": " OP I’m Mariah “Whistle Register” freaked out | Not a good title - I have no idea what it means. My guess is most don’t. Let it die. | DL Thread Death, ha ha ha! | R10 Captain Corelli’s"
+    }
+   ]
+  },
+  {
+   "term": "means or why it",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "mumu",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 5,
+   "threads": 5,
+   "first_seen": {
+    "thread_id": 28569346,
+    "date": "2021-05-21"
+   },
+   "examples": [
+    {
+     "thread_id": 28569346,
+     "date": "2021-05-21",
+     "title": "Can someone here in the know please provide a brief history of Joel, his friend and Mitzi?",
+     "context": "t them did seem off... Is this going to be an on-camera interview? I'll need to change my Mumu if this is going to be on-camera...and I'd like to make a brief statement about our belov"
+    },
+    {
+     "thread_id": 32637553,
+     "date": "2023-03-17",
+     "title": "Fun celeb interactions",
+     "context": " Sizzler buffet (Sherman Oaks) , and said I loved her work. Pon jumped out from under her mumu and kicked me in the balls. | Cool story, OP. I'm not a huge fan of J. Lange, but that st"
+    },
+    {
+     "thread_id": 36293918,
+     "date": "2026-02-23",
+     "title": "North Carolina mom of 3 who vanished 24 years ago found alive, living new life",
+     "context": "ater, a 5'3\" mannish long-distance trucker/fortune teller in a cheap wig and red sequined mumu. | It's the same damn wig!!! | If only she had GPS back then, this would have never happe"
+    }
+   ]
+  },
+  {
+   "term": "my cousin",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 183,
+   "threads": 146,
+   "first_seen": {
+    "thread_id": 7693268,
+    "date": "2009-03-26"
+   },
+   "examples": [
+    {
+     "thread_id": 7693268,
+     "date": "2009-03-26",
+     "title": "How old were you the first time you gave a guy head?",
+     "context": "ood at it. Him -- not so much. | 14 maybe? He was 16. Purplest cock I ever did see. | 12. My cousin was 13. | I was 5, he was 17. | I was 12 and he was 23 | I was 6, he was 7. | I was 6, he"
+    },
+    {
+     "thread_id": 15804938,
+     "date": "2015-09-10",
+     "title": "I'm in lust with my cousin, part two",
+     "context": "I'm in lust with my cousin, part two Carry on... Still waiting to hear if the carpet matches the drapes. | Over 8900"
+    },
+    {
+     "thread_id": 19824917,
+     "date": "2017-10-14",
+     "title": "Sam Heughan Closeted Gay Scottish Actor, Lead in Outlander --Part 22",
+     "context": " \"I started watching Outlander last year and commented on Facebook how much I enjoyed it. My cousin private messaged me and was like \"I went to RCS with Heughan,remember?\" , I didn't becaus"
+    }
+   ]
+  },
+  {
+   "term": "my pussy stinks",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 30,
+   "threads": 29,
+   "first_seen": {
+    "thread_id": 14411390,
+    "date": "2014-09-21"
+   },
+   "examples": [
+    {
+     "thread_id": 14411390,
+     "date": "2014-09-21",
+     "title": "Hope Solo's Vagina here",
+     "context": "ad for hope. At least jlaw is not getting any of this brand of grief about her pics.... | My pussy stinks! | A large clitoral hood/labia can look nice (see Lady Sybil) Hope's however are as shriv"
+    },
+    {
+     "thread_id": 36251504,
+     "date": "2026-02-06",
+     "title": "I need clarification on some Datalounge 'running gags'",
+     "context": "| “She had a good heart, which is hard to find in Hollywood…” | dire straights Oh DEAR. | My pussy stinks. | I don’t get Lorna Luft either. Please elaborate. | I wonder whether YMF is still among"
+    },
+    {
+     "thread_id": 23623453,
+     "date": "2019-04-14",
+     "title": "Leaving Neverland Part 15: Pedageddon",
+     "context": "ation frau's effort. | Lmao, R6. Jacko is just a joke these days, his legacy destroyed. | My pussy stinks! | That story about Jackson and the tampons is the most repulsive thing I have heard of s"
+    }
+   ]
+  },
+  {
+   "term": "nobody cares what dlers think",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "noted heterosexuality troy aikman",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "off the leash",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 3,
+   "threads": 3,
+   "first_seen": {
+    "thread_id": 20318145,
+    "date": "2018-01-02"
+   },
+   "examples": [
+    {
+     "thread_id": 20318145,
+     "date": "2018-01-02",
+     "title": "\"I've Got a Lovely Bunch of Coconuts\": 1989 OSCARS OPENING ACT",
+     "context": "n the most memorable in Oscar history. I love Alan Carr for letting his gayness go so far off the leash! | Lily Tomlin is awesome | Was this before Rob Lowe's video scandal? \"Keep the cameras r"
+    },
+    {
+     "thread_id": 26217903,
+     "date": "2020-05-26",
+     "title": "Here we go again",
+     "context": "book. I understand the dog has been taken away from her. First the racist says her dog is off the leash because needs the freedom to exercise and then she chokes him. over and over with his col"
+    },
+    {
+     "thread_id": 33968419,
+     "date": "2024-02-05",
+     "title": "BREAKING NEWS -- Harry flying to UK to comfort the King",
+     "context": " \"niggardly\"? | Is he trying to make KC feel worse?! | What? Megs is actually letting him off the Leash for once?! | Rest assured Megs gave him explicit orders to find out the details of the wi"
+    }
+   ]
+  },
+  {
+   "term": "op types fat",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 13,
+   "threads": 12,
+   "first_seen": {
+    "thread_id": 15808912,
+    "date": "2015-09-11"
+   },
+   "examples": [
+    {
+     "thread_id": 15808912,
+     "date": "2015-09-11",
+     "title": "Where can I find a good chocolate store in Manhattan?",
+     "context": " store in Manhattan? Ones that have those exotic selections. M&M; store in Times Square | OP types fat. | Jacque Torrres has nice chocolate , very nice selection of truffles all kinds and very"
+    },
+    {
+     "thread_id": 29495597,
+     "date": "2021-10-11",
+     "title": "Why are so many runner and joggers so smug and douchey?",
+     "context": "o notices this among the majority or runners, can I? How do joggers affect your safety? | OP types fat | OP, to hell with them. I just want the Red Sox to win tonight. | I used to jog in 30 F "
+    },
+    {
+     "thread_id": 36583728,
+     "date": "2026-07-01",
+     "title": "I miss the faux Chinese food of my childhood",
+     "context": "en? (I also like all the new regional cuisines, but sometimes you just have a craving.) | OP types fat. | r5 types with overreach. | It's all faux Chinese food. And that's alright. Popular Chi"
+    }
+   ]
+  },
+  {
+   "term": "re being a drama queen",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "re shortening it from, say, 1980s to simply",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "rinsing pasta",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 35713851,
+    "date": "2025-07-14"
+   },
+   "examples": [
+    {
+     "thread_id": 35713851,
+     "date": "2025-07-14",
+     "title": "Am I welcome here?",
+     "context": "ONE of the following topics: (a) What is your favorite Golden Girls episode, and why? (b) Rinsing pasta: pros and cons (c) Provide a summary of the Helen Lawson \"Sesame Street\" episode from the"
+    }
+   ]
+  },
+  {
+   "term": "rosemary",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 206,
+   "threads": 136,
+   "first_seen": {
+    "thread_id": 8259443,
+    "date": "2009-08-29"
+   },
+   "examples": [
+    {
+     "thread_id": 8259443,
+     "date": "2009-08-29",
+     "title": "The Kennedys - The Next Generation",
+     "context": "The Kennedys - The Next Generation Here is a breakdown Joseph, Rosemary and Kathleen had no children JFK: Arabella (stillborn), Caroline (51), John (died @ 38), "
+    },
+    {
+     "thread_id": 16683674,
+     "date": "2016-03-30",
+     "title": "Why were the Labiancas killed?",
+     "context": " been to a few parties at a home just a door or two away. He knew the place. In addition, Rosemary LaBianca had told friends that several time that summer it appeared that someone had been"
+    },
+    {
+     "thread_id": 22853165,
+     "date": "2019-01-05",
+     "title": "Horror FIlm Lovers",
+     "context": "ms did you people actually like?? And why??? And you are not allowed to say the classics- Rosemary's Baby and The Exorcist- That's just lazy, bitches! Giallo/70s Italian horror films are m"
+    }
+   ]
+  },
+  {
+   "term": "s (aka erna",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s a character named yvonne from a",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s atrocities, including the enslavement of russia",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s everyone on datalounge standing up and saying",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 35116392,
+    "date": "2024-12-26"
+   },
+   "examples": [
+    {
+     "thread_id": 35116392,
+     "date": "2024-12-26",
+     "title": "Which DL obsessions leave you bemused?",
+     "context": "oo many to mention. I wish they'd just go away. | Imagine the scene from Spartacus but it’s everyone on datalounge standing up and saying “I’m Teacake!” | The horror of uncut penis. | OCD listicles of requirements and deal brea"
+    }
+   ]
+  },
+  {
+   "term": "s from an episode of",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 27400324,
+    "date": "2020-11-18"
+   },
+   "examples": [
+    {
+     "thread_id": 27400324,
+     "date": "2020-11-18",
+     "title": "Madame X is now a Witch",
+     "context": "urtney Love. But Courtney has had better plastic surgery. | That picture OP looks like it's from an episode of \"Hoarders\". | I’m concerned for her mental health | This bitch is crazy AF and I’m here f"
+    }
+   ]
+  },
+  {
+   "term": "s greatest lush",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s not that i don",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 36537151,
+    "date": "2026-06-15"
+   },
+   "examples": [
+    {
+     "thread_id": 36537151,
+     "date": "2026-06-15",
+     "title": "Do any of you have very few or no friends?",
+     "context": "ppened? OP = Lindsey Graham. | Yes, some died and others moved. It sucks to get old. | It's not that I don't still have friends, but I don't see them as often as I once did. Old age and arthritis "
+    }
+   ]
+  },
+  {
+   "term": "s the origin of",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 7875701,
+    "date": "2009-05-17"
+   },
+   "examples": [
+    {
+     "thread_id": 7875701,
+     "date": "2009-05-17",
+     "title": "What's the origin of the Prancing Ponies thing?",
+     "context": "What's the origin of the Prancing Ponies thing? I've been on DL three or four months, and I'm picking up the l"
+    }
+   ]
+  },
+  {
+   "term": "s the origin of the",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 7875701,
+    "date": "2009-05-17"
+   },
+   "examples": [
+    {
+     "thread_id": 7875701,
+     "date": "2009-05-17",
+     "title": "What's the origin of the Prancing Ponies thing?",
+     "context": "What's the origin of the Prancing Ponies thing? I've been on DL three or four months, and I'm picking up the lingo"
+    }
+   ]
+  },
+  {
+   "term": "s through the 70",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s used frequently in",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s where it",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 11,
+   "threads": 11,
+   "first_seen": {
+    "thread_id": 15901869,
+    "date": "2015-10-05"
+   },
+   "examples": [
+    {
+     "thread_id": 15901869,
+     "date": "2015-10-05",
+     "title": "The Herbert Ross Troll, Part II: Hollywood Stories from the Desk of a Casting Insider",
+     "context": "but not a jerk. We talked a while -- and then I looked around and he had left. Okay, here's where it gets weird. My boss, who was nowhere near that party, came in on Monday morning and told "
+    },
+    {
+     "thread_id": 35792689,
+     "date": "2025-08-11",
+     "title": "2028 Dem frontrunner Buttigieg polling at 0% with black voters",
+     "context": "o win they need to expand and the majority right now want Pete. He’s not my pick but that’s where it stands. Coming out against trannies in sports was the right move to make. | [R1] capturin"
+    },
+    {
+     "thread_id": 30671522,
+     "date": "2022-04-19",
+     "title": "How to spot a lesbian?",
+     "context": "nse of humour. | R9 what a dark comment. Scary people out there. | It's in her kiss (that's where it is)! | R10 Dark comment? Come again? How so really? The thread isn't particularly flatter"
+    }
+   ]
+  },
+  {
+   "term": "s, music from the 1960",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "s-50",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "star making roles",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "t come from the movie muriel",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "t even think for a minute you",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "t find the reference to",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "t know the north troll jokes",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 29469752,
+    "date": "2021-10-07"
+   },
+   "examples": [
+    {
+     "thread_id": 29469752,
+     "date": "2021-10-07",
+     "title": "DL inside jokes you don't get, understand or know their meaning.",
+     "context": "odel named Ypir. Theories differ on her origin. I've decided that she is Turkish. | I don't know the north troll jokes' meaning and origin. I have studied the DL dictionary thread well but I don't recall the "
+    }
+   ]
+  },
+  {
+   "term": "t know where it came from or why it",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "t the",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1387,
+   "threads": 1290,
+   "first_seen": {
+    "thread_id": 5781159,
+    "date": "2007-12-14"
+   },
+   "examples": [
+    {
+     "thread_id": 5781159,
+     "date": "2007-12-14",
+     "title": "I miss the Gay and Straight Porn Theatres of the 80's!",
+     "context": "ave these porn houses make a come back athough that seems very unlikely. Also, there wasn't the homophobia of today. Straight guys watching the movie knew gay guys were playing there to"
+    },
+    {
+     "thread_id": 21350424,
+     "date": "2018-06-05",
+     "title": "KATE SPADE - SUICIDE",
+     "context": "hat... | David Spade sister | Sister in Law | Her poor daughter. I hope the daughter wasn’t the person who found her. If she went to private school, she might be home - some are out for"
+    },
+    {
+     "thread_id": 26534719,
+     "date": "2020-07-17",
+     "title": "They're MARRIED!",
+     "context": "- not having the pressure of being on stage. Unless they are attention whores - which isn’t the vibe I get. Goldigger maybe. | R8 I hope the kids get their mom’s beautiful eyes. | The q"
+    }
+   ]
+  },
+  {
+   "term": "t understand how the joey luft",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 1,
+   "threads": 1,
+   "first_seen": {
+    "thread_id": 29469752,
+    "date": "2021-10-07"
+   },
+   "examples": [
+    {
+     "thread_id": 29469752,
+     "date": "2021-10-07",
+     "title": "DL inside jokes you don't get, understand or know their meaning.",
+     "context": "e out making them all but obsolete. | terf | That’s the stuff on football fields. | I don't understand how the Joey Luft \" I like blue\" posts started. | Just hang around here long enough and you'll be assimilat"
+    }
+   ]
+  },
+  {
+   "term": "t understand what",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 98,
+   "threads": 87,
+   "first_seen": {
+    "thread_id": 7423470,
+    "date": "2009-01-14"
+   },
+   "examples": [
+    {
+     "thread_id": 7423470,
+     "date": "2009-01-14",
+     "title": "Former Lassie star says Sal Mineo tried to rape him when he was 17.",
+     "context": "hat's wrong with wacking off in the street, in front of mothers and their children? I don't understand what's wrong with that, Pastor Warren, please explain. Just a silly, sexually-obsessed sodomit"
+    },
+    {
+     "thread_id": 22352383,
+     "date": "2018-10-26",
+     "title": "Henry Cavill's collapse is complete! Warner Brothers is firing him as Superman - Part II",
+     "context": "art 21. | R3 I'm not OP but I've tried to join that ongoing thread before and I often can't understand what you guys are talking about. Like wtf are the Durrell creatures? | I am a frequent poster "
+    },
+    {
+     "thread_id": 32196696,
+     "date": "2022-12-18",
+     "title": "Colin Farrell gives an incandescent performance in “The Banshees of Inisherin”",
+     "context": "vorite moment was when the town idiot said, \"touché\" and the Colin Farrell character didn't understand what that meant. The glimmer that crossed the sister's face when she realized that her brother"
+    }
+   ]
+  },
+  {
+   "term": "the new york freak show",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "the voice of broadway",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "the young and the restless",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 17,
+   "threads": 17,
+   "first_seen": {
+    "thread_id": 26196210,
+    "date": "2020-05-22"
+   },
+   "examples": [
+    {
+     "thread_id": 26196210,
+     "date": "2020-05-22",
+     "title": "Thom Bierdz",
+     "context": "Thom Bierdz Did he actually do porn? Yes, the Young and the Restless, which is an obscenity. | This dude? | Yes. Are there vids? | Damn. Love me some tighty w"
+    },
+    {
+     "thread_id": 26919733,
+     "date": "2020-09-09",
+     "title": "Post some useless information",
+     "context": "nal and final Mason Capwell, there was Terry Lester who played the son of Marla Adams on \"The Young and the Restless\" before Peter Bergman played the part. Marla was the temporary sub for Myrna Clegg on \"Ca"
+    },
+    {
+     "thread_id": 27492684,
+     "date": "2020-12-02",
+     "title": "Christian Jules Leblanc (THE YOUNG AND THE RESTLESS) poses like a dick twenty something to",
+     "context": "Christian Jules Leblanc (THE YOUNG AND THE RESTLESS) poses like a dick twenty something to showcase his 62-year-old body. Honey, no. You look"
+    }
+   ]
+  },
+  {
+   "term": "ve never understood the origin of",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "ve seen it",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 132,
+   "threads": 131,
+   "first_seen": {
+    "thread_id": 6154942,
+    "date": "2008-03-09"
+   },
+   "examples": [
+    {
+     "thread_id": 6154942,
+     "date": "2008-03-09",
+     "title": "Lint Licker",
+     "context": "ve child of Sissy Spacek and Shelley Duvall. | OP, what the fuck are you talking about? I've seen it on ONE commercial. Get some rest and stay offline for a while. | \"What the French, Toast!"
+    },
+    {
+     "thread_id": 31485212,
+     "date": "2022-08-25",
+     "title": "REVENGE Part 7 - The Tom Bower Book discussion thread",
+     "context": "nes. | R1 -- I hadn't thought about the possibility of a paid crowd -- how naive of me. I've seen it at concerts, when I could see clearly that the record company had hired people to sit in "
+    },
+    {
+     "thread_id": 16164493,
+     "date": "2015-12-09",
+     "title": "The Herbert Ross Troll Part Eight Maids Are Milking...",
+     "context": " dance clip. I've been searching YouTube high and low, can't find it, so wondering if you've seen it anyway: It was on Julie Brown's Fox show - The Edge - (of which I've posted other clips) "
+    }
+   ]
+  },
+  {
+   "term": "welcome to my home",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 6,
+   "threads": 5,
+   "first_seen": {
+    "thread_id": 27297487,
+    "date": "2020-11-04"
+   },
+   "examples": [
+    {
+     "thread_id": 27297487,
+     "date": "2020-11-04",
+     "title": "DL fave Brendad Ickson melting down over the \"Pensalvina\" vote counting",
+     "context": "lso got this glam shot of her dining area. We also got this glam shot of her dining area. Welcome to my home! | Brendad Ickson melting down over the \"Pensalvina\" vote It's PencilVagina, dumb bitch!!"
+    },
+    {
+     "thread_id": 35946273,
+     "date": "2025-10-08",
+     "title": "Welcome to My Corrugated Home: The BrendaD Ickson Story - Part FivE 🥔 🥔🥔🥔🥔",
+     "context": "bject of parody a few years back where comedienne Deven Green lampooned her vanity video \"Welcome To My Home.\" | Part 2 of parody | She cracked $400 on her Go Fud Mee! | R4, check out her Instagram "
+    },
+    {
+     "thread_id": 35001102,
+     "date": "2024-11-19",
+     "title": "What do you imagine BrendaD Ickson does all day?",
+     "context": "ality show. | She claims to have invented reality television with her award-winning video Welcome to My Home. | From Brendad's Instagram: \"Congratulations! President Triump! Wonderful news!\"... | br"
+    }
+   ]
+  },
+  {
+   "term": "well smell you princess grace",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  },
+  {
+   "term": "what ever happened to",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "y",
+   "instances": 78,
+   "threads": 70,
+   "first_seen": {
+    "thread_id": 12705697,
+    "date": "2013-04-22"
+   },
+   "examples": [
+    {
+     "thread_id": 12705697,
+     "date": "2013-04-22",
+     "title": "Secret AIDS deaths",
+     "context": "ne Sugarbaker after he encounter with Dutch Elm Disease | Wow. I was just about to post a what ever happened to thread about Luther Vandross. I had no idea he died. His music pops up on my Pandora ofte"
+    },
+    {
+     "thread_id": 28863413,
+     "date": "2021-07-07",
+     "title": "Unpopular opinions: The Film edition.",
+     "context": "Unpopular opinions: The Film edition. Joan Crawford was the superior actress in What Ever Happened to Baby Jane? Jean Harlow was the better version of Monroe. Norma Shearer had a more influen"
+    },
+    {
+     "thread_id": 25995310,
+     "date": "2020-04-23",
+     "title": "Where R They Now?  Gay Porn Edition",
+     "context": "Where R They Now?  Gay Porn Edition Anyone know what ever happened to the Rockland Brothers? It was hard to choose which was the hottest. They all fucked like "
+    }
+   ]
+  },
+  {
+   "term": "white",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "y",
+   "fragment_suspect": true,
+   "instances": 11360,
+   "threads": 6289,
+   "first_seen": {
+    "thread_id": 29058,
+    "date": "2001-09-11"
+   },
+   "examples": [
+    {
+     "thread_id": 29058,
+     "date": "2001-09-11",
+     "title": "World Trade Center",
+     "context": "sponsibility for the NYC attack and NBC is saying they're evacuating some people from the White House. | It was also a plane that crashed into the Pentagon! | NBC says all US airports h"
+    },
+    {
+     "thread_id": 34698763,
+     "date": "2024-08-21",
+     "title": "Democratic National Convention, Tuesday, Wednesday, Thursday combined thread",
+     "context": "s' speeches were purposeful provocation for Trump to go full-on racist. So all of the non-white people who think that MAGA is the way forward in 2024 will see things more clearly. | I’m"
+    },
+    {
+     "thread_id": 26749794,
+     "date": "2020-08-16",
+     "title": "Democratic National Convention - August 17-20, 2020",
+     "context": "lection within the margin of error. I suggest lots of male speakers with a heavy focus on white and Hispanic faces. Include as many veterans and cops as possible. All the anti-police rh"
+    }
+   ]
+  },
+  {
+   "term": "who",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "fragment_suspect": true,
+   "instances": 63699,
+   "threads": 27245,
+   "first_seen": {
+    "thread_id": 29058,
+    "date": "2001-09-11"
+   },
+   "examples": [
+    {
+     "thread_id": 29058,
+     "date": "2001-09-11",
+     "title": "World Trade Center",
+     "context": "o mention on that channel about whether they thought the plane had passengers. | Find out who did it and nuke their fucking country straight to hell. | It's like Pearl Harbor. I can h"
+    },
+    {
+     "thread_id": 7767894,
+     "date": "2009-04-15",
+     "title": "Ryan Seacrest",
+     "context": "t's channell) wrote about Ryan dirty dancing with some waitress. Now New York Post (guess who owner?) wrote this (see link). Next - Rupert Murdoch doing breaking news and announcing t"
+    },
+    {
+     "thread_id": 3831484,
+     "date": "2006-09-19",
+     "title": "Sows at the trough",
+     "context": "hit a nail on the head for me. In my office we have several sows but we have one main one who coordinates/organizes rep lunchoens and morning presentations and keeps track of which re"
+    }
+   ]
+  },
+  {
+   "term": "who resides",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 2,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 28010216,
+    "date": "2021-02-22"
+   },
+   "examples": [
+    {
+     "thread_id": 28010216,
+     "date": "2021-02-22",
+     "title": "Best affordable gay-friendly cities in the US 2021",
+     "context": "OP. | R1 Just getting ideas at the moment. R4 I've thought about Georgia. Is there anyone who resides there who can tell me what it's like. | Are there any towns close to San Francisco that a"
+    },
+    {
+     "thread_id": 29346886,
+     "date": "2021-09-14",
+     "title": "Tasteful Friends - A Place with Personality",
+     "context": " the bed is cool. | “I want this kitchen to look like a small town in Texas.” As a person who resides in Texas I can assure you that this looks like no small town I've been to. | Some of thos"
+    }
+   ]
+  },
+  {
+   "term": "whoresides",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 3,
+   "threads": 2,
+   "first_seen": {
+    "thread_id": 26631589,
+    "date": "2020-07-30"
+   },
+   "examples": [
+    {
+     "thread_id": 26631589,
+     "date": "2020-07-30",
+     "title": "Let's be Meghan, Duchess of Sussex",
+     "context": "t really her calligraphy, R13, is it? It's awful.) | My US lawyer calls me the Duchess of Whoresides. He blames autocorrect and I know he's a DLer. | I am the stupefyingly empty cavern that "
+    },
+    {
+     "thread_id": 31308737,
+     "date": "2022-07-26",
+     "title": "Revenge Part 4 - The Tom Bower  book discussion thread",
+     "context": "e pecan \"peekin\"? | I think lots of people who suffered under the lash of The Duchesss of Whoresides(Love it, love it!) are watching. Like Weinstein that trickle, trickle became a torrent ,t"
+    }
+   ]
+  },
+  {
+   "term": "your favorite supermodel",
+   "status": "confirmed",
+   "source": "data/dl_glossary_seed.tsv",
+   "seed_mentions": 1,
+   "origin_disputed": "n",
+   "instances": 0,
+   "threads": 0,
+   "first_seen": null,
+   "examples": []
+  }
+ ]
+}
