@@ -1,0 +1,56 @@
+{
+ "queue_entry": "\"I like blue\"",
+ "kind": "lexicon",
+ "bucket": "lexicon (rose card)",
+ "term": "I like blue",
+ "mentions": 9,
+ "example_quote": "Where did 'I like blue' originate from? I know it's Joey Luft, but that's where it ends.",
+ "claimed_origin": "Where did 'I like blue' originate from?",
+ "origin_disputed_in_seed": "n",
+ "sources": [
+  "28830852/R190",
+  "29469752/R39",
+  "29469752/R63",
+  "36594766/OP",
+  "36594766/R15",
+  "36594766/R24"
+ ],
+ "related_glossary_rows": [
+  {
+   "term": "i like the shapes that aren",
+   "mentions": "2",
+   "example_quote": "Joey wasn't always a one-trick pony. \"I like the shapes that aren't circles.\"",
+   "claimed_origin": "To make \"I like blue\" more explicit in suggesting simplemindedness, I coined \"I like the shapes that aren't circles.\"",
+   "sources": "29469752/R65;36594766/R63"
+  },
+  {
+   "term": "me yike blue",
+   "mentions": "2",
+   "example_quote": "It was \"me yike blue\". You bitches never got it right. Ever.",
+   "claimed_origin": "",
+   "sources": "36594766/R22;36594766/R31"
+  },
+  {
+   "term": "t the",
+   "mentions": "1",
+   "example_quote": "Didn't the \"I like blue\" thing come from one or the very first 9/11 thread? Somebody commented \"the sky was so blue that day\" or something and another poster answered with \"I like blue\" and signed wit",
+   "claimed_origin": "Didn't the \"I like blue\" thing come from one or the very first 9/11 thread?",
+   "sources": "29469752/R63"
+  },
+  {
+   "term": "t understand how the joey luft",
+   "mentions": "1",
+   "example_quote": "I don't understand how the Joey Luft \" I like blue\" posts started.",
+   "claimed_origin": "I don't understand how the Joey Luft \" I like blue\" posts started.",
+   "sources": "29469752/R22"
+  },
+  {
+   "term": "well smell you princess grace",
+   "mentions": "1",
+   "example_quote": "I like blue was an actual quote from Joey. A very little boy Joey. He was on Judy's show and some question led to the answer. Smell her or a variant as been around for decades. I personally like \"Well",
+   "claimed_origin": "I personally like \"Well smell you Princess Grace.\" I first hear that from Selma Diamond on Night Court when I was a kid.",
+   "sources": "36594766/R46"
+  }
+ ],
+ "notes": "Glossary entry, not a thread. The seed marks origin_disputed 'n', but its own rows give two origins: Joey Luft as a little boy on Judy's show (R46 in 36594766), and a reply in one of the first 9/11 threads (R63 in 29469752). The queue's 'disputed' is right; the seed's flag should be 'y'. Variants: 'me yike blue', 'I like the shapes that aren't circles'. Its source threads (28830852, 29469752, 36594766) are DL history threads and could back the card."
+}

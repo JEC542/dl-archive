@@ -1,0 +1,109 @@
+{
+ "queue_entry": "Toxic family Christmas",
+ "bucket": "Seasonal (occasion:winter)",
+ "candidates": [
+  {
+   "thread_id": 20183174,
+   "title": "Crazy/ bad holiday memories of your family.",
+   "date": "2017-12",
+   "posts": 147,
+   "why": "Crazy/bad holiday memories of your family (2017, 147): the anchor; a drinking mother, kicked out at 15",
+   "flags": []
+  },
+  {
+   "thread_id": 20217313,
+   "title": "I just received an email to \"Please include gift receipts on all gifts! 🎁\"",
+   "date": "2017-12",
+   "posts": 125,
+   "why": "'Please include gift receipts on all gifts! 🎁' (125 replies): a sister's family email and its $50 rule",
+   "flags": [
+    "date_estimated"
+   ]
+  },
+  {
+   "thread_id": 29785377,
+   "title": "I Hate My Brother’s New, Cunty Wife - Since I’m Now Obliged To Send This Rude Hag a Gift  + Stocking Stuffer, What Should I",
+   "date": "2021-11",
+   "posts": 78,
+   "why": "I hate my brother's new wife, and now I have to send her a gift and a stocking stuffer (2021): title verbatim",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 35033517,
+   "title": "Annual unwanted gifts",
+   "date": "2024-11",
+   "posts": 21,
+   "why": "Annual unwanted gifts (2024): the cousin who sends the same thing every year",
+   "flags": []
+  },
+  {
+   "thread_id": 29559842,
+   "title": "What are the absolute worst holiday foods?",
+   "date": "2021-10",
+   "posts": 54,
+   "why": "What are the absolute worst holiday foods? (2021): the dish a pesky relative pushes on you",
+   "flags": []
+  },
+  {
+   "thread_id": 29779451,
+   "title": "Dealing with difficult relatives",
+   "date": "2021-11",
+   "posts": 29,
+   "why": "Dealing with difficult relatives (2021): 'PASS THE POTATOES. Translation: die!!!!' [exclusion filter matched term 'murder'; judged a false positive]",
+   "flags": [
+    "override_exclusion"
+   ]
+  },
+  {
+   "thread_id": 25212004,
+   "title": "I just popped over to my neighbour to give his children Christmas cookies.",
+   "date": "2019-12",
+   "posts": 352,
+   "why": "I just popped over to my neighbour to give his children Christmas cookies (2019, 352): a door left ajar",
+   "flags": []
+  },
+  {
+   "thread_id": 32086342,
+   "title": "I'm becoming a Christmas Grouch",
+   "date": "2022-11",
+   "posts": 67,
+   "why": "I'm becoming a Christmas Grouch (2022): 'This, Again? Already?'",
+   "flags": []
+  },
+  {
+   "thread_id": 29730469,
+   "title": "Harry & Meghan Rejected the Queen’s Christmas ‘Invitation’—Here’s Why They’re ‘Not Coming’",
+   "date": "2021-11",
+   "posts": 272,
+   "why": "Harry & Meghan rejected the Queen's Christmas 'invitation' (2021, 272): the royal family-Christmas feud (OP mentions Prince Philip's death in passing) [exclusion filter matched term 'death'; judged a false positive]",
+   "flags": [
+    "override_exclusion"
+   ]
+  },
+  {
+   "thread_id": 9901121,
+   "title": "Annie Lennox ruined Christmas",
+   "date": "2010-12",
+   "posts": 159,
+   "why": "Annie Lennox ruined Christmas (2010, 159): her Christmas album 'is dire'",
+   "flags": []
+  }
+ ],
+ "notes": "Cluster #52 is a post-level cluster: its sampled posts belong to threads that are mostly not about Christmas, so it didn't anchor anything at thread level. The set was built from title/keyword plus semantic search. Range: family wars, gift wars, the grouch, the royal version, and a camp one (Annie Lennox). Dropped under §9: 'My cousin is coming into town for the holidays' (abuse), 'Christmas is a tragic time of year for me' (abuse), 'My husband and his family voted for Trump, so I'm cancelling Thanksgiving' (politics). Also skipped: the Tori Spelling Christmas card thread (389 replies), whose venom is aimed at her children's looks.",
+ "method": {
+  "keyword": "christmas|xmas|holiday",
+  "semantic": [
+   "toxic family Christmas horror stories",
+   "my family ruined Christmas dinner again",
+   "worst Christmas gift from a relative",
+   "dreading going home for the holidays to my awful family"
+  ],
+  "clusters": [
+   52
+  ],
+  "series": null,
+  "shortlist": "cache/shortlists/b-toxic-christmas.json"
+ }
+}

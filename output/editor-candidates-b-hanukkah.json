@@ -1,0 +1,41 @@
+{
+ "queue_entry": "Hanukkah",
+ "bucket": "Seasonal (occasion:winter)",
+ "candidates": [
+  {
+   "thread_id": 5702379,
+   "title": "Annual Kwanzaa Cak thread",
+   "date": "2007-11",
+   "posts": 39,
+   "why": "Annual Kwanzaa Cak thread (2007): 'Break out the corn nuts!', a yearly DL ritual",
+   "flags": [
+    "adjacent",
+    "content_review"
+   ]
+  },
+  {
+   "thread_id": 9950485,
+   "title": "The Making of the Infamous Kwanzaa Cake",
+   "date": "2010-12",
+   "posts": 59,
+   "why": "The Making of the Infamous Kwanzaa Cake (2010): a mock confession from the recipe's 'author'",
+   "flags": [
+    "adjacent",
+    "label_review"
+   ]
+  }
+ ],
+ "notes": "The captured corpus has no Hanukkah thread. A search for Hanukkah, Chanukah, latkes, menorah, dreidel and 'Jewish Christmas' finds one mention inside an Azealia Banks thread and nothing else. The Jewish-identity cluster (#23) is about identity and stereotypes, not the holiday, and is not offered. What the winter has instead is the Kwanzaa Cake legend (Sandra Lee's 'semi-homemade Kwanzaa cake'), offered below as adjacent. Joshua decides if it belongs in the set at all: the 2007 thread's replies argue about whether the cake is racist.",
+ "method": {
+  "keyword": "hanukk?ah|chanukk?ah|latke|menorah|dreidel|jewish christmas|chinese food on christmas",
+  "semantic": [
+   "Hanukkah traditions, latkes and menorahs",
+   "Jews on Christmas, Chinese food and a movie"
+  ],
+  "clusters": [
+   23
+  ],
+  "series": null,
+  "shortlist": "cache/shortlists/b-hanukkah.json"
+ }
+}

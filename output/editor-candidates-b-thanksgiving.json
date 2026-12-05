@@ -1,0 +1,91 @@
+{
+ "queue_entry": "Thanksgiving",
+ "bucket": "Seasonal (occasion:winter)",
+ "candidates": [
+  {
+   "thread_id": 33689324,
+   "title": "Your worst Thanksgiving ever!",
+   "date": "2023-11",
+   "posts": 137,
+   "why": "Your worst Thanksgiving ever! (2023, 137): 'Dry bird, no yolk noodles, instant potatoes'",
+   "flags": []
+  },
+  {
+   "thread_id": 34840310,
+   "title": "Thanksgiving Stories",
+   "date": "2024-10",
+   "posts": 80,
+   "why": "Thanksgiving Stories (2024): 'fond memories, bad memories, pet peeves, mishaps'",
+   "flags": []
+  },
+  {
+   "thread_id": 16093338,
+   "title": "Would you dare serve pizza at Thanksgiving?",
+   "date": "2015-11",
+   "posts": 194,
+   "why": "Would you dare serve pizza at Thanksgiving? (2015, 194): the host who wants an easy year",
+   "flags": []
+  },
+  {
+   "thread_id": 29784864,
+   "title": "The Galloping Gourmet here -- my meal was a colossal flop. Very upset",
+   "date": "2021-11",
+   "posts": 22,
+   "why": "The Galloping Gourmet: 'my meal was a colossal flop. Very upset' (2021): burnt pie, gamey foie gras stuffing",
+   "flags": []
+  },
+  {
+   "thread_id": 22542097,
+   "title": "Let's be a Lesbian Thanksgiving",
+   "date": "2018-11",
+   "posts": 602,
+   "why": "Let's be a Lesbian Thanksgiving (2018, 602): 'I'm the kitschy Mason jars used instead of glasses'",
+   "flags": []
+  },
+  {
+   "thread_id": 32037635,
+   "title": "Let's be a gay Thanksgiving",
+   "date": "2022-11",
+   "posts": 89,
+   "why": "Let's be a gay Thanksgiving (2022): Fiesta ware versus the partner's vintage china",
+   "flags": []
+  },
+  {
+   "thread_id": 31986661,
+   "title": "Let’s be Thanksgiving",
+   "date": "2022-11",
+   "posts": 264,
+   "why": "Let's be Thanksgiving (2022, 264): 'I'm sitting at the kids table at 38'",
+   "flags": []
+  },
+  {
+   "thread_id": 29745428,
+   "title": "Thanksgiving Sides You Hate?",
+   "date": "2021-11",
+   "posts": 239,
+   "why": "Thanksgiving sides you hate? (2021, 239)",
+   "flags": []
+  },
+  {
+   "thread_id": 29673510,
+   "title": "Care to share a Thanksgiving recipe?",
+   "date": "2021-11",
+   "posts": 190,
+   "why": "Care to share a Thanksgiving recipe? (2021, 190): cranberry wine Jell-O salad, for grandmother",
+   "flags": []
+  }
+ ],
+ "notes": "Joshua's 'disastrous Thanksgivings' are the first three picks. The warm counterpart (recipes, the 'Let's be' games, the Galloping Gourmet) follows. The Galloping Gourmet is a returning DL persona with a 2021 arc: 'I'm back in time for Turkey Day!!' (29747278, which the filter dropped for one COVID mention) and then 'my meal was a colossal flop'. Excluded: \"Let's be a terrible Thanksgiving\" (opens with an election joke) and the Trump-family Thanksgiving.",
+ "method": {
+  "keyword": "thanksgiving|turkey|stuffing|pumpkin pie|friendsgiving",
+  "semantic": [
+   "disastrous Thanksgiving dinner with family",
+   "what are you making for Thanksgiving",
+   "Thanksgiving horror stories",
+   "Friendsgiving with friends instead of family"
+  ],
+  "clusters": [],
+  "series": null,
+  "shortlist": "cache/shortlists/b-thanksgiving.json"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "queue_entry": "The cruise-ship thread",
+ "bucket": "DL-native absurdist",
+ "candidates": [
+  {
+   "thread_id": 34586571,
+   "title": "I’ve Been On 11 Gay Cruises 🚢 Since 2009",
+   "date": "2024-07",
+   "posts": 79,
+   "why": "I've been on 11 gay cruises since 2009 (2024): 'I haven't gotten laid on ANY of them'",
+   "flags": []
+  },
+  {
+   "thread_id": 36035493,
+   "title": "I’m Going On Another Gay Cruise!",
+   "date": "2025-11",
+   "posts": 179,
+   "why": "I'm going on another gay cruise! (2025, 179): 'break my streak of NO SEX on all 12'",
+   "flags": []
+  },
+  {
+   "thread_id": 36600435,
+   "title": "My 14th Gay Cruises And So Far - No Sex",
+   "date": "2026-07",
+   "posts": 97,
+   "why": "My 14th gay cruise, and so far no sex (2026): live updates from Greece",
+   "flags": []
+  },
+  {
+   "thread_id": 36590612,
+   "title": "Patti Lupone reports:  Gay cruise denied access to Turkish ports",
+   "date": "2026-07",
+   "posts": 166,
+   "why": "Patti LuPone reports: gay cruise denied access to Turkish ports (2026, 166)",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 29214203,
+   "title": "Cruises - Class, or trash?",
+   "date": "2021-08",
+   "posts": 413,
+   "why": "Cruises: class, or trash? (2021, 413): the series' first part; 'balcony murders, crew labor abuses' [exclusion filter matched term 'murders'; judged a false positive]",
+   "flags": [
+    "override_exclusion"
+   ]
+  },
+  {
+   "thread_id": 30636091,
+   "title": "Cruises - Classier or Trashier",
+   "date": "2022-04",
+   "posts": 601,
+   "why": "Cruises: Classier or Trashier (2022, 601): the series at full length",
+   "flags": []
+  },
+  {
+   "thread_id": 15720231,
+   "title": "I'm Going On a Cruise RIGHT INTO HURRICANE DANNY Next Week!",
+   "date": "2015-08",
+   "posts": 16,
+   "why": "I'm going on a cruise right into Hurricane Danny next week! (2015): five years of collecting aluminum cans",
+   "flags": []
+  },
+  {
+   "thread_id": 20059783,
+   "title": "THANKSGIVING CRUISE UPDATE",
+   "date": "2017-11",
+   "posts": 93,
+   "why": "THANKSGIVING CRUISE UPDATE (2017): an all-caps persona post",
+   "flags": [
+    "content_review"
+   ]
+  },
+  {
+   "thread_id": 18117298,
+   "title": "My Christmas Cruise rant",
+   "date": "2016-12",
+   "posts": 52,
+   "why": "My Christmas Cruise rant (2016): a Disney Christmas cruise, a bartender, a colostomy bag of vodka",
+   "flags": [
+    "content_review"
+   ]
+  }
+ ],
+ "notes": "Joshua named 'the cruise-ship thread' but not which one, so these are the candidates, most likely first. (1) The man who has been on 11, then 12, then 14 gay cruises without sex: three threads, 2024 to 2026, a recurring DL saga. (2) 'Patti LuPone reports: Gay cruise denied access to Turkish ports' (2026). (3) The 'Cruises: Classier or Trashier' series (2021 to 2025, four parts). (4) Two older persona threads, a THANKSGIVING CRUISE UPDATE in caps and a Christmas cruise rant; both are comic but turn on non-consensual sex, so content_review. Not offered: the Atlantis 'Omicron of the Seas' thread (600 replies, COVID, §9) and the cruise news (a Norway evacuation, deaths, a missing teen).",
+ "method": {
+  "keyword": "cruise ship|cruise line|\\bon a cruise\\b|gay cruise|atlantis|carnival cruise|royal caribbean|norovirus",
+  "semantic": [
+   "horror story from a cruise ship",
+   "gay cruise experience",
+   "stuck on a cruise ship"
+  ],
+  "clusters": [],
+  "series": null,
+  "shortlist": "cache/shortlists/d-cruise-ship.json"
+ }
+}

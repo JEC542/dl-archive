@@ -1,0 +1,91 @@
+{
+ "queue_entry": "A tennis one",
+ "bucket": "TV & fandom",
+ "candidates": [
+  {
+   "thread_id": 15710471,
+   "title": "The Gays and Tennis - Part 11",
+   "date": "2015-08",
+   "posts": 126,
+   "why": "Earliest part captured (Part 11, 2015): the series' voice before the nicknames set in",
+   "flags": []
+  },
+  {
+   "thread_id": 22534091,
+   "title": "The Gays and Tennis 32: A. Zverev Looks to the Majors",
+   "date": "2018-11",
+   "posts": 601,
+   "why": "Part 32 (2018): the A. Zverev thirst-and-forehand register, shirtless pictures in the OP",
+   "flags": []
+  },
+  {
+   "thread_id": 26910117,
+   "title": "The Gays and Tennis Part 59: USO part III  a slam with no BIG 3 in the QF",
+   "date": "2020-09",
+   "posts": 490,
+   "why": "Part 59 (2020): the 'slam with no Big 3' US Open, the room processing a changing tour",
+   "flags": []
+  },
+  {
+   "thread_id": 28660645,
+   "title": "The Gays and Tennis Part 77: au coeur de Roland Garros!",
+   "date": "2021-06",
+   "posts": 406,
+   "why": "Part 77, Roland Garros 2021: mid-tournament live commentary at full speed",
+   "flags": []
+  },
+  {
+   "thread_id": 29448105,
+   "title": "The Gays and Tennis: Part 100 fall season",
+   "date": "2021-10",
+   "posts": 405,
+   "why": "Part 100 (2021): the milestone part, three finals in one day",
+   "flags": []
+  },
+  {
+   "thread_id": 32325761,
+   "title": "The Gays and Tennis 138 - Australian Open 2023",
+   "date": "2023-01",
+   "posts": 601,
+   "why": "Part 138, Australian Open 2023: opens 'Nadal: closer to Court; farther from heaven'",
+   "flags": []
+  },
+  {
+   "thread_id": 34513117,
+   "title": "The Gays and Tennis,  Part 170 -- On to the Wimbledon Finals!",
+   "date": "2024-07",
+   "posts": 544,
+   "why": "Part 170 (2024): Wimbledon finals, 544 replies",
+   "flags": []
+  },
+  {
+   "thread_id": 34764973,
+   "title": "The Gays and Tennis Part 175 - on to Indoor Carpet Munching",
+   "date": "2024-09",
+   "posts": 128,
+   "why": "Part 175 (2024): 'Il Syringo triumphs over Daddy Fritz', the nickname registry in one line",
+   "flags": []
+  },
+  {
+   "thread_id": 35835050,
+   "title": "The Gays and Tennis, Part 191 - U.S. Open",
+   "date": "2025-08",
+   "posts": 604,
+   "why": "Part 191, US Open 2025: the poster-boy-by-acronym joke the series runs on",
+   "flags": []
+  }
+ ],
+ "notes": "All strong tennis material is the one series, \"The Gays and Tennis\" (57 parts captured, parts 11 to 203, 2015 to 2026); cluster #2's threads resolve to the same series. Picked one part per era and per Slam so the card can rotate with the calendar. The hook is the nickname registry (data/tennis_nickname_candidates_v2.tsv): Il Syringo, Daddy Fritz, Domicakes, Il Gingio, Small Catt, Fat Sock, Skunky. Several parts open by saying the previous part was paywalled.",
+ "method": {
+  "keyword": "\\btennis\\b|wimbledon|u\\.?s\\.? open|roland garros|french open|australian open|federer|nadal|djokovic|alcaraz|sinner",
+  "semantic": [
+   "The Gays and Tennis thread, tennis players and their nicknames",
+   "tennis fandom gossip about male tennis players"
+  ],
+  "clusters": [
+   2
+  ],
+  "series": "tennis",
+  "shortlist": "cache/shortlists/a-tennis.json"
+ }
+}

@@ -16,3 +16,5 @@ output/spike_pass4b_scratch.db-wal
 # Excel lock files
 ~$*.xlsx
 ~$*.docx
+.venv/
+cache/

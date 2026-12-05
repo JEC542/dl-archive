@@ -1,0 +1,122 @@
+{
+ "queue_entry": "A Hollywood thread",
+ "bucket": "Celebrity & Hollywood",
+ "candidates": [
+  {
+   "thread_id": 9348087,
+   "title": "The \"difficult\" list",
+   "date": "2010-06",
+   "posts": 306,
+   "why": "The \"difficult\" list (2010, 306): who is pompous, erratic or 'just plain evil' to work with",
+   "flags": []
+  },
+  {
+   "thread_id": 13599710,
+   "title": "Actors who hated each other so much that it constantly disrupted filming",
+   "date": "2014-01",
+   "posts": 340,
+   "why": "Actors who hated each other so much it disrupted filming (2014, 340): Laverne & Shirley onward",
+   "flags": []
+  },
+  {
+   "thread_id": 24061880,
+   "title": "Laurence Olivier, cunt of legendary proportion, reviled by the entire show-business, The definition of ' overrated '",
+   "date": "2019-06",
+   "posts": 109,
+   "why": "Laurence Olivier, 'cunt of legendary proportion' (2019): the dead-legend takedown, title verbatim",
+   "flags": []
+  },
+  {
+   "thread_id": 15925089,
+   "title": "Hammiest performances ever",
+   "date": "2015-10",
+   "posts": 260,
+   "why": "Hammiest performances ever (2015, 260): Patinkin, Shatner, Streep in The Iron Lady",
+   "flags": []
+  },
+  {
+   "thread_id": 26058335,
+   "title": "What Very Famous Stage or Screen Actor Do You Think Is Hideously Overrated?",
+   "date": "2020-05",
+   "posts": 368,
+   "why": "What very famous actor is hideously overrated? (2020, 368): John Wayne 'literally didn't act'",
+   "flags": []
+  },
+  {
+   "thread_id": 28601267,
+   "title": "Biggest Falls from Grace in Hollywood",
+   "date": "2021-05",
+   "posts": 369,
+   "why": "Biggest falls from grace in Hollywood (2021, 369): Sean Young to Brendan Fraser; replies also name abusers",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 25239324,
+   "title": "Name a movie that fucked you up so badly you never want to see it again.",
+   "date": "2019-12",
+   "posts": 244,
+   "why": "Name a movie that fucked you up so badly you never want to see it again (2019, 244): 'Bambi', 'Mame'",
+   "flags": []
+  },
+  {
+   "thread_id": 31945641,
+   "title": "The biggest whores of old Hollywood",
+   "date": "2022-11",
+   "posts": 589,
+   "why": "The biggest whores of old Hollywood (2022, 589): golden-age gossip at full length",
+   "flags": []
+  },
+  {
+   "thread_id": 4909858,
+   "title": "The Closeted Hollywwod Celebs",
+   "date": "2007-05",
+   "posts": 332,
+   "why": "The Closeted Hollywood Celebs (2007, 332): the founding-era version, Rock Hudson at brunch",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 9907066,
+   "title": "Most Embarrassingly Obvious Yet Closeted Gay Celebrity -- Who is it?",
+   "date": "2010-12",
+   "posts": 598,
+   "why": "Most embarrassingly obvious yet closeted gay celebrity (2010, 598): 'Ah, the Liberace Memorial thread'",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 20926303,
+   "title": "What's the deal with Tom Cruise??",
+   "date": "2018-04",
+   "posts": 262,
+   "why": "What's the deal with Tom Cruise?? (2018, 262): the Cruise cluster (#113) in one thread",
+   "flags": [
+    "label_review"
+   ]
+  }
+ ],
+ "notes": "Spread across the modes the queue names: difficult-on-set, performance critique, career decline, 'movies that fucked you up', and the closet speculation that is the cluster's biggest (#120). Every closet-speculation pick names living actors as closeted: label_review on all of them. Golden-age picks are about the dead and need no rewrite.",
+ "method": {
+  "keyword": "hollywood|\\bmovie star|\\bcloset(ed)?\\b|tom cruise|career (is )?over|box office|flop",
+  "semantic": [
+   "which Hollywood actor is secretly gay, closeted movie star gossip",
+   "worst performances by great actors",
+   "celebrity career decline, whose career is over",
+   "Tom Cruise and Scientology gossip",
+   "movies that fucked you up as a kid"
+  ],
+  "clusters": [
+   120,
+   159,
+   129,
+   113,
+   165
+  ],
+  "series": null,
+  "shortlist": "cache/shortlists/a-hollywood.json"
+ }
+}

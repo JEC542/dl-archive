@@ -1,0 +1,115 @@
+{
+ "queue_entry": "A sexy-guy / thirst thread",
+ "bucket": "Thirst / body",
+ "candidates": [
+  {
+   "thread_id": 10538234,
+   "title": "What is the top:bottom ratio?",
+   "date": "2011-06",
+   "posts": 91,
+   "why": "'What is the top:bottom ratio?' (2011): 'It's been proven there's 1 top for every 10 bottoms'",
+   "flags": []
+  },
+  {
+   "thread_id": 23607785,
+   "title": "'Total tops' candidly reveal why they don't bottom",
+   "date": "2019-04",
+   "posts": 234,
+   "why": "'Total tops' candidly reveal why they don't bottom (2019): a dating-book taxonomy, roasted for 234 replies",
+   "flags": []
+  },
+  {
+   "thread_id": 7560704,
+   "title": "Dick bulges in old movies",
+   "date": "2009-02",
+   "posts": 56,
+   "why": "Dick bulges in old movies (2009): film-buff thirst, Burt Reynolds to David Cassidy",
+   "flags": []
+  },
+  {
+   "thread_id": 11957558,
+   "title": "Who are the hottest commercial guys?",
+   "date": "2012-09",
+   "posts": 362,
+   "why": "Who are the hottest commercial guys? (2012, 362): the Chase guy, the Snickers guy (cluster #7 at its best)",
+   "flags": []
+  },
+  {
+   "thread_id": 26908251,
+   "title": "'80s Hunks",
+   "date": "2020-09",
+   "posts": 323,
+   "why": "'80s Hunks (2020, 323): William Zabka to Billy Hufsey, plus 'he has aged into a very hot daddy'",
+   "flags": []
+  },
+  {
+   "thread_id": 15603744,
+   "title": "Attitude Magazine crowns completely random person as world's hottest man",
+   "date": "2015-07",
+   "posts": 47,
+   "why": "Attitude crowns a 'completely random person' world's hottest man (2015): 'Who the fuck is Simon Dunn?'",
+   "flags": []
+  },
+  {
+   "thread_id": 28186546,
+   "title": "Who has the biggest dick in Hollywood?",
+   "date": "2021-03",
+   "posts": 181,
+   "why": "Who has the biggest dick in Hollywood? (2021): 'It's Jon Hamm, DL. Everyone knows this. Thread closed.'",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 21208559,
+   "title": "Pardon Me, Sir, But Your Slip Is Showing!",
+   "date": "2018-05",
+   "posts": 269,
+   "why": "Pardon Me, Sir, But Your Slip Is Showing! (2018): super-gay-looking photos of famous men, whatever they identify as",
+   "flags": [
+    "label_review",
+    "image_thread"
+   ]
+  },
+  {
+   "thread_id": 15292094,
+   "title": "HOT! HOT! HOT!!! Men In Exercise Wear!",
+   "date": "2015-04",
+   "posts": 271,
+   "why": "HOT! HOT! HOT!!! Men In Exercise Wear (2015, 271): the gym-wear picture thread that got a sequel by popular demand",
+   "flags": [
+    "image_thread"
+   ]
+  },
+  {
+   "thread_id": 26540941,
+   "title": "Post Pictures of HOT Gay Guys",
+   "date": "2020-07",
+   "posts": 130,
+   "why": "Post Pictures of HOT Gay Guys (2020): 'unconventionally handsome, HOT AF'; replies police the no-sass rule",
+   "flags": [
+    "image_thread"
+   ]
+  }
+ ],
+ "notes": "Thirst splits into text threads (arguments, rankings, rumours) and picture threads. Text-led ones are listed first; picture threads are flagged image_thread because the cached text has no images and the feed card needs them. Celebrity size rumours name living men in sexual claims: label_review.",
+ "method": {
+  "keyword": "\\bhot(test)?\\b.*\\b(guy|men|man|actor|dad)|\\bhunk|\\bbulge|jockstrap|shirtless|\\bthirst|\\bspeedo|\\bbeefcake|sexiest",
+  "semantic": [
+   "hot guy appreciation thread, post pictures of sexy men",
+   "the hottest men in TV commercials",
+   "jockstraps, bulges and shirtless actors",
+   "which actor has the biggest cock"
+  ],
+  "clusters": [
+   142,
+   7,
+   146,
+   60,
+   145,
+   123
+  ],
+  "series": null,
+  "shortlist": "cache/shortlists/a-thirst.json"
+ }
+}

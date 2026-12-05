@@ -1,0 +1,76 @@
+{
+ "queue_entry": "New Year's",
+ "bucket": "Seasonal (occasion:winter)",
+ "candidates": [
+  {
+   "thread_id": 12296941,
+   "title": "Happy New Year from me, Bea Benederet",
+   "date": "2012-12",
+   "posts": 446,
+   "why": "Happy New Year from me, Bea Benaderet (2012, 446): Kaye Ballard, Mary Wickes, Schlitz and deviled eggs",
+   "flags": []
+  },
+  {
+   "thread_id": 17056463,
+   "title": "Which Poseidon Adventure character would you most like to sit next to at your next lavish New Year's Eve banquet?",
+   "date": "2016-06",
+   "posts": 171,
+   "why": "Which Poseidon Adventure character would you sit next to? (2016): the New Year's Eve party that capsizes",
+   "flags": []
+  },
+  {
+   "thread_id": 35116986,
+   "title": "How will DLer’s be celebrating New Years Eve?",
+   "date": "2024-12",
+   "posts": 95,
+   "why": "How will DLers be celebrating New Year's Eve? (2024): Bach's B minor Mass, dogs, a sister's lunch",
+   "flags": []
+  },
+  {
+   "thread_id": 35136917,
+   "title": "Let’s be Awful New Year’s Resolutions",
+   "date": "2025-01",
+   "posts": 15,
+   "why": "Let's be awful New Year's resolutions (2025): 'smoke more and care less'",
+   "flags": []
+  },
+  {
+   "thread_id": 35132044,
+   "title": "Dick Clark's New Years Rockin' Eve!",
+   "date": "2024-12",
+   "posts": 32,
+   "why": "Dick Clark's New Year's Rockin' Eve! (2024): 'Like, ohmigod! Are you watching?' Live-watch thread",
+   "flags": []
+  },
+  {
+   "thread_id": 19802081,
+   "title": "All About Andy- Cohen Replaces Griffin as NYE Co-Host",
+   "date": "2017-10",
+   "posts": 135,
+   "why": "Andy Cohen replaces Griffin as NYE co-host (2017, 135): 'Mrs. Anderson Cooper, at least for one night'",
+   "flags": []
+  },
+  {
+   "thread_id": 29912481,
+   "title": "Predictions for 2022",
+   "date": "2021-12",
+   "posts": 576,
+   "why": "Predictions for 2022 (2021, 576): 'A new era is coming'; the yearly soothsaying",
+   "flags": [
+    "politics_mixed"
+   ]
+  }
+ ],
+ "notes": "The 'Predictions for <year>' series (2018 to 2023, 17 parts) is the New Year's anchor the queue names. Its replies swing between gossip and politics, so only one part is offered, flagged politics_mixed; the 2018 parts sit in excluded clusters (COVID, Russian politics) and are left out. The camp pick is Bea Benaderet's New Year's party.",
+ "method": {
+  "keyword": "new year'?s|nye|resolution|predictions for|auld lang|countdown|ball drop",
+  "semantic": [
+   "New Year's Eve plans and parties",
+   "New Year's resolutions",
+   "predictions for the coming year"
+  ],
+  "clusters": [],
+  "series": "predictions",
+  "shortlist": "cache/shortlists/b-new-years.json"
+ }
+}

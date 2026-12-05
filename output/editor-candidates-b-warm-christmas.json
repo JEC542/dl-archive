@@ -1,0 +1,120 @@
+{
+ "queue_entry": "Warm / nostalgic Christmas",
+ "bucket": "Seasonal (occasion:winter)",
+ "candidates": [
+  {
+   "thread_id": 32170601,
+   "title": "Things you miss about Christmases gone by",
+   "date": "2022-12",
+   "posts": 123,
+   "why": "Things you miss about Christmases gone by (2022, 123): the 30 Rock tree, Manhattan shopping, mothers",
+   "flags": []
+  },
+  {
+   "thread_id": 29877568,
+   "title": "Christmas Memories",
+   "date": "2021-12",
+   "posts": 53,
+   "why": "Christmas Memories (2021): a 'weird fun memory' thread, the gentlest in the set",
+   "flags": []
+  },
+  {
+   "thread_id": 18097742,
+   "title": "Cheesy Christmas décor.",
+   "date": "2016-12",
+   "posts": 162,
+   "why": "Cheesy Christmas décor (2016, 162): grandmother's choir candles from Woolworths",
+   "flags": []
+  },
+  {
+   "thread_id": 19959271,
+   "title": "Admit it, bitches.  Some of you love Christmas music",
+   "date": "2017-11",
+   "posts": 155,
+   "why": "'Admit it, bitches. Some of you love Christmas music' (2017, 155): the warm one, in DL's voice",
+   "flags": []
+  },
+  {
+   "thread_id": 20095100,
+   "title": "Let's discuss classic Christmas movies.",
+   "date": "2017-11",
+   "posts": 211,
+   "why": "Let's discuss classic Christmas movies (2017, 211): Miracle on 34th Street onward",
+   "flags": []
+  },
+  {
+   "thread_id": 11149568,
+   "title": "Annual DL Holiday We Hate the Film \"Love. Actually\" Thread",
+   "date": "2011-12",
+   "posts": 201,
+   "why": "Annual DL Holiday We Hate the Film \"Love, Actually\" Thread (2011, 201): a yearly DL tradition",
+   "flags": []
+  },
+  {
+   "thread_id": 20174378,
+   "title": "I am the Christmas Mouse, and I wish you love and happiness!",
+   "date": "2017-12",
+   "posts": 45,
+   "why": "I am the Christmas Mouse, and I wish you love and happiness! (2017): a returning seasonal poster-persona",
+   "flags": []
+  },
+  {
+   "thread_id": 24996052,
+   "title": "Celebrating the holidays in Bay City, Oakdale and Springfield",
+   "date": "2019-11",
+   "posts": 256,
+   "why": "Celebrating the holidays in Bay City, Oakdale and Springfield (2019, 256): soap-opera towns' holidays [exclusion filter matched term 'Murder'; judged a false positive]",
+   "flags": [
+    "override_exclusion"
+   ]
+  },
+  {
+   "thread_id": 29785716,
+   "title": "Let’s be a Frau Christmas",
+   "date": "2021-11",
+   "posts": 35,
+   "why": "Let's be a Frau Christmas (2021): 'I'm the pressboard sign that proclaims \"Gather!\"'",
+   "flags": []
+  },
+  {
+   "thread_id": 9967287,
+   "title": "EXCLUSIVE! Peter Billingsley Breaks His Silence On 'A Christmas Story'",
+   "date": "2010-12",
+   "posts": 139,
+   "why": "EXCLUSIVE! Peter Billingsley breaks his silence on 'A Christmas Story' (2010, 139)",
+   "flags": []
+  },
+  {
+   "thread_id": 8721462,
+   "title": "Scrooge goes gay in New Hampshire \"Christmas Carol\"",
+   "date": "2010-01",
+   "posts": 98,
+   "why": "Scrooge goes gay in a New Hampshire \"Christmas Carol\" (2010): the frau's letter to the paper",
+   "flags": []
+  },
+  {
+   "thread_id": 32153784,
+   "title": "Vintage pics of ladies posing by their Christmas trees",
+   "date": "2022-12",
+   "posts": 41,
+   "why": "Vintage pics of ladies posing by their Christmas trees (2022): 'DLers may recognize their moms'",
+   "flags": [
+    "image_thread"
+   ]
+  }
+ ],
+ "notes": "Plenty of warm material, almost all 2016 onward, because that's what the capture holds for December. No thread is explicitly about 'chosen family' Christmas; the nearest are the single-gay-man thread (in the lonely set) and the camp role-play threads here. Kwanzaa Cake (Sandra Lee) is in the Hanukkah file as the winter-adjacent legend.",
+ "method": {
+  "keyword": "christmas|xmas|holiday|tree|decorat|eggnog|cookies|stocking",
+  "semantic": [
+   "happy Christmas memories and traditions",
+   "what are you cooking for Christmas dinner",
+   "Christmas decorations and the tree",
+   "favorite Christmas songs and movies",
+   "chosen family Christmas with friends"
+  ],
+  "clusters": [],
+  "series": null,
+  "shortlist": "cache/shortlists/b-warm-christmas.json"
+ }
+}

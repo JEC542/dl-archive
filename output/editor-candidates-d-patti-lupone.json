@@ -1,0 +1,95 @@
+{
+ "queue_entry": "Patti LuPone",
+ "bucket": "Divas & camp",
+ "candidates": [
+  {
+   "thread_id": 30067821,
+   "title": "Patti LuPone or Bernadette Peters?",
+   "date": "2022-01",
+   "posts": 317,
+   "why": "Patti LuPone or Bernadette Peters? (2022, 317): the known one; 'Patti is more bitchy'",
+   "flags": []
+  },
+  {
+   "thread_id": 15554140,
+   "title": "Patti LuPone snatches texting audience member’s phone",
+   "date": "2015-07",
+   "posts": 132,
+   "why": "Patti LuPone snatches a texting audience member's phone (2015): 'I wonder if it was Bernadette's phone'",
+   "flags": []
+  },
+  {
+   "thread_id": 31836456,
+   "title": "Patti LuPone Has Had Sufficient !!!",
+   "date": "2022-10",
+   "posts": 503,
+   "why": "Patti LuPone Has Had Sufficient !!! (2022, 503): she gives up her Equity card; 'no longer part of the circus'",
+   "flags": []
+  },
+  {
+   "thread_id": 27577878,
+   "title": "Tom Cruise goes Patti Lupone on the crew of Mission Impossible 7",
+   "date": "2020-12",
+   "posts": 254,
+   "why": "Tom Cruise goes Patti LuPone on the crew of Mission Impossible 7 (2020, 254): Patti as a verb",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 36427084,
+   "title": "Let’s be Broadway Legend Patti LuPone",
+   "date": "2026-04",
+   "posts": 114,
+   "why": "Let's be Broadway Legend Patti LuPone (2026): 'I'm the Andrew Lloyd Webber Memorial Swimming Pool'",
+   "flags": []
+  },
+  {
+   "thread_id": 24859253,
+   "title": "Patti LuPone on getting bullied by Broadway",
+   "date": "2019-10",
+   "posts": 78,
+   "why": "Patti LuPone on getting bullied by Broadway (2019): the peppermint-latte parody in the replies",
+   "flags": []
+  },
+  {
+   "thread_id": 34771279,
+   "title": "Patti LuPone says Madonna and Kim K can’t act",
+   "date": "2024-09",
+   "posts": 24,
+   "why": "Patti LuPone says Madonna and Kim K can't act (2024)",
+   "flags": []
+  },
+  {
+   "thread_id": 30468238,
+   "title": "Bill Smitrovich Calls Patti LuPone \"Insidiously Cunning & Artfully Deceptive\" - His Life Goes On Co-Star",
+   "date": "2022-03",
+   "posts": 433,
+   "why": "Bill Smitrovich calls Patti LuPone 'insidiously cunning' (2022, 433): the Life Goes On feud",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 35582892,
+   "title": "Patti LuPone drags EVERYTHING, Part 2: You’ll Think It Strange When She Tries To Explain How She Feels",
+   "date": "2025-05",
+   "posts": 306,
+   "why": "Patti LuPone drags EVERYTHING, Part 2 (2025, 306): the open-letter fight",
+   "flags": [
+    "label_review"
+   ]
+  }
+ ],
+ "notes": "The Patti/Bernadette thread is found (30067821, 2022). Patti is a DL verb too: 'Tom Cruise goes Patti LuPone on the crew' (2020). Her 2025 controversy threads name living people in a racism dispute: label_review. Several Theatre Gossip parts are Patti-led (e.g. #415, 'LuPone's Triumphant Return') if a series card is wanted.",
+ "method": {
+  "keyword": "lupone|\\bpatti\\b",
+  "semantic": [
+   "Patti LuPone diva behavior",
+   "Patti LuPone versus Bernadette Peters"
+  ],
+  "clusters": [],
+  "series": null,
+  "shortlist": "cache/shortlists/d-patti-lupone.json"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "queue_entry": "An absurdist / DL-native thread",
+ "bucket": "DL-native absurdist",
+ "candidates": [
+  {
+   "thread_id": 3831484,
+   "title": "Sows at the trough",
+   "date": "2006-09",
+   "posts": 847,
+   "why": "Sows at the trough (2006, 847 replies): office bagels and the 'heifer clerks', DL venom at its oldest",
+   "flags": []
+  },
+  {
+   "thread_id": 12885269,
+   "title": "Tacky lesbian couple bitches about a wedding gift they didn't like.",
+   "date": "2013-06",
+   "posts": 412,
+   "why": "Tacky lesbian couple bitches about a wedding gift (2013, 412): the bride who demanded the receipt",
+   "flags": [
+    "label_review"
+   ]
+  },
+  {
+   "thread_id": 20135201,
+   "title": "Stingy with food",
+   "date": "2017-12",
+   "posts": 271,
+   "why": "Stingy with food (2017, 271): fried chicken for four, fifteen guests",
+   "flags": []
+  },
+  {
+   "thread_id": 29772372,
+   "title": "Got invited to a potluck Thanksgiving dinner run by a group of queens I loathe",
+   "date": "2021-11",
+   "posts": 214,
+   "why": "Invited to a potluck Thanksgiving run by queens I loathe (2021, 214): 'just ask greg what he'd bring'",
+   "flags": []
+  },
+  {
+   "thread_id": 32033313,
+   "title": "Let’s be Fraus in the workplace",
+   "date": "2022-11",
+   "posts": 233,
+   "why": "Let's be Fraus in the workplace (2022, 233): the 'Let's be' game; 'I'm the poly-blend dress'",
+   "flags": []
+  },
+  {
+   "thread_id": 18832822,
+   "title": "I invited my ungrateful niece over for lunch",
+   "date": "2017-05",
+   "posts": 143,
+   "why": "I invited my ungrateful niece over for lunch (2017): Chicken a la King, refused",
+   "flags": []
+  },
+  {
+   "thread_id": 25874697,
+   "title": "I'm Cool, Calm, and Collective for All Intensive Purposes",
+   "date": "2020-04",
+   "posts": 122,
+   "why": "I'm Cool, Calm, and Collective for All Intensive Purposes (2020): 'It's a doggy-dog world!'",
+   "flags": []
+  },
+  {
+   "thread_id": 15603273,
+   "title": "Words That Are In No Way Pronounced The Way They Are Spelled",
+   "date": "2015-07",
+   "posts": 107,
+   "why": "Words that are in no way pronounced the way they're spelled (2015): Cholmondeley, boatswain",
+   "flags": []
+  },
+  {
+   "thread_id": 17056463,
+   "title": "Which Poseidon Adventure character would you most like to sit next to at your next lavish New Year's Eve banquet?",
+   "date": "2016-06",
+   "posts": 171,
+   "why": "Which Poseidon Adventure character would you sit next to at your next lavish party? (2016, 171)",
+   "flags": []
+  },
+  {
+   "thread_id": 16739921,
+   "title": "It's the THIRTEENTH Herbert Ross Troll Thread!",
+   "date": "2016-04",
+   "posts": 601,
+   "why": "It's the THIRTEENTH Herbert Ross Troll Thread! (2016, 601): the troll saga's last captured part",
+   "flags": []
+  }
+ ],
+ "notes": "Potluck, office food, wedding-gift etiquette and pronunciation give strong standalone threads. 'Oops, wrong thread' (#124) and autocorrect (#125) are reply-level habits, not threads: no thread is about them, so none is offered. The Herbert Ross Troll (13 parts, 2015 to 2016) is the purest DL-native saga in the corpus; one part is offered, and the series is in output/series_v1_2026-12-03.json.",
+ "method": {
+  "keyword": "potluck|wrong thread|autocorrect|wedding gift|subway|pronounc",
+  "semantic": [
+   "potluck drama at the office, who brought what",
+   "oops, posted in the wrong thread",
+   "rude wedding gift etiquette story",
+   "how do you pronounce this word",
+   "absurd petty complaint about a coworker"
+  ],
+  "clusters": [
+   122,
+   124,
+   125,
+   1,
+   85,
+   82
+  ],
+  "series": null,
+  "shortlist": "cache/shortlists/a-absurdist.json"
+ }
+}
